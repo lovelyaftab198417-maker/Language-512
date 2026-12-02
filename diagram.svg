@@ -1,0 +1,115 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 647.3 358" width="647.3" height="358" id="m775c11__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-note .m-shape{fill:var(--m-note-fill);stroke:var(--m-note-stroke);stroke-width:1px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#m775c11__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-note-fill:#fef9e7;--m-note-stroke:#f39c12;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#m775c11__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-note-fill:#69550d;--m-note-stroke:#f39c12;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#m775c11__root .stadium-pill{fill:var(--m-bg);stroke:var(--m-node-stroke);stroke-width:1.5px}#m775c11__root .label-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#m775c11__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#m775c11__root .annotation-text{fill:var(--m-text);font-size:12px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#m775c11__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <g class="m-node shape inner" id="m775c11__node__n0" data-role="step">
+      <rect x="80.85" y="323" width="199.8" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="180.75" y="333" class="m-label t-label label-text" text-anchor="middle">Step 2 mein banayenge</text>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__a1__0" data-role="connector">
+      <line x1="19.25" y1="47" x2="36.25" y2="47" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__a2__0" data-role="connector">
+      <line x1="53.25" y1="69" x2="70.25" y2="69" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__a4__0" data-role="connector">
+      <line x1="53.25" y1="91" x2="70.25" y2="91" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__a6__0" data-role="connector">
+      <line x1="19.25" y1="113" x2="36.25" y2="113" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__a7__0" data-role="connector">
+      <line x1="53.25" y1="135" x2="70.25" y2="135" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__a8__0" data-role="connector">
+      <line x1="87.25" y1="157" x2="104.25" y2="157" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__a9__0" data-role="connector">
+      <line x1="121.25" y1="179" x2="138.25" y2="179" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__a10__0" data-role="connector">
+      <line x1="87.25" y1="201" x2="104.25" y2="201" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__a11__0" data-role="connector">
+      <line x1="121.25" y1="223" x2="138.25" y2="223" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__a12__0" data-role="connector">
+      <line x1="155.25" y1="245" x2="172.25" y2="245" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__a13__0" data-role="connector">
+      <line x1="121.25" y1="267" x2="138.25" y2="267" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__a14__0" data-role="connector">
+      <line x1="155.25" y1="289" x2="172.25" y2="289" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__a15__0" data-role="connector">
+      <line x1="19.25" y1="311" x2="36.25" y2="311" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__n0__0" data-role="connector">
+      <line x1="53.25" y1="333" x2="80.85" y2="333" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__pt__0" data-role="connector">
+      <line x1="19.25" y1="47" x2="19.25" y2="311" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__pt__1" data-role="connector">
+      <line x1="53.25" y1="69" x2="53.25" y2="91" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__pt__2" data-role="connector">
+      <line x1="87.25" y1="157" x2="87.25" y2="201" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m775c11__edge__pt__pt__3" data-role="connector">
+      <line x1="121.25" y1="223" x2="121.25" y2="267" class="m-path bus-line"/>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a0" data-role="annotation">
+      <text x="15" y="25" class="m-label t-label annotation-text" text-anchor="start">wings-translator-512/</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a1" data-role="annotation">
+      <text x="49" y="47" class="m-label t-label annotation-text" text-anchor="start">registry/</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a2" data-role="annotation">
+      <text x="83" y="69" class="m-label t-label annotation-text" text-anchor="start">build_registry_512.py</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a3" data-role="annotation">
+      <text x="312.5" y="69" class="m-label t-label annotation-text" text-anchor="start"># Deduplication &amp; 512-lock script</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a4" data-role="annotation">
+      <text x="83" y="91" class="m-label t-label annotation-text" text-anchor="start">languages_512.json</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a5" data-role="annotation">
+      <text x="312.5" y="91" class="m-label t-label annotation-text" text-anchor="start"># Master file shared by Angular &amp; Backend</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a6" data-role="annotation">
+      <text x="49" y="113" class="m-label t-label annotation-text" text-anchor="start">frontend-angular/</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a7" data-role="annotation">
+      <text x="83" y="135" class="m-label t-label annotation-text" text-anchor="start">src/</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a8" data-role="annotation">
+      <text x="117" y="157" class="m-label t-label annotation-text" text-anchor="start">assets/</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a9" data-role="annotation">
+      <text x="151" y="179" class="m-label t-label annotation-text" text-anchor="start">languages_512.json # Copy of master registry</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a10" data-role="annotation">
+      <text x="117" y="201" class="m-label t-label annotation-text" text-anchor="start">app/</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a11" data-role="annotation">
+      <text x="151" y="223" class="m-label t-label annotation-text" text-anchor="start">models/</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a12" data-role="annotation">
+      <text x="185" y="245" class="m-label t-label annotation-text" text-anchor="start">language.model.ts</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a13" data-role="annotation">
+      <text x="151" y="267" class="m-label t-label annotation-text" text-anchor="start">services/</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a14" data-role="annotation">
+      <text x="185" y="289" class="m-label t-label annotation-text" text-anchor="start">translation.service.ts</text>
+    </g>
+    <g class="m-node m-note" id="m775c11__note__a15" data-role="annotation">
+      <text x="49" y="311" class="m-label t-label annotation-text" text-anchor="start">backend-engine/</text>
+    </g>
+  </g>
+</svg>

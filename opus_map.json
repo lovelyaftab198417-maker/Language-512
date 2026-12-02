@@ -1,0 +1,692 @@
+{
+ "afr|Latn": [
+  "opus",
+  "af",
+  "Afrikaans",
+  "Afrikaans"
+ ],
+ "ara|Arab": [
+  "opus",
+  "ar",
+  "Arabic",
+  "العربية"
+ ],
+ "aze|Latn": [
+  "opus",
+  "az",
+  "Azerbaijani",
+  "azərbaycan"
+ ],
+ "bcl|Latn": [
+  "opus",
+  "bcl",
+  "Central Bikol",
+  "Bikol"
+ ],
+ "bem|Latn": [
+  "opus",
+  "bem",
+  "Bemba",
+  "Ichibemba"
+ ],
+ "bul|Cyrl": [
+  "opus",
+  "bg",
+  "Bulgarian",
+  "български"
+ ],
+ "bis|Latn": [
+  "opus",
+  "bi",
+  "Bislama",
+  "Bislama"
+ ],
+ "bzs|Latn": [
+  "opus",
+  "bzs",
+  "Brazilian Sign Language",
+  "Brazilian Sign Language"
+ ],
+ "cat|Latn": [
+  "opus",
+  "ca",
+  "Catalan",
+  "català"
+ ],
+ "ceb|Latn": [
+  "opus",
+  "ceb",
+  "Cebuano",
+  "Cebuano"
+ ],
+ "chk|Latn": [
+  "opus",
+  "chk",
+  "Chuukese",
+  "Chuukese"
+ ],
+ "cpf|Latn": [
+  "opus",
+  "cpf",
+  "French-based creoles and pidgins",
+  "French-based creoles and pidgins"
+ ],
+ "cpp|Latn": [
+  "opus",
+  "cpp",
+  "Portuguese-based creoles and pidgins",
+  "Portuguese-based creoles and pidgins"
+ ],
+ "crs|Latn": [
+  "opus",
+  "crs",
+  "Seselwa Creole French",
+  "Seselwa Creole French"
+ ],
+ "ces|Latn": [
+  "opus",
+  "cs",
+  "Czech",
+  "čeština"
+ ],
+ "cym|Latn": [
+  "opus",
+  "cy",
+  "Welsh",
+  "Cymraeg"
+ ],
+ "dan|Latn": [
+  "opus",
+  "da",
+  "Danish",
+  "dansk"
+ ],
+ "deu|Latn": [
+  "opus",
+  "de",
+  "German",
+  "Deutsch"
+ ],
+ "ewe|Latn": [
+  "opus",
+  "ee",
+  "Ewe",
+  "eʋegbe"
+ ],
+ "efi|Latn": [
+  "opus",
+  "efi",
+  "Efik",
+  "Efik"
+ ],
+ "ell|Grek": [
+  "opus",
+  "el",
+  "Greek",
+  "Ελληνικά"
+ ],
+ "epo|Latn": [
+  "opus",
+  "eo",
+  "Esperanto",
+  "Esperanto"
+ ],
+ "spa|Latn": [
+  "opus",
+  "es",
+  "Spanish",
+  "español"
+ ],
+ "est|Latn": [
+  "opus",
+  "et",
+  "Estonian",
+  "eesti"
+ ],
+ "eus|Latn": [
+  "opus",
+  "eu",
+  "Basque",
+  "euskara"
+ ],
+ "euq|Latn": [
+  "opus",
+  "euq",
+  "Basque (family)",
+  "Basque (family)"
+ ],
+ "fin|Latn": [
+  "opus",
+  "fi",
+  "Finnish",
+  "suomi"
+ ],
+ "fij|Latn": [
+  "opus",
+  "fj",
+  "Fijian",
+  "Fijian"
+ ],
+ "fra|Latn": [
+  "opus",
+  "fr",
+  "French",
+  "français"
+ ],
+ "gle|Latn": [
+  "opus",
+  "ga",
+  "Irish",
+  "Gaeilge"
+ ],
+ "gaa|Latn": [
+  "opus",
+  "gaa",
+  "Ga",
+  "Gã"
+ ],
+ "gil|Latn": [
+  "opus",
+  "gil",
+  "Gilbertese",
+  "Gilbertese"
+ ],
+ "glg|Latn": [
+  "opus",
+  "gl",
+  "Galician",
+  "galego"
+ ],
+ "guw|Latn": [
+  "opus",
+  "guw",
+  "Gun",
+  "Gun"
+ ],
+ "glv|Latn": [
+  "opus",
+  "gv",
+  "Manx",
+  "Gaelg"
+ ],
+ "hau|Latn": [
+  "opus",
+  "ha",
+  "Hausa",
+  "Hausa"
+ ],
+ "heb|Hebr": [
+  "opus",
+  "he",
+  "Hebrew",
+  "עברית"
+ ],
+ "hin|Deva": [
+  "opus",
+  "hi",
+  "Hindi",
+  "हिन्दी"
+ ],
+ "hil|Latn": [
+  "opus",
+  "hil",
+  "Hiligaynon",
+  "Ilonggo"
+ ],
+ "hmo|Latn": [
+  "opus",
+  "ho",
+  "Hiri Motu",
+  "Hiri Motu"
+ ],
+ "hat|Latn": [
+  "opus",
+  "ht",
+  "Haitian Creole",
+  "Kreyòl Ayisyen"
+ ],
+ "hun|Latn": [
+  "opus",
+  "hu",
+  "Hungarian",
+  "magyar"
+ ],
+ "hye|Armn": [
+  "opus",
+  "hy",
+  "Armenian",
+  "հայերեն"
+ ],
+ "ind|Latn": [
+  "opus",
+  "id",
+  "Indonesian",
+  "bahasa Indonesia"
+ ],
+ "ibo|Latn": [
+  "opus",
+  "ig",
+  "Igbo",
+  "Igbo"
+ ],
+ "ilo|Latn": [
+  "opus",
+  "ilo",
+  "Iloko",
+  "Ilokano"
+ ],
+ "isl|Latn": [
+  "opus",
+  "is",
+  "Icelandic",
+  "íslenska"
+ ],
+ "iso|Latn": [
+  "opus",
+  "iso",
+  "Isoko",
+  "Isoko"
+ ],
+ "ita|Latn": [
+  "opus",
+  "it",
+  "Italian",
+  "italiano"
+ ],
+ "kon|Latn": [
+  "opus",
+  "kg",
+  "Kongo",
+  "Kongo"
+ ],
+ "kua|Latn": [
+  "opus",
+  "kj",
+  "Kuanyama",
+  "Kuanyama"
+ ],
+ "kqn|Latn": [
+  "opus",
+  "kqn",
+  "Kaonde",
+  "Kaonde"
+ ],
+ "kwn|Latn": [
+  "opus",
+  "kwn",
+  "Kwangali",
+  "Kwangali"
+ ],
+ "kwy|Latn": [
+  "opus",
+  "kwy",
+  "San Salvador Kongo",
+  "San Salvador Kongo"
+ ],
+ "lug|Latn": [
+  "opus",
+  "lg",
+  "Ganda",
+  "Luganda"
+ ],
+ "lin|Latn": [
+  "opus",
+  "ln",
+  "Lingala",
+  "lingála"
+ ],
+ "loz|Latn": [
+  "opus",
+  "loz",
+  "Lozi",
+  "Lozi"
+ ],
+ "lub|Latn": [
+  "opus",
+  "lu",
+  "Luba-Katanga",
+  "Tshiluba"
+ ],
+ "lua|Latn": [
+  "opus",
+  "lua",
+  "Luba-Lulua",
+  "Luba-Lulua"
+ ],
+ "lue|Latn": [
+  "opus",
+  "lue",
+  "Luvale",
+  "Luvale"
+ ],
+ "lun|Latn": [
+  "opus",
+  "lun",
+  "Lunda",
+  "Lunda"
+ ],
+ "luo|Latn": [
+  "opus",
+  "luo",
+  "Luo (Kenya and Tanzania)",
+  "Dholuo"
+ ],
+ "lus|Latn": [
+  "opus",
+  "lus",
+  "Mizo",
+  "Mizo"
+ ],
+ "mfe|Latn": [
+  "opus",
+  "mfe",
+  "Morisyen",
+  "kreol morisien"
+ ],
+ "mlg|Latn": [
+  "opus",
+  "mg",
+  "Malagasy",
+  "Malagasy"
+ ],
+ "mah|Latn": [
+  "opus",
+  "mh",
+  "Marshallese",
+  "Marshallese"
+ ],
+ "mkd|Cyrl": [
+  "opus",
+  "mk",
+  "Macedonian",
+  "македонски"
+ ],
+ "mal|Mlym": [
+  "opus",
+  "ml",
+  "Malayalam",
+  "മലയാളം"
+ ],
+ "mos|Latn": [
+  "opus",
+  "mos",
+  "Mossi",
+  "Mossi"
+ ],
+ "mar|Deva": [
+  "opus",
+  "mr",
+  "Marathi",
+  "मराठी"
+ ],
+ "mlt|Latn": [
+  "opus",
+  "mt",
+  "Maltese",
+  "Malti"
+ ],
+ "ndo|Latn": [
+  "opus",
+  "ng",
+  "Ndonga",
+  "Ndonga"
+ ],
+ "niu|Latn": [
+  "opus",
+  "niu",
+  "Niuean",
+  "Niuean"
+ ],
+ "nld|Latn": [
+  "opus",
+  "nl",
+  "Dutch",
+  "Nederlands"
+ ],
+ "nso|Latn": [
+  "opus",
+  "nso",
+  "Northern Sotho",
+  "Sesotho sa Leboa"
+ ],
+ "nya|Latn": [
+  "opus",
+  "ny",
+  "Nyanja",
+  "Nyanja"
+ ],
+ "nyk|Latn": [
+  "opus",
+  "nyk",
+  "Nyaneka",
+  "Nyaneka"
+ ],
+ "orm|Latn": [
+  "opus",
+  "om",
+  "Oromo",
+  "Oromoo"
+ ],
+ "pag|Latn": [
+  "opus",
+  "pag",
+  "Pangasinan",
+  "Pangasinan"
+ ],
+ "pap|Latn": [
+  "opus",
+  "pap",
+  "Papiamento",
+  "Papiamentu"
+ ],
+ "pis|Latn": [
+  "opus",
+  "pis",
+  "Pijin",
+  "Pijin"
+ ],
+ "pon|Latn": [
+  "opus",
+  "pon",
+  "Pohnpeian",
+  "Pohnpeian"
+ ],
+ "run|Latn": [
+  "opus",
+  "rn",
+  "Rundi",
+  "Ikirundi"
+ ],
+ "rnd|Latn": [
+  "opus",
+  "rnd",
+  "Ruund",
+  "Ruund"
+ ],
+ "ron|Latn": [
+  "opus",
+  "ro",
+  "Romanian",
+  "română"
+ ],
+ "rus|Cyrl": [
+  "opus",
+  "ru",
+  "Russian",
+  "русский"
+ ],
+ "kin|Latn": [
+  "opus",
+  "rw",
+  "Kinyarwanda",
+  "Ikinyarwanda"
+ ],
+ "sag|Latn": [
+  "opus",
+  "sg",
+  "Sango",
+  "Sängö"
+ ],
+ "slk|Latn": [
+  "opus",
+  "sk",
+  "Slovak",
+  "slovenčina"
+ ],
+ "smo|Latn": [
+  "opus",
+  "sm",
+  "Samoan",
+  "Samoan"
+ ],
+ "sna|Latn": [
+  "opus",
+  "sn",
+  "Shona",
+  "chiShona"
+ ],
+ "sqi|Latn": [
+  "opus",
+  "sq",
+  "Albanian",
+  "shqip"
+ ],
+ "ssw|Latn": [
+  "opus",
+  "ss",
+  "Swati",
+  "siSwati"
+ ],
+ "sot|Latn": [
+  "opus",
+  "st",
+  "Southern Sotho",
+  "Sesotho"
+ ],
+ "swe|Latn": [
+  "opus",
+  "sv",
+  "Swedish",
+  "svenska"
+ ],
+ "swa|Latn": [
+  "opus",
+  "sw",
+  "Swahili",
+  "Kiswahili"
+ ],
+ "tdt|Latn": [
+  "opus",
+  "tdt",
+  "Tetun Dili",
+  "Tetun Dili"
+ ],
+ "tir|Ethi": [
+  "opus",
+  "ti",
+  "Tigrinya",
+  "ትግርኛ"
+ ],
+ "tiv|Latn": [
+  "opus",
+  "tiv",
+  "Tiv",
+  "Tiv"
+ ],
+ "fil|Latn": [
+  "opus",
+  "tl",
+  "Filipino",
+  "Filipino"
+ ],
+ "tll|Latn": [
+  "opus",
+  "tll",
+  "Tetela",
+  "Tetela"
+ ],
+ "tsn|Latn": [
+  "opus",
+  "tn",
+  "Tswana",
+  "Setswana"
+ ],
+ "ton|Latn": [
+  "opus",
+  "to",
+  "Tongan",
+  "lea fakatonga"
+ ],
+ "toi|Latn": [
+  "opus",
+  "toi",
+  "Tonga (Zambia)",
+  "Tonga (Zambia)"
+ ],
+ "tpi|Latn": [
+  "opus",
+  "tpi",
+  "Tok Pisin",
+  "Tok Pisin"
+ ],
+ "tso|Latn": [
+  "opus",
+  "ts",
+  "Tsonga",
+  "Tsonga"
+ ],
+ "tvl|Latn": [
+  "opus",
+  "tvl",
+  "Tuvalu",
+  "Tuvalu"
+ ],
+ "twi|Latn": [
+  "opus",
+  "tw",
+  "Twi",
+  "Akan"
+ ],
+ "tah|Latn": [
+  "opus",
+  "ty",
+  "Tahitian",
+  "Tahitian"
+ ],
+ "ukr|Cyrl": [
+  "opus",
+  "uk",
+  "Ukrainian",
+  "українська"
+ ],
+ "umb|Latn": [
+  "opus",
+  "umb",
+  "Umbundu",
+  "Umbundu"
+ ],
+ "urd|Arab": [
+  "opus",
+  "ur",
+  "Urdu",
+  "اردو"
+ ],
+ "vie|Latn": [
+  "opus",
+  "vi",
+  "Vietnamese",
+  "Tiếng Việt"
+ ],
+ "xho|Latn": [
+  "opus",
+  "xh",
+  "Xhosa",
+  "IsiXhosa"
+ ],
+ "zho|Hans": [
+  "opus",
+  "zh",
+  "Chinese",
+  "中文"
+ ]
+}

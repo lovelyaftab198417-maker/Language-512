@@ -1,0 +1,105 @@
+<main class="shell">
+  <header class="hero">
+    <p class="eyebrow">LANGUAGE-512 · V1 PILOT</p>
+    <h1>Languages, one step at a time.</h1>
+    <p class="intro">Translate between {{ registry()?.actual_count ?? '…' }} registered languages using the offline NLLB engine.</p>
+    <div class="summary" aria-live="polite">
+      @if (registry(); as data) {
+        <strong>{{ data.actual_count }}</strong><span>languages in the current pilot</span>
+        <span class="target">V1 goal: {{ data.target_count }}</span>
+      } @else {
+        <span>Loading pilot count…</span>
+      }
+    </div>
+  </header>
+
+  <section class="panel" aria-labelledby="translate-heading">
+    <div class="panel-head">
+      <div>
+        <p class="eyebrow">TRANSLATE</p>
+        <h2 id="translate-heading">Try a translation</h2>
+      </div>
+    </div>
+
+    @if (registry()) {
+      <div class="translate-grid">
+        <div class="field">
+          <label for="source-lang">From</label>
+          <select id="source-lang" [value]="sourceLang()" (change)="updateSource($event)">
+            @for (language of languageOptions(); track language.id) {
+              <option [value]="language.iso">{{ language.name }} ({{ language.native }})</option>
+            }
+          </select>
+        </div>
+        <button type="button" class="swap" (click)="swapLanguages()" aria-label="Swap languages">⇄</button>
+        <div class="field">
+          <label for="target-lang">To</label>
+          <select id="target-lang" [value]="targetLang()" (change)="updateTarget($event)">
+            @for (language of languageOptions(); track language.id) {
+              <option [value]="language.iso">{{ language.name }} ({{ language.native }})</option>
+            }
+          </select>
+        </div>
+      </div>
+
+      <label for="translate-input">Text</label>
+      <textarea
+        id="translate-input"
+        rows="4"
+        [value]="inputText()"
+        (input)="updateInput($event)"
+        placeholder="Type something to translate…"
+      ></textarea>
+
+      <div class="translate-actions">
+        <button type="button" (click)="translate()" [disabled]="translating() || !inputText().trim()">
+          {{ translating() ? 'Translating…' : 'Translate' }}
+        </button>
+      </div>
+
+      @if (translateError()) {
+        <div class="error" role="alert"><p>{{ translateError() }}</p></div>
+      }
+      @if (outputText()) {
+        <div class="output" aria-live="polite">
+          <p class="eyebrow">RESULT</p>
+          <p class="output-text">{{ outputText() }}</p>
+        </div>
+      }
+    } @else {
+      <p class="status">Load the language registry to start translating.</p>
+    }
+  </section>
+
+  <section class="panel" aria-labelledby="list-heading">
+    <div class="panel-head">
+      <div>
+        <p class="eyebrow">CURRENT REGISTRY</p>
+        <h2 id="list-heading">Available language entries</h2>
+      </div>
+      @if (registry()) { <span class="count">{{ filteredLanguages().length }} shown</span> }
+    </div>
+
+    @if (loading()) {
+      <p class="status" role="status">Loading languages…</p>
+    } @else if (error()) {
+      <div class="error" role="alert">
+        <p>{{ error() }}</p>
+        <button type="button" (click)="loadLanguages()">Retry</button>
+      </div>
+    } @else {
+      <label for="language-search">Search by name or code</label>
+      <input id="language-search" type="search" [value]="query()" (input)="updateQuery($event)" placeholder="Try Hindi, हिन्दी, or hin" />
+      <div class="language-grid">
+        @for (language of filteredLanguages(); track language.id) {
+          <article class="language-card">
+            <div><h3>{{ language.name }}</h3><p lang="und">{{ language.native }}</p></div>
+            <span class="code">{{ language.iso }}</span>
+          </article>
+        } @empty {
+          <p class="status">No languages match this search.</p>
+        }
+      </div>
+    }
+  </section>
+</main>

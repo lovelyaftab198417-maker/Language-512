@@ -1,0 +1,4633 @@
+{
+  "version": "1.0.0",
+  "target_count": 1024,
+  "actual_count": 514,
+  "languages": [
+    {
+      "id": 0,
+      "iso": "eng",
+      "name": "English",
+      "native": "English",
+      "engine": "madlad",
+      "code": "en",
+      "pivot": false
+    },
+    {
+      "id": 1,
+      "iso": "hin",
+      "name": "Hindi",
+      "native": "हिन्दी",
+      "engine": "madlad",
+      "code": "hi",
+      "pivot": false
+    },
+    {
+      "id": 2,
+      "iso": "ben",
+      "name": "Bengali",
+      "native": "বাংলা",
+      "engine": "madlad",
+      "code": "bn",
+      "pivot": false
+    },
+    {
+      "id": 3,
+      "iso": "mar",
+      "name": "Marathi",
+      "native": "मराठी",
+      "engine": "madlad",
+      "code": "mr",
+      "pivot": false
+    },
+    {
+      "id": 4,
+      "iso": "tel",
+      "name": "Telugu",
+      "native": "తెలుగు",
+      "engine": "madlad",
+      "code": "te",
+      "pivot": false
+    },
+    {
+      "id": 5,
+      "iso": "tam",
+      "name": "Tamil",
+      "native": "தமிழ்",
+      "engine": "madlad",
+      "code": "ta",
+      "pivot": false
+    },
+    {
+      "id": 6,
+      "iso": "guj",
+      "name": "Gujarati",
+      "native": "ગુજરાતી",
+      "engine": "madlad",
+      "code": "gu",
+      "pivot": false
+    },
+    {
+      "id": 7,
+      "iso": "urd",
+      "name": "Urdu",
+      "native": "اردو",
+      "engine": "madlad",
+      "code": "ur",
+      "pivot": false
+    },
+    {
+      "id": 8,
+      "iso": "kan",
+      "name": "Kannada",
+      "native": "ಕನ್ನಡ",
+      "engine": "madlad",
+      "code": "kn",
+      "pivot": false
+    },
+    {
+      "id": 9,
+      "iso": "ori",
+      "name": "Odia",
+      "native": "ଓଡ଼ିଆ",
+      "engine": "madlad",
+      "code": "or",
+      "pivot": false
+    },
+    {
+      "id": 10,
+      "iso": "mal",
+      "name": "Malayalam",
+      "native": "മലയാളം",
+      "engine": "madlad",
+      "code": "ml",
+      "pivot": false
+    },
+    {
+      "id": 11,
+      "iso": "pan",
+      "name": "Punjabi",
+      "native": "ਪੰਜਾਬੀ",
+      "engine": "madlad",
+      "code": "pa",
+      "pivot": false
+    },
+    {
+      "id": 12,
+      "iso": "asm",
+      "name": "Assamese",
+      "native": "অসমীয়া",
+      "engine": "madlad",
+      "code": "as",
+      "pivot": false
+    },
+    {
+      "id": 13,
+      "iso": "mai",
+      "name": "Maithili",
+      "native": "मैथिली",
+      "engine": "madlad",
+      "code": "mai",
+      "pivot": false
+    },
+    {
+      "id": 14,
+      "iso": "sat",
+      "name": "Santali",
+      "native": "ᱥᱟᱱᱛᱟᱲᱤ",
+      "engine": "madlad",
+      "code": "sat",
+      "pivot": false
+    },
+    {
+      "id": 15,
+      "iso": "kas",
+      "name": "Kashmiri",
+      "native": "कॉशुर",
+      "engine": "madlad",
+      "code": "ks",
+      "pivot": false
+    },
+    {
+      "id": 16,
+      "iso": "nep",
+      "name": "Nepali",
+      "native": "नेपाली",
+      "engine": "madlad",
+      "code": "ne",
+      "pivot": false
+    },
+    {
+      "id": 17,
+      "iso": "snd",
+      "name": "Sindhi",
+      "native": "سنڌي",
+      "engine": "madlad",
+      "code": "sd",
+      "pivot": false
+    },
+    {
+      "id": 18,
+      "iso": "kok",
+      "name": "Konkani",
+      "native": "कोंकणी",
+      "engine": "madlad",
+      "code": "gom",
+      "pivot": false
+    },
+    {
+      "id": 19,
+      "iso": "doi",
+      "name": "Dogri",
+      "native": "डोगरी",
+      "engine": "madlad",
+      "code": "doi",
+      "pivot": false
+    },
+    {
+      "id": 20,
+      "iso": "mni",
+      "name": "Manipuri",
+      "native": "ꯃꯩꯇꯩꯂꯣꯟ",
+      "engine": "madlad",
+      "code": "mni",
+      "pivot": false
+    },
+    {
+      "id": 21,
+      "iso": "brx",
+      "name": "Bodo",
+      "native": "बड़ो",
+      "engine": "madlad",
+      "code": "brx",
+      "pivot": false
+    },
+    {
+      "id": 22,
+      "iso": "san",
+      "name": "Sanskrit",
+      "native": "संस्कृतम्",
+      "engine": "madlad",
+      "code": "sa",
+      "pivot": false
+    },
+    {
+      "id": 23,
+      "iso": "taq",
+      "name": "Tamasheq",
+      "native": "Tamasheq",
+      "engine": "nllb",
+      "code": "taq_Latn",
+      "pivot": false
+    },
+    {
+      "id": 24,
+      "iso": "tzm",
+      "name": "Central Atlas Tamazight",
+      "native": "Tamaziɣt",
+      "engine": "nllb",
+      "code": "tzm_Tfng",
+      "pivot": false
+    },
+    {
+      "id": 25,
+      "iso": "knc",
+      "name": "Central Kanuri",
+      "native": "Kanuri",
+      "engine": "nllb",
+      "code": "knc_Latn",
+      "pivot": false
+    },
+    {
+      "id": 26,
+      "iso": "fuv",
+      "name": "Nigerian Fulfulde",
+      "native": "Fulfulde",
+      "engine": "nllb",
+      "code": "fuv_Latn",
+      "pivot": false
+    },
+    {
+      "id": 27,
+      "iso": "dik",
+      "name": "Southwestern Dinka",
+      "native": "Thuɔŋjäŋ",
+      "engine": "nllb",
+      "code": "dik_Latn",
+      "pivot": false
+    },
+    {
+      "id": 28,
+      "iso": "kal",
+      "name": "Kalaallisut",
+      "native": "Kalaallisut",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-kl-en",
+      "pivot": true
+    },
+    {
+      "id": 29,
+      "iso": "sme",
+      "name": "Northern Sami",
+      "native": "Davvisámegiella",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-se-en",
+      "pivot": true
+    },
+    {
+      "id": 30,
+      "iso": "ido",
+      "name": "Ido",
+      "native": "Ido",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-io-en",
+      "pivot": true
+    },
+    {
+      "id": 31,
+      "iso": "ina",
+      "name": "Interlingua",
+      "native": "Interlingua",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-ia-en",
+      "pivot": true
+    },
+    {
+      "id": 32,
+      "iso": "vol",
+      "name": "Volapük",
+      "native": "Volapük",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-vo-en",
+      "pivot": true
+    },
+    {
+      "id": 33,
+      "iso": "ace",
+      "name": "Acehnese (Arabic)",
+      "native": "Acehnese (Arabic)",
+      "engine": "nllb",
+      "code": "ace_Arab",
+      "pivot": false
+    },
+    {
+      "id": 34,
+      "iso": "ace-latn",
+      "name": "Acehnese (Latin)",
+      "native": "Acehnese (Latin)",
+      "engine": "nllb",
+      "code": "ace_Latn",
+      "pivot": false
+    },
+    {
+      "id": 35,
+      "iso": "acm",
+      "name": "Mesopotamian Arabic (Arabic)",
+      "native": "Mesopotamian Arabic (Arabic)",
+      "engine": "nllb",
+      "code": "acm_Arab",
+      "pivot": false
+    },
+    {
+      "id": 36,
+      "iso": "acq",
+      "name": "Ta'izzi-Adeni Arabic (Arabic)",
+      "native": "Ta'izzi-Adeni Arabic (Arabic)",
+      "engine": "nllb",
+      "code": "acq_Arab",
+      "pivot": false
+    },
+    {
+      "id": 37,
+      "iso": "aeb",
+      "name": "Tunisian Arabic (Arabic)",
+      "native": "Tunisian Arabic (Arabic)",
+      "engine": "nllb",
+      "code": "aeb_Arab",
+      "pivot": false
+    },
+    {
+      "id": 38,
+      "iso": "afr",
+      "name": "Afrikaans",
+      "native": "Afrikaans",
+      "engine": "nllb",
+      "code": "afr_Latn",
+      "pivot": false
+    },
+    {
+      "id": 39,
+      "iso": "ajp",
+      "name": "South Levantine Arabic (Arabic)",
+      "native": "South Levantine Arabic (Arabic)",
+      "engine": "nllb",
+      "code": "ajp_Arab",
+      "pivot": false
+    },
+    {
+      "id": 40,
+      "iso": "aka",
+      "name": "Akan (Latin)",
+      "native": "Akan (Laatin)",
+      "engine": "nllb",
+      "code": "aka_Latn",
+      "pivot": false
+    },
+    {
+      "id": 41,
+      "iso": "amh",
+      "name": "Amharic",
+      "native": "አማርኛ",
+      "engine": "nllb",
+      "code": "amh_Ethi",
+      "pivot": false
+    },
+    {
+      "id": 42,
+      "iso": "apc",
+      "name": "North Levantine Arabic (Arabic)",
+      "native": "العامية (Arabic)",
+      "engine": "nllb",
+      "code": "apc_Arab",
+      "pivot": false
+    },
+    {
+      "id": 43,
+      "iso": "arb",
+      "name": "Standard Arabic (Arabic)",
+      "native": "العربية",
+      "engine": "nllb",
+      "code": "arb_Arab",
+      "pivot": false
+    },
+    {
+      "id": 44,
+      "iso": "ars",
+      "name": "Najdi Arabic (Arabic)",
+      "native": "Najdi Arabic (Arabic)",
+      "engine": "nllb",
+      "code": "ars_Arab",
+      "pivot": false
+    },
+    {
+      "id": 45,
+      "iso": "ary",
+      "name": "Moroccan Arabic (Arabic)",
+      "native": "Moroccan Arabic (Arabic)",
+      "engine": "nllb",
+      "code": "ary_Arab",
+      "pivot": false
+    },
+    {
+      "id": 46,
+      "iso": "arz",
+      "name": "Egyptian Arabic (Arabic)",
+      "native": "Egyptian Arabic (Arabic)",
+      "engine": "nllb",
+      "code": "arz_Arab",
+      "pivot": false
+    },
+    {
+      "id": 47,
+      "iso": "ast",
+      "name": "Asturian (Latin)",
+      "native": "asturianu (llatín)",
+      "engine": "nllb",
+      "code": "ast_Latn",
+      "pivot": false
+    },
+    {
+      "id": 48,
+      "iso": "awa",
+      "name": "Awadhi (Devanagari)",
+      "native": "Awadhi (Devanagari)",
+      "engine": "nllb",
+      "code": "awa_Deva",
+      "pivot": false
+    },
+    {
+      "id": 49,
+      "iso": "ayr",
+      "name": "Central Aymara (Latin)",
+      "native": "Aymara",
+      "engine": "nllb",
+      "code": "ayr_Latn",
+      "pivot": false
+    },
+    {
+      "id": 50,
+      "iso": "azb",
+      "name": "South Azerbaijani (Arabic)",
+      "native": "South Azerbaijani (Arabic)",
+      "engine": "nllb",
+      "code": "azb_Arab",
+      "pivot": false
+    },
+    {
+      "id": 51,
+      "iso": "azj",
+      "name": "North Azerbaijani (Latin)",
+      "native": "azərbaycan (latın)",
+      "engine": "nllb",
+      "code": "azj_Latn",
+      "pivot": false
+    },
+    {
+      "id": 52,
+      "iso": "bak",
+      "name": "Bashkir (Cyrillic)",
+      "native": "башҡорт теле (Cyrillic)",
+      "engine": "nllb",
+      "code": "bak_Cyrl",
+      "pivot": false
+    },
+    {
+      "id": 53,
+      "iso": "bam",
+      "name": "Bambara (Latin)",
+      "native": "bamanakan (Latin)",
+      "engine": "nllb",
+      "code": "bam_Latn",
+      "pivot": false
+    },
+    {
+      "id": 54,
+      "iso": "ban",
+      "name": "Balinese (Latin)",
+      "native": "Balinese (Latin)",
+      "engine": "nllb",
+      "code": "ban_Latn",
+      "pivot": false
+    },
+    {
+      "id": 55,
+      "iso": "bel",
+      "name": "Belarusian",
+      "native": "беларуская",
+      "engine": "nllb",
+      "code": "bel_Cyrl",
+      "pivot": false
+    },
+    {
+      "id": 56,
+      "iso": "bem",
+      "name": "Bemba (Latin)",
+      "native": "Ichibemba (Latin)",
+      "engine": "nllb",
+      "code": "bem_Latn",
+      "pivot": false
+    },
+    {
+      "id": 57,
+      "iso": "bho",
+      "name": "Bhojpuri (Devanagari)",
+      "native": "भोजपुरी (देवानागारी)",
+      "engine": "nllb",
+      "code": "bho_Deva",
+      "pivot": false
+    },
+    {
+      "id": 58,
+      "iso": "bjn",
+      "name": "Banjar (Arabic)",
+      "native": "Banjar (Arabic)",
+      "engine": "nllb",
+      "code": "bjn_Arab",
+      "pivot": false
+    },
+    {
+      "id": 59,
+      "iso": "bjn-latn",
+      "name": "Banjar (Latin)",
+      "native": "Banjar (Latin)",
+      "engine": "nllb",
+      "code": "bjn_Latn",
+      "pivot": false
+    },
+    {
+      "id": 60,
+      "iso": "bod",
+      "name": "Tibetan (Tibetan)",
+      "native": "བོད་སྐད་ (བོད་ཡིག་)",
+      "engine": "nllb",
+      "code": "bod_Tibt",
+      "pivot": false
+    },
+    {
+      "id": 61,
+      "iso": "bos",
+      "name": "Bosnian",
+      "native": "bosanski",
+      "engine": "nllb",
+      "code": "bos_Latn",
+      "pivot": false
+    },
+    {
+      "id": 62,
+      "iso": "bug",
+      "name": "Buginese (Latin)",
+      "native": "Buginese (Latin)",
+      "engine": "nllb",
+      "code": "bug_Latn",
+      "pivot": false
+    },
+    {
+      "id": 63,
+      "iso": "bul",
+      "name": "Bulgarian",
+      "native": "български",
+      "engine": "nllb",
+      "code": "bul_Cyrl",
+      "pivot": false
+    },
+    {
+      "id": 64,
+      "iso": "cat",
+      "name": "Catalan",
+      "native": "català",
+      "engine": "nllb",
+      "code": "cat_Latn",
+      "pivot": false
+    },
+    {
+      "id": 65,
+      "iso": "ceb",
+      "name": "Cebuano (Latin)",
+      "native": "Cebuano (Latin)",
+      "engine": "nllb",
+      "code": "ceb_Latn",
+      "pivot": false
+    },
+    {
+      "id": 66,
+      "iso": "ces",
+      "name": "Czech",
+      "native": "čeština",
+      "engine": "nllb",
+      "code": "ces_Latn",
+      "pivot": false
+    },
+    {
+      "id": 67,
+      "iso": "cjk",
+      "name": "Chokwe (Latin)",
+      "native": "Chokwe (Latin)",
+      "engine": "nllb",
+      "code": "cjk_Latn",
+      "pivot": false
+    },
+    {
+      "id": 68,
+      "iso": "ckb",
+      "name": "Central Kurdish (Arabic)",
+      "native": "کوردیی ناوەندی (عەرەبی)",
+      "engine": "nllb",
+      "code": "ckb_Arab",
+      "pivot": false
+    },
+    {
+      "id": 69,
+      "iso": "crh",
+      "name": "Crimean Tatar (Latin)",
+      "native": "Crimean Tatar (Latin)",
+      "engine": "nllb",
+      "code": "crh_Latn",
+      "pivot": false
+    },
+    {
+      "id": 70,
+      "iso": "cym",
+      "name": "Welsh",
+      "native": "Cymraeg",
+      "engine": "nllb",
+      "code": "cym_Latn",
+      "pivot": false
+    },
+    {
+      "id": 71,
+      "iso": "dan",
+      "name": "Danish",
+      "native": "dansk",
+      "engine": "nllb",
+      "code": "dan_Latn",
+      "pivot": false
+    },
+    {
+      "id": 72,
+      "iso": "deu",
+      "name": "German",
+      "native": "Deutsch",
+      "engine": "nllb",
+      "code": "deu_Latn",
+      "pivot": false
+    },
+    {
+      "id": 73,
+      "iso": "dyu",
+      "name": "Dyula (Latin)",
+      "native": "Dyula (Latin)",
+      "engine": "nllb",
+      "code": "dyu_Latn",
+      "pivot": false
+    },
+    {
+      "id": 74,
+      "iso": "dzo",
+      "name": "Dzongkha",
+      "native": "རྫོང་ཁ",
+      "engine": "nllb",
+      "code": "dzo_Tibt",
+      "pivot": false
+    },
+    {
+      "id": 75,
+      "iso": "ell",
+      "name": "Greek",
+      "native": "Ελληνικά",
+      "engine": "nllb",
+      "code": "ell_Grek",
+      "pivot": false
+    },
+    {
+      "id": 76,
+      "iso": "epo",
+      "name": "Esperanto",
+      "native": "Esperanto",
+      "engine": "nllb",
+      "code": "epo_Latn",
+      "pivot": false
+    },
+    {
+      "id": 77,
+      "iso": "est",
+      "name": "Estonian",
+      "native": "eesti",
+      "engine": "nllb",
+      "code": "est_Latn",
+      "pivot": false
+    },
+    {
+      "id": 78,
+      "iso": "eus",
+      "name": "Basque",
+      "native": "euskara",
+      "engine": "nllb",
+      "code": "eus_Latn",
+      "pivot": false
+    },
+    {
+      "id": 79,
+      "iso": "ewe",
+      "name": "Ewe (Latin)",
+      "native": "eʋegbe (latingbeŋɔŋlɔ)",
+      "engine": "nllb",
+      "code": "ewe_Latn",
+      "pivot": false
+    },
+    {
+      "id": 80,
+      "iso": "fao",
+      "name": "Faroese",
+      "native": "føroyskt",
+      "engine": "nllb",
+      "code": "fao_Latn",
+      "pivot": false
+    },
+    {
+      "id": 81,
+      "iso": "pes",
+      "name": "Iranian Persian (Arabic)",
+      "native": "فارسی",
+      "engine": "nllb",
+      "code": "pes_Arab",
+      "pivot": false
+    },
+    {
+      "id": 82,
+      "iso": "fij",
+      "name": "Fijian",
+      "native": "Fijian",
+      "engine": "nllb",
+      "code": "fij_Latn",
+      "pivot": false
+    },
+    {
+      "id": 83,
+      "iso": "fin",
+      "name": "Finnish",
+      "native": "suomi",
+      "engine": "nllb",
+      "code": "fin_Latn",
+      "pivot": false
+    },
+    {
+      "id": 84,
+      "iso": "fon",
+      "name": "Fon (Latin)",
+      "native": "Fon (Latin)",
+      "engine": "nllb",
+      "code": "fon_Latn",
+      "pivot": false
+    },
+    {
+      "id": 85,
+      "iso": "fra",
+      "name": "French",
+      "native": "français",
+      "engine": "nllb",
+      "code": "fra_Latn",
+      "pivot": false
+    },
+    {
+      "id": 86,
+      "iso": "fur",
+      "name": "Friulian (Latin)",
+      "native": "furlan (latin)",
+      "engine": "nllb",
+      "code": "fur_Latn",
+      "pivot": false
+    },
+    {
+      "id": 87,
+      "iso": "gla",
+      "name": "Scottish Gaelic (Latin)",
+      "native": "Gàidhlig (Laideann)",
+      "engine": "nllb",
+      "code": "gla_Latn",
+      "pivot": false
+    },
+    {
+      "id": 88,
+      "iso": "gle",
+      "name": "Irish",
+      "native": "Gaeilge",
+      "engine": "nllb",
+      "code": "gle_Latn",
+      "pivot": false
+    },
+    {
+      "id": 89,
+      "iso": "glg",
+      "name": "Galician",
+      "native": "galego",
+      "engine": "nllb",
+      "code": "glg_Latn",
+      "pivot": false
+    },
+    {
+      "id": 90,
+      "iso": "grn",
+      "name": "Guarani",
+      "native": "avañe’ẽ",
+      "engine": "nllb",
+      "code": "grn_Latn",
+      "pivot": false
+    },
+    {
+      "id": 91,
+      "iso": "hat",
+      "name": "Haitian Creole",
+      "native": "Kreyòl Ayisyen",
+      "engine": "nllb",
+      "code": "hat_Latn",
+      "pivot": false
+    },
+    {
+      "id": 92,
+      "iso": "hau",
+      "name": "Hausa (Latin)",
+      "native": "Hausa (Latin)",
+      "engine": "nllb",
+      "code": "hau_Latn",
+      "pivot": false
+    },
+    {
+      "id": 93,
+      "iso": "heb",
+      "name": "Hebrew",
+      "native": "עברית",
+      "engine": "nllb",
+      "code": "heb_Hebr",
+      "pivot": false
+    },
+    {
+      "id": 94,
+      "iso": "hne",
+      "name": "Chhattisgarhi (Devanagari)",
+      "native": "Chhattisgarhi (Devanagari)",
+      "engine": "nllb",
+      "code": "hne_Deva",
+      "pivot": false
+    },
+    {
+      "id": 95,
+      "iso": "hrv",
+      "name": "Croatian",
+      "native": "hrvatski",
+      "engine": "nllb",
+      "code": "hrv_Latn",
+      "pivot": false
+    },
+    {
+      "id": 96,
+      "iso": "hun",
+      "name": "Hungarian",
+      "native": "magyar",
+      "engine": "nllb",
+      "code": "hun_Latn",
+      "pivot": false
+    },
+    {
+      "id": 97,
+      "iso": "hye",
+      "name": "Armenian",
+      "native": "հայերեն",
+      "engine": "nllb",
+      "code": "hye_Armn",
+      "pivot": false
+    },
+    {
+      "id": 98,
+      "iso": "ibo",
+      "name": "Igbo (Latin)",
+      "native": "Igbo (Latin)",
+      "engine": "nllb",
+      "code": "ibo_Latn",
+      "pivot": false
+    },
+    {
+      "id": 99,
+      "iso": "ilo",
+      "name": "Iloko (Latin)",
+      "native": "Ilokano (Latin)",
+      "engine": "nllb",
+      "code": "ilo_Latn",
+      "pivot": false
+    },
+    {
+      "id": 100,
+      "iso": "ind",
+      "name": "Indonesian",
+      "native": "bahasa Indonesia",
+      "engine": "nllb",
+      "code": "ind_Latn",
+      "pivot": false
+    },
+    {
+      "id": 101,
+      "iso": "isl",
+      "name": "Icelandic",
+      "native": "íslenska",
+      "engine": "nllb",
+      "code": "isl_Latn",
+      "pivot": false
+    },
+    {
+      "id": 102,
+      "iso": "ita",
+      "name": "Italian",
+      "native": "italiano",
+      "engine": "nllb",
+      "code": "ita_Latn",
+      "pivot": false
+    },
+    {
+      "id": 103,
+      "iso": "jav",
+      "name": "Javanese (Latin)",
+      "native": "Jawa (Latin)",
+      "engine": "nllb",
+      "code": "jav_Latn",
+      "pivot": false
+    },
+    {
+      "id": 104,
+      "iso": "jpn",
+      "name": "Japanese",
+      "native": "日本語",
+      "engine": "nllb",
+      "code": "jpn_Jpan",
+      "pivot": false
+    },
+    {
+      "id": 105,
+      "iso": "kab",
+      "name": "Kabyle (Latin)",
+      "native": "Taqbaylit (Latin)",
+      "engine": "nllb",
+      "code": "kab_Latn",
+      "pivot": false
+    },
+    {
+      "id": 106,
+      "iso": "kac",
+      "name": "Kachin (Latin)",
+      "native": "Kachin (Latin)",
+      "engine": "nllb",
+      "code": "kac_Latn",
+      "pivot": false
+    },
+    {
+      "id": 107,
+      "iso": "kam",
+      "name": "Kamba (Latin)",
+      "native": "Kikamba (Latin)",
+      "engine": "nllb",
+      "code": "kam_Latn",
+      "pivot": false
+    },
+    {
+      "id": 108,
+      "iso": "kas-deva",
+      "name": "Kashmiri (Devanagari)",
+      "native": "कॉशुर (देवनागरी)",
+      "engine": "nllb",
+      "code": "kas_Deva",
+      "pivot": false
+    },
+    {
+      "id": 109,
+      "iso": "kat",
+      "name": "Georgian",
+      "native": "ქართული",
+      "engine": "nllb",
+      "code": "kat_Geor",
+      "pivot": false
+    },
+    {
+      "id": 110,
+      "iso": "knc-arab",
+      "name": "Central Kanuri (Arabic)",
+      "native": "Kanuri (Arabic)",
+      "engine": "nllb",
+      "code": "knc_Arab",
+      "pivot": false
+    },
+    {
+      "id": 111,
+      "iso": "kaz",
+      "name": "Kazakh",
+      "native": "қазақ тілі",
+      "engine": "nllb",
+      "code": "kaz_Cyrl",
+      "pivot": false
+    },
+    {
+      "id": 112,
+      "iso": "kbp",
+      "name": "Kabiyè (Latin)",
+      "native": "Kabiyè (Latin)",
+      "engine": "nllb",
+      "code": "kbp_Latn",
+      "pivot": false
+    },
+    {
+      "id": 113,
+      "iso": "kea",
+      "name": "Kabuverdianu (Latin)",
+      "native": "kabuverdianu (latinu)",
+      "engine": "nllb",
+      "code": "kea_Latn",
+      "pivot": false
+    },
+    {
+      "id": 114,
+      "iso": "khm",
+      "name": "Khmer",
+      "native": "ខ្មែរ",
+      "engine": "nllb",
+      "code": "khm_Khmr",
+      "pivot": false
+    },
+    {
+      "id": 115,
+      "iso": "kik",
+      "name": "Kikuyu (Latin)",
+      "native": "Gikuyu (Latin)",
+      "engine": "nllb",
+      "code": "kik_Latn",
+      "pivot": false
+    },
+    {
+      "id": 116,
+      "iso": "kin",
+      "name": "Kinyarwanda",
+      "native": "Ikinyarwanda",
+      "engine": "nllb",
+      "code": "kin_Latn",
+      "pivot": false
+    },
+    {
+      "id": 117,
+      "iso": "kir",
+      "name": "Kyrgyz (Cyrillic)",
+      "native": "кыргызча (Кирилл)",
+      "engine": "nllb",
+      "code": "kir_Cyrl",
+      "pivot": false
+    },
+    {
+      "id": 118,
+      "iso": "kmb",
+      "name": "Kimbundu (Latin)",
+      "native": "Kimbundu (Latin)",
+      "engine": "nllb",
+      "code": "kmb_Latn",
+      "pivot": false
+    },
+    {
+      "id": 119,
+      "iso": "kon",
+      "name": "Kongo (Latin)",
+      "native": "Kongo (Latin)",
+      "engine": "nllb",
+      "code": "kon_Latn",
+      "pivot": false
+    },
+    {
+      "id": 120,
+      "iso": "kor",
+      "name": "Korean (Hangul)",
+      "native": "한국어 (한글)",
+      "engine": "nllb",
+      "code": "kor_Hang",
+      "pivot": false
+    },
+    {
+      "id": 121,
+      "iso": "kmr",
+      "name": "Northern Kurdish (Latin)",
+      "native": "kurdî (kurmancî) (latînî)",
+      "engine": "nllb",
+      "code": "kmr_Latn",
+      "pivot": false
+    },
+    {
+      "id": 122,
+      "iso": "lao",
+      "name": "Lao",
+      "native": "ລາວ",
+      "engine": "nllb",
+      "code": "lao_Laoo",
+      "pivot": false
+    },
+    {
+      "id": 123,
+      "iso": "lvs",
+      "name": "Standard Latvian (Latin)",
+      "native": "latviešu",
+      "engine": "nllb",
+      "code": "lvs_Latn",
+      "pivot": false
+    },
+    {
+      "id": 124,
+      "iso": "lij",
+      "name": "Ligurian (Latin)",
+      "native": "ligure (latin)",
+      "engine": "nllb",
+      "code": "lij_Latn",
+      "pivot": false
+    },
+    {
+      "id": 125,
+      "iso": "lim",
+      "name": "Limburgish (Latin)",
+      "native": "Limburgish (Latin)",
+      "engine": "nllb",
+      "code": "lim_Latn",
+      "pivot": false
+    },
+    {
+      "id": 126,
+      "iso": "lin",
+      "name": "Lingala",
+      "native": "lingála",
+      "engine": "nllb",
+      "code": "lin_Latn",
+      "pivot": false
+    },
+    {
+      "id": 127,
+      "iso": "lit",
+      "name": "Lithuanian",
+      "native": "lietuvių",
+      "engine": "nllb",
+      "code": "lit_Latn",
+      "pivot": false
+    },
+    {
+      "id": 128,
+      "iso": "lmo",
+      "name": "Lombard (Latin)",
+      "native": "Lombard (Latin)",
+      "engine": "nllb",
+      "code": "lmo_Latn",
+      "pivot": false
+    },
+    {
+      "id": 129,
+      "iso": "ltg",
+      "name": "Latgalian (Latin)",
+      "native": "Latgalian (Latin)",
+      "engine": "nllb",
+      "code": "ltg_Latn",
+      "pivot": false
+    },
+    {
+      "id": 130,
+      "iso": "ltz",
+      "name": "Luxembourgish",
+      "native": "Lëtzebuergesch",
+      "engine": "nllb",
+      "code": "ltz_Latn",
+      "pivot": false
+    },
+    {
+      "id": 131,
+      "iso": "lua",
+      "name": "Luba-Lulua (Latin)",
+      "native": "Luba-Lulua (Latin)",
+      "engine": "nllb",
+      "code": "lua_Latn",
+      "pivot": false
+    },
+    {
+      "id": 132,
+      "iso": "lug",
+      "name": "Ganda (Latin)",
+      "native": "Luganda (Latin)",
+      "engine": "nllb",
+      "code": "lug_Latn",
+      "pivot": false
+    },
+    {
+      "id": 133,
+      "iso": "luo",
+      "name": "Luo (Kenya and Tanzania) (Latin)",
+      "native": "Dholuo (Latin)",
+      "engine": "nllb",
+      "code": "luo_Latn",
+      "pivot": false
+    },
+    {
+      "id": 134,
+      "iso": "lus",
+      "name": "Mizo (Latin)",
+      "native": "Mizo (Latin)",
+      "engine": "nllb",
+      "code": "lus_Latn",
+      "pivot": false
+    },
+    {
+      "id": 135,
+      "iso": "mag",
+      "name": "Magahi (Devanagari)",
+      "native": "Magahi (Devanagari)",
+      "engine": "nllb",
+      "code": "mag_Deva",
+      "pivot": false
+    },
+    {
+      "id": 136,
+      "iso": "min",
+      "name": "Minangkabau (Latin)",
+      "native": "Minangkabau (Latin)",
+      "engine": "nllb",
+      "code": "min_Latn",
+      "pivot": false
+    },
+    {
+      "id": 137,
+      "iso": "mkd",
+      "name": "Macedonian",
+      "native": "македонски",
+      "engine": "nllb",
+      "code": "mkd_Cyrl",
+      "pivot": false
+    },
+    {
+      "id": 138,
+      "iso": "plt",
+      "name": "Plateau Malagasy (Latin)",
+      "native": "Malagasy",
+      "engine": "nllb",
+      "code": "plt_Latn",
+      "pivot": false
+    },
+    {
+      "id": 139,
+      "iso": "mlt",
+      "name": "Maltese",
+      "native": "Malti",
+      "engine": "nllb",
+      "code": "mlt_Latn",
+      "pivot": false
+    },
+    {
+      "id": 140,
+      "iso": "khk",
+      "name": "Halh Mongolian (Cyrillic)",
+      "native": "монгол (кирилл)",
+      "engine": "nllb",
+      "code": "khk_Cyrl",
+      "pivot": false
+    },
+    {
+      "id": 141,
+      "iso": "mos",
+      "name": "Mossi (Latin)",
+      "native": "Mossi (Latin)",
+      "engine": "nllb",
+      "code": "mos_Latn",
+      "pivot": false
+    },
+    {
+      "id": 142,
+      "iso": "mri",
+      "name": "Māori (Latin)",
+      "native": "Māori (Rātini)",
+      "engine": "nllb",
+      "code": "mri_Latn",
+      "pivot": false
+    },
+    {
+      "id": 143,
+      "iso": "zsm",
+      "name": "Standard Malay (Latin)",
+      "native": "bahasa Malaysia",
+      "engine": "nllb",
+      "code": "zsm_Latn",
+      "pivot": false
+    },
+    {
+      "id": 144,
+      "iso": "mya",
+      "name": "Burmese",
+      "native": "မြန်မာ",
+      "engine": "nllb",
+      "code": "mya_Mymr",
+      "pivot": false
+    },
+    {
+      "id": 145,
+      "iso": "nld",
+      "name": "Dutch",
+      "native": "Nederlands",
+      "engine": "nllb",
+      "code": "nld_Latn",
+      "pivot": false
+    },
+    {
+      "id": 146,
+      "iso": "nno",
+      "name": "Norwegian Nynorsk",
+      "native": "norsk nynorsk",
+      "engine": "nllb",
+      "code": "nno_Latn",
+      "pivot": false
+    },
+    {
+      "id": 147,
+      "iso": "nob",
+      "name": "Norwegian Bokmål",
+      "native": "norsk bokmål",
+      "engine": "nllb",
+      "code": "nob_Latn",
+      "pivot": false
+    },
+    {
+      "id": 148,
+      "iso": "npi",
+      "name": "Nepali (individual language) (Devanagari)",
+      "native": "नेपाली",
+      "engine": "nllb",
+      "code": "npi_Deva",
+      "pivot": false
+    },
+    {
+      "id": 149,
+      "iso": "nso",
+      "name": "Northern Sotho",
+      "native": "Sesotho sa Leboa",
+      "engine": "nllb",
+      "code": "nso_Latn",
+      "pivot": false
+    },
+    {
+      "id": 150,
+      "iso": "nus",
+      "name": "Nuer (Latin)",
+      "native": "Thok Nath (Latin)",
+      "engine": "nllb",
+      "code": "nus_Latn",
+      "pivot": false
+    },
+    {
+      "id": 151,
+      "iso": "nya",
+      "name": "Nyanja",
+      "native": "Nyanja",
+      "engine": "nllb",
+      "code": "nya_Latn",
+      "pivot": false
+    },
+    {
+      "id": 152,
+      "iso": "oci",
+      "name": "Occitan (Latin)",
+      "native": "occitan (latin)",
+      "engine": "nllb",
+      "code": "oci_Latn",
+      "pivot": false
+    },
+    {
+      "id": 153,
+      "iso": "gaz",
+      "name": "West Central Oromo (Latin)",
+      "native": "Oromoo",
+      "engine": "nllb",
+      "code": "gaz_Latn",
+      "pivot": false
+    },
+    {
+      "id": 154,
+      "iso": "ory",
+      "name": "Odia (individual language) (Odia)",
+      "native": "ଓଡ଼ିଆ",
+      "engine": "nllb",
+      "code": "ory_Orya",
+      "pivot": false
+    },
+    {
+      "id": 155,
+      "iso": "pag",
+      "name": "Pangasinan (Latin)",
+      "native": "Pangasinan (Latin)",
+      "engine": "nllb",
+      "code": "pag_Latn",
+      "pivot": false
+    },
+    {
+      "id": 156,
+      "iso": "pap",
+      "name": "Papiamento (Latin)",
+      "native": "Papiamentu (Latin)",
+      "engine": "nllb",
+      "code": "pap_Latn",
+      "pivot": false
+    },
+    {
+      "id": 157,
+      "iso": "pol",
+      "name": "Polish",
+      "native": "polski",
+      "engine": "nllb",
+      "code": "pol_Latn",
+      "pivot": false
+    },
+    {
+      "id": 158,
+      "iso": "por",
+      "name": "Portuguese",
+      "native": "português",
+      "engine": "nllb",
+      "code": "por_Latn",
+      "pivot": false
+    },
+    {
+      "id": 159,
+      "iso": "fas",
+      "name": "Persian (Afghanistan)",
+      "native": "فارسی (افغانستان)",
+      "engine": "nllb",
+      "code": "prs_Arab",
+      "pivot": false
+    },
+    {
+      "id": 160,
+      "iso": "pbt",
+      "name": "Southern Pashto (Arabic)",
+      "native": "Southern Pashto (Arabic)",
+      "engine": "nllb",
+      "code": "pbt_Arab",
+      "pivot": false
+    },
+    {
+      "id": 161,
+      "iso": "quy",
+      "name": "Ayacucho Quechua (Latin)",
+      "native": "Ayacucho Quechua (Latin)",
+      "engine": "nllb",
+      "code": "quy_Latn",
+      "pivot": false
+    },
+    {
+      "id": 162,
+      "iso": "ron",
+      "name": "Romanian",
+      "native": "română",
+      "engine": "nllb",
+      "code": "ron_Latn",
+      "pivot": false
+    },
+    {
+      "id": 163,
+      "iso": "run",
+      "name": "Rundi",
+      "native": "Ikirundi",
+      "engine": "nllb",
+      "code": "run_Latn",
+      "pivot": false
+    },
+    {
+      "id": 164,
+      "iso": "rus",
+      "name": "Russian",
+      "native": "русский",
+      "engine": "nllb",
+      "code": "rus_Cyrl",
+      "pivot": false
+    },
+    {
+      "id": 165,
+      "iso": "sag",
+      "name": "Sango",
+      "native": "Sängö",
+      "engine": "nllb",
+      "code": "sag_Latn",
+      "pivot": false
+    },
+    {
+      "id": 166,
+      "iso": "sat-beng",
+      "name": "Santali (Bangla)",
+      "native": "Santali (Bangla)",
+      "engine": "nllb",
+      "code": "sat_Beng",
+      "pivot": false
+    },
+    {
+      "id": 167,
+      "iso": "scn",
+      "name": "Sicilian (Latin)",
+      "native": "sicilianu (Latin)",
+      "engine": "nllb",
+      "code": "scn_Latn",
+      "pivot": false
+    },
+    {
+      "id": 168,
+      "iso": "shn",
+      "name": "Shan (Myanmar)",
+      "native": "တႆး (မျၢၼ်ႇမႃႇ)",
+      "engine": "nllb",
+      "code": "shn_Mymr",
+      "pivot": false
+    },
+    {
+      "id": 169,
+      "iso": "sin",
+      "name": "Sinhala",
+      "native": "සිංහල",
+      "engine": "nllb",
+      "code": "sin_Sinh",
+      "pivot": false
+    },
+    {
+      "id": 170,
+      "iso": "slk",
+      "name": "Slovak",
+      "native": "slovenčina",
+      "engine": "nllb",
+      "code": "slk_Latn",
+      "pivot": false
+    },
+    {
+      "id": 171,
+      "iso": "slv",
+      "name": "Slovenian",
+      "native": "slovenščina",
+      "engine": "nllb",
+      "code": "slv_Latn",
+      "pivot": false
+    },
+    {
+      "id": 172,
+      "iso": "smo",
+      "name": "Samoan",
+      "native": "Samoan",
+      "engine": "nllb",
+      "code": "smo_Latn",
+      "pivot": false
+    },
+    {
+      "id": 173,
+      "iso": "sna",
+      "name": "Shona (Latin)",
+      "native": "chiShona (Latin)",
+      "engine": "nllb",
+      "code": "sna_Latn",
+      "pivot": false
+    },
+    {
+      "id": 174,
+      "iso": "som",
+      "name": "Somali",
+      "native": "Soomaali",
+      "engine": "nllb",
+      "code": "som_Latn",
+      "pivot": false
+    },
+    {
+      "id": 175,
+      "iso": "sot",
+      "name": "Southern Sotho",
+      "native": "Sesotho",
+      "engine": "nllb",
+      "code": "sot_Latn",
+      "pivot": false
+    },
+    {
+      "id": 176,
+      "iso": "spa",
+      "name": "Spanish",
+      "native": "español",
+      "engine": "nllb",
+      "code": "spa_Latn",
+      "pivot": false
+    },
+    {
+      "id": 177,
+      "iso": "als",
+      "name": "Tosk Albanian (Latin)",
+      "native": "shqip",
+      "engine": "nllb",
+      "code": "als_Latn",
+      "pivot": false
+    },
+    {
+      "id": 178,
+      "iso": "srd",
+      "name": "Sardinian (Latin)",
+      "native": "sardu (latinu)",
+      "engine": "nllb",
+      "code": "srd_Latn",
+      "pivot": false
+    },
+    {
+      "id": 179,
+      "iso": "srp",
+      "name": "Serbian (Cyrillic)",
+      "native": "српски (ћирилица)",
+      "engine": "nllb",
+      "code": "srp_Cyrl",
+      "pivot": false
+    },
+    {
+      "id": 180,
+      "iso": "ssw",
+      "name": "Swati",
+      "native": "siSwati",
+      "engine": "nllb",
+      "code": "ssw_Latn",
+      "pivot": false
+    },
+    {
+      "id": 181,
+      "iso": "sun",
+      "name": "Sundanese (Latin)",
+      "native": "Basa Sunda (Latin)",
+      "engine": "nllb",
+      "code": "sun_Latn",
+      "pivot": false
+    },
+    {
+      "id": 182,
+      "iso": "swe",
+      "name": "Swedish",
+      "native": "svenska",
+      "engine": "nllb",
+      "code": "swe_Latn",
+      "pivot": false
+    },
+    {
+      "id": 183,
+      "iso": "swh",
+      "name": "Swahili (individual language) (Latin)",
+      "native": "Kiswahili",
+      "engine": "nllb",
+      "code": "swh_Latn",
+      "pivot": false
+    },
+    {
+      "id": 184,
+      "iso": "szl",
+      "name": "Silesian (Latin)",
+      "native": "ślōnski (łacińske)",
+      "engine": "nllb",
+      "code": "szl_Latn",
+      "pivot": false
+    },
+    {
+      "id": 185,
+      "iso": "tat",
+      "name": "Tatar (Cyrillic)",
+      "native": "татар (кирилл)",
+      "engine": "nllb",
+      "code": "tat_Cyrl",
+      "pivot": false
+    },
+    {
+      "id": 186,
+      "iso": "tgk",
+      "name": "Tajik (Cyrillic)",
+      "native": "тоҷикӣ (Кириллӣ)",
+      "engine": "nllb",
+      "code": "tgk_Cyrl",
+      "pivot": false
+    },
+    {
+      "id": 187,
+      "iso": "fil",
+      "name": "Filipino (Latin)",
+      "native": "Filipino (Latin)",
+      "engine": "nllb",
+      "code": "tgl_Latn",
+      "pivot": false
+    },
+    {
+      "id": 188,
+      "iso": "tha",
+      "name": "Thai",
+      "native": "ไทย",
+      "engine": "nllb",
+      "code": "tha_Thai",
+      "pivot": false
+    },
+    {
+      "id": 189,
+      "iso": "tir",
+      "name": "Tigrinya",
+      "native": "ትግርኛ",
+      "engine": "nllb",
+      "code": "tir_Ethi",
+      "pivot": false
+    },
+    {
+      "id": 190,
+      "iso": "taq-tfng",
+      "name": "Tamasheq (Tifinagh)",
+      "native": "Tamasheq (Tifinagh)",
+      "engine": "nllb",
+      "code": "taq_Tfng",
+      "pivot": false
+    },
+    {
+      "id": 191,
+      "iso": "tpi",
+      "name": "Tok Pisin",
+      "native": "Tok Pisin",
+      "engine": "nllb",
+      "code": "tpi_Latn",
+      "pivot": false
+    },
+    {
+      "id": 192,
+      "iso": "tsn",
+      "name": "Tswana",
+      "native": "Setswana",
+      "engine": "nllb",
+      "code": "tsn_Latn",
+      "pivot": false
+    },
+    {
+      "id": 193,
+      "iso": "tso",
+      "name": "Tsonga",
+      "native": "Tsonga",
+      "engine": "nllb",
+      "code": "tso_Latn",
+      "pivot": false
+    },
+    {
+      "id": 194,
+      "iso": "tuk",
+      "name": "Turkmen (Latin)",
+      "native": "türkmen dili (Latyn elipbiýi)",
+      "engine": "nllb",
+      "code": "tuk_Latn",
+      "pivot": false
+    },
+    {
+      "id": 195,
+      "iso": "tum",
+      "name": "Tumbuka (Latin)",
+      "native": "Tumbuka (Latin)",
+      "engine": "nllb",
+      "code": "tum_Latn",
+      "pivot": false
+    },
+    {
+      "id": 196,
+      "iso": "tur",
+      "name": "Turkish",
+      "native": "Türkçe",
+      "engine": "nllb",
+      "code": "tur_Latn",
+      "pivot": false
+    },
+    {
+      "id": 197,
+      "iso": "twi",
+      "name": "Twi (Latin)",
+      "native": "Akan (Laatin)",
+      "engine": "nllb",
+      "code": "twi_Latn",
+      "pivot": false
+    },
+    {
+      "id": 198,
+      "iso": "tzm-tfng",
+      "name": "Central Atlas Tamazight (Tifinagh)",
+      "native": "Central Atlas Tamazight (Tifinagh)",
+      "engine": "nllb",
+      "code": "tzm_Tfng",
+      "pivot": false
+    },
+    {
+      "id": 199,
+      "iso": "uig",
+      "name": "Uyghur (Arabic)",
+      "native": "ئۇيغۇرچە (ئەرەب)",
+      "engine": "nllb",
+      "code": "uig_Arab",
+      "pivot": false
+    },
+    {
+      "id": 200,
+      "iso": "ukr",
+      "name": "Ukrainian",
+      "native": "українська",
+      "engine": "nllb",
+      "code": "ukr_Cyrl",
+      "pivot": false
+    },
+    {
+      "id": 201,
+      "iso": "umb",
+      "name": "Umbundu (Latin)",
+      "native": "Umbundu (Latin)",
+      "engine": "nllb",
+      "code": "umb_Latn",
+      "pivot": false
+    },
+    {
+      "id": 202,
+      "iso": "uzn",
+      "name": "Northern Uzbek (Latin)",
+      "native": "o‘zbek (lotin)",
+      "engine": "nllb",
+      "code": "uzn_Latn",
+      "pivot": false
+    },
+    {
+      "id": 203,
+      "iso": "vec",
+      "name": "Venetian (Latin)",
+      "native": "veneto (latin)",
+      "engine": "nllb",
+      "code": "vec_Latn",
+      "pivot": false
+    },
+    {
+      "id": 204,
+      "iso": "vie",
+      "name": "Vietnamese",
+      "native": "Tiếng Việt",
+      "engine": "nllb",
+      "code": "vie_Latn",
+      "pivot": false
+    },
+    {
+      "id": 205,
+      "iso": "war",
+      "name": "Waray (Latin)",
+      "native": "Waray (Latin)",
+      "engine": "nllb",
+      "code": "war_Latn",
+      "pivot": false
+    },
+    {
+      "id": 206,
+      "iso": "wol",
+      "name": "Wolof (Latin)",
+      "native": "Wolof (Latin)",
+      "engine": "nllb",
+      "code": "wol_Latn",
+      "pivot": false
+    },
+    {
+      "id": 207,
+      "iso": "xho",
+      "name": "Xhosa",
+      "native": "IsiXhosa",
+      "engine": "nllb",
+      "code": "xho_Latn",
+      "pivot": false
+    },
+    {
+      "id": 208,
+      "iso": "ydd",
+      "name": "Eastern Yiddish (Hebrew)",
+      "native": "ייִדיש",
+      "engine": "nllb",
+      "code": "ydd_Hebr",
+      "pivot": false
+    },
+    {
+      "id": 209,
+      "iso": "yor",
+      "name": "Yoruba (Latin)",
+      "native": "Èdè Yorùbá (Èdè Látìn)",
+      "engine": "nllb",
+      "code": "yor_Latn",
+      "pivot": false
+    },
+    {
+      "id": 210,
+      "iso": "yue",
+      "name": "Cantonese (Traditional)",
+      "native": "粵語（繁體）",
+      "engine": "nllb",
+      "code": "yue_Hant",
+      "pivot": false
+    },
+    {
+      "id": 211,
+      "iso": "zho",
+      "name": "Chinese (Simplified)",
+      "native": "中文（简体）",
+      "engine": "nllb",
+      "code": "zho_Hans",
+      "pivot": false
+    },
+    {
+      "id": 212,
+      "iso": "zho-hant",
+      "name": "Chinese (Traditional)",
+      "native": "中文（繁體）",
+      "engine": "nllb",
+      "code": "zho_Hant",
+      "pivot": false
+    },
+    {
+      "id": 213,
+      "iso": "zul",
+      "name": "Zulu",
+      "native": "isiZulu",
+      "engine": "nllb",
+      "code": "zul_Latn",
+      "pivot": false
+    },
+    {
+      "id": 214,
+      "iso": "abt",
+      "name": "Ambulas",
+      "native": "Ambulas",
+      "engine": "madlad",
+      "code": "abt",
+      "pivot": false
+    },
+    {
+      "id": 215,
+      "iso": "acf",
+      "name": "Saint Lucian Creole French",
+      "native": "Saint Lucian Creole French",
+      "engine": "madlad",
+      "code": "acf",
+      "pivot": false
+    },
+    {
+      "id": 216,
+      "iso": "ada",
+      "name": "Adangme",
+      "native": "Adangme",
+      "engine": "madlad",
+      "code": "ada",
+      "pivot": false
+    },
+    {
+      "id": 217,
+      "iso": "adh",
+      "name": "Adhola",
+      "native": "Adhola",
+      "engine": "madlad",
+      "code": "adh",
+      "pivot": false
+    },
+    {
+      "id": 218,
+      "iso": "ady",
+      "name": "Adyghe",
+      "native": "Adyghe",
+      "engine": "madlad",
+      "code": "ady",
+      "pivot": false
+    },
+    {
+      "id": 219,
+      "iso": "agr",
+      "name": "Aguaruna",
+      "native": "Aguaruna",
+      "engine": "madlad",
+      "code": "agr",
+      "pivot": false
+    },
+    {
+      "id": 220,
+      "iso": "ahk",
+      "name": "Akha",
+      "native": "Akha",
+      "engine": "madlad",
+      "code": "ahk",
+      "pivot": false
+    },
+    {
+      "id": 221,
+      "iso": "akb",
+      "name": "Batak Angkola",
+      "native": "Batak Angkola",
+      "engine": "madlad",
+      "code": "akb",
+      "pivot": false
+    },
+    {
+      "id": 222,
+      "iso": "alt",
+      "name": "Southern Altai",
+      "native": "Southern Altai",
+      "engine": "madlad",
+      "code": "alt",
+      "pivot": false
+    },
+    {
+      "id": 223,
+      "iso": "alz",
+      "name": "Alur",
+      "native": "Alur",
+      "engine": "madlad",
+      "code": "alz",
+      "pivot": false
+    },
+    {
+      "id": 224,
+      "iso": "amu",
+      "name": "Guerrero Amuzgo",
+      "native": "Guerrero Amuzgo",
+      "engine": "madlad",
+      "code": "amu",
+      "pivot": false
+    },
+    {
+      "id": 225,
+      "iso": "ang",
+      "name": "Old English",
+      "native": "Ænglisc",
+      "engine": "madlad",
+      "code": "ang",
+      "pivot": false
+    },
+    {
+      "id": 226,
+      "iso": "ann",
+      "name": "Obolo",
+      "native": "Obolo",
+      "engine": "madlad",
+      "code": "ann",
+      "pivot": false
+    },
+    {
+      "id": 227,
+      "iso": "ape",
+      "name": "Bukiyip",
+      "native": "Bukiyip",
+      "engine": "madlad",
+      "code": "ape",
+      "pivot": false
+    },
+    {
+      "id": 228,
+      "iso": "ara",
+      "name": "Arabic",
+      "native": "العربية",
+      "engine": "madlad",
+      "code": "ar",
+      "pivot": false
+    },
+    {
+      "id": 229,
+      "iso": "arn",
+      "name": "Mapuche",
+      "native": "Mapudungun",
+      "engine": "madlad",
+      "code": "arn",
+      "pivot": false
+    },
+    {
+      "id": 230,
+      "iso": "ava",
+      "name": "Avaric",
+      "native": "Avaric",
+      "engine": "madlad",
+      "code": "av",
+      "pivot": false
+    },
+    {
+      "id": 231,
+      "iso": "aym",
+      "name": "Aymara",
+      "native": "Aymara",
+      "engine": "madlad",
+      "code": "ay",
+      "pivot": false
+    },
+    {
+      "id": 232,
+      "iso": "aze",
+      "name": "Azerbaijani",
+      "native": "azərbaycan",
+      "engine": "madlad",
+      "code": "az",
+      "pivot": false
+    },
+    {
+      "id": 233,
+      "iso": "aze-latn-ru",
+      "name": "Azerbaijani",
+      "native": "azərbaycan",
+      "engine": "madlad",
+      "code": "az_RU",
+      "pivot": false
+    },
+    {
+      "id": 234,
+      "iso": "bas",
+      "name": "Basaa",
+      "native": "Ɓàsàa",
+      "engine": "madlad",
+      "code": "bas",
+      "pivot": false
+    },
+    {
+      "id": 235,
+      "iso": "bbc",
+      "name": "Batak Toba",
+      "native": "Batak Toba",
+      "engine": "madlad",
+      "code": "bbc",
+      "pivot": false
+    },
+    {
+      "id": 236,
+      "iso": "bci",
+      "name": "Baoulé",
+      "native": "Baoulé",
+      "engine": "madlad",
+      "code": "bci",
+      "pivot": false
+    },
+    {
+      "id": 237,
+      "iso": "ber",
+      "name": "Berber languages",
+      "native": "Berber languages",
+      "engine": "madlad",
+      "code": "ber",
+      "pivot": false
+    },
+    {
+      "id": 238,
+      "iso": "bew",
+      "name": "Betawi",
+      "native": "Betawi",
+      "engine": "madlad",
+      "code": "bew",
+      "pivot": false
+    },
+    {
+      "id": 239,
+      "iso": "bul-latn",
+      "name": "Bulgarian (Latin)",
+      "native": "Bulgarian (Latin)",
+      "engine": "madlad",
+      "code": "bg_Latn",
+      "pivot": false
+    },
+    {
+      "id": 240,
+      "iso": "bgp",
+      "name": "Eastern Balochi",
+      "native": "Eastern Balochi",
+      "engine": "madlad",
+      "code": "bgp",
+      "pivot": false
+    },
+    {
+      "id": 241,
+      "iso": "bis",
+      "name": "Bislama",
+      "native": "Bislama",
+      "engine": "madlad",
+      "code": "bi",
+      "pivot": false
+    },
+    {
+      "id": 242,
+      "iso": "bik",
+      "name": "Bikol",
+      "native": "Bikol",
+      "engine": "madlad",
+      "code": "bik",
+      "pivot": false
+    },
+    {
+      "id": 243,
+      "iso": "bim",
+      "name": "Bimoba",
+      "native": "Bimoba",
+      "engine": "madlad",
+      "code": "bim",
+      "pivot": false
+    },
+    {
+      "id": 244,
+      "iso": "ben-latn",
+      "name": "Bangla (Latin)",
+      "native": "Bangla (Latin)",
+      "engine": "madlad",
+      "code": "bn_Latn",
+      "pivot": false
+    },
+    {
+      "id": 245,
+      "iso": "bqc",
+      "name": "Boko (Benin)",
+      "native": "Boko (Benin)",
+      "engine": "madlad",
+      "code": "bqc",
+      "pivot": false
+    },
+    {
+      "id": 246,
+      "iso": "bre",
+      "name": "Breton",
+      "native": "brezhoneg",
+      "engine": "madlad",
+      "code": "br",
+      "pivot": false
+    },
+    {
+      "id": 247,
+      "iso": "bru",
+      "name": "Eastern Bru",
+      "native": "Eastern Bru",
+      "engine": "madlad",
+      "code": "bru",
+      "pivot": false
+    },
+    {
+      "id": 248,
+      "iso": "bts",
+      "name": "Batak Simalungun",
+      "native": "Batak Simalungun",
+      "engine": "madlad",
+      "code": "bts",
+      "pivot": false
+    },
+    {
+      "id": 249,
+      "iso": "btx",
+      "name": "Batak Karo",
+      "native": "Batak Karo",
+      "engine": "madlad",
+      "code": "btx",
+      "pivot": false
+    },
+    {
+      "id": 250,
+      "iso": "bua",
+      "name": "Buriat",
+      "native": "Buriat",
+      "engine": "madlad",
+      "code": "bua",
+      "pivot": false
+    },
+    {
+      "id": 251,
+      "iso": "bum",
+      "name": "Bulu",
+      "native": "Bulu",
+      "engine": "madlad",
+      "code": "bum",
+      "pivot": false
+    },
+    {
+      "id": 252,
+      "iso": "bus",
+      "name": "Bokobaru",
+      "native": "Bokobaru",
+      "engine": "madlad",
+      "code": "bus",
+      "pivot": false
+    },
+    {
+      "id": 253,
+      "iso": "bzj",
+      "name": "Belize Kriol English",
+      "native": "Belize Kriol English",
+      "engine": "madlad",
+      "code": "bzj",
+      "pivot": false
+    },
+    {
+      "id": 254,
+      "iso": "cab",
+      "name": "Garifuna",
+      "native": "Garifuna",
+      "engine": "madlad",
+      "code": "cab",
+      "pivot": false
+    },
+    {
+      "id": 255,
+      "iso": "cac",
+      "name": "Chuj",
+      "native": "Chuj",
+      "engine": "madlad",
+      "code": "cac",
+      "pivot": false
+    },
+    {
+      "id": 256,
+      "iso": "cak",
+      "name": "Kaqchikel",
+      "native": "Kaqchikel",
+      "engine": "madlad",
+      "code": "cak",
+      "pivot": false
+    },
+    {
+      "id": 257,
+      "iso": "cbk",
+      "name": "Chavacano",
+      "native": "Chavacano",
+      "engine": "madlad",
+      "code": "cbk",
+      "pivot": false
+    },
+    {
+      "id": 258,
+      "iso": "cce",
+      "name": "Chopi",
+      "native": "Chopi",
+      "engine": "madlad",
+      "code": "cce",
+      "pivot": false
+    },
+    {
+      "id": 259,
+      "iso": "che",
+      "name": "Chechen",
+      "native": "нохчийн",
+      "engine": "madlad",
+      "code": "ce",
+      "pivot": false
+    },
+    {
+      "id": 260,
+      "iso": "cfm",
+      "name": "Falam Chin",
+      "native": "Falam Chin",
+      "engine": "madlad",
+      "code": "cfm",
+      "pivot": false
+    },
+    {
+      "id": 261,
+      "iso": "cha",
+      "name": "Chamorro",
+      "native": "Chamorro",
+      "engine": "madlad",
+      "code": "ch",
+      "pivot": false
+    },
+    {
+      "id": 262,
+      "iso": "chk",
+      "name": "Chuukese",
+      "native": "Chuukese",
+      "engine": "madlad",
+      "code": "chk",
+      "pivot": false
+    },
+    {
+      "id": 263,
+      "iso": "chm",
+      "name": "Mari",
+      "native": "Mari",
+      "engine": "madlad",
+      "code": "chm",
+      "pivot": false
+    },
+    {
+      "id": 264,
+      "iso": "chr",
+      "name": "Cherokee",
+      "native": "ᏣᎳᎩ",
+      "engine": "madlad",
+      "code": "chr",
+      "pivot": false
+    },
+    {
+      "id": 265,
+      "iso": "cnh",
+      "name": "Hakha Chin",
+      "native": "Hakha Chin",
+      "engine": "madlad",
+      "code": "cnh",
+      "pivot": false
+    },
+    {
+      "id": 266,
+      "iso": "cos",
+      "name": "Corsican",
+      "native": "corsu",
+      "engine": "madlad",
+      "code": "co",
+      "pivot": false
+    },
+    {
+      "id": 267,
+      "iso": "cre",
+      "name": "Cree (Latin)",
+      "native": "Cree (Latin)",
+      "engine": "madlad",
+      "code": "cr_Latn",
+      "pivot": false
+    },
+    {
+      "id": 268,
+      "iso": "crh-cyrl",
+      "name": "Crimean Tatar",
+      "native": "Crimean Tatar",
+      "engine": "madlad",
+      "code": "crh",
+      "pivot": false
+    },
+    {
+      "id": 269,
+      "iso": "crs",
+      "name": "Seselwa Creole French",
+      "native": "Seselwa Creole French",
+      "engine": "madlad",
+      "code": "crs",
+      "pivot": false
+    },
+    {
+      "id": 270,
+      "iso": "ctd",
+      "name": "Tedim Chin (Latin)",
+      "native": "Tedim Chin (Latin)",
+      "engine": "madlad",
+      "code": "ctd_Latn",
+      "pivot": false
+    },
+    {
+      "id": 271,
+      "iso": "ctu",
+      "name": "Chol",
+      "native": "Chol",
+      "engine": "madlad",
+      "code": "ctu",
+      "pivot": false
+    },
+    {
+      "id": 272,
+      "iso": "cuk",
+      "name": "San Blas Kuna",
+      "native": "San Blas Kuna",
+      "engine": "madlad",
+      "code": "cuk",
+      "pivot": false
+    },
+    {
+      "id": 273,
+      "iso": "chv",
+      "name": "Chuvash",
+      "native": "чӑваш",
+      "engine": "madlad",
+      "code": "cv",
+      "pivot": false
+    },
+    {
+      "id": 274,
+      "iso": "din",
+      "name": "Dinka",
+      "native": "Dinka",
+      "engine": "madlad",
+      "code": "din",
+      "pivot": false
+    },
+    {
+      "id": 275,
+      "iso": "dje",
+      "name": "Zarma",
+      "native": "Zarmaciine",
+      "engine": "madlad",
+      "code": "dje",
+      "pivot": false
+    },
+    {
+      "id": 276,
+      "iso": "djk",
+      "name": "Eastern Maroon Creole",
+      "native": "Eastern Maroon Creole",
+      "engine": "madlad",
+      "code": "djk",
+      "pivot": false
+    },
+    {
+      "id": 277,
+      "iso": "dln",
+      "name": "Darlong",
+      "native": "Darlong",
+      "engine": "madlad",
+      "code": "dln",
+      "pivot": false
+    },
+    {
+      "id": 278,
+      "iso": "dov",
+      "name": "Dombe",
+      "native": "Dombe",
+      "engine": "madlad",
+      "code": "dov",
+      "pivot": false
+    },
+    {
+      "id": 279,
+      "iso": "dtp",
+      "name": "Central Dusun",
+      "native": "Central Dusun",
+      "engine": "madlad",
+      "code": "dtp",
+      "pivot": false
+    },
+    {
+      "id": 280,
+      "iso": "div",
+      "name": "Divehi",
+      "native": "Divehi",
+      "engine": "madlad",
+      "code": "dv",
+      "pivot": false
+    },
+    {
+      "id": 281,
+      "iso": "dwr",
+      "name": "Dawro",
+      "native": "Dawro",
+      "engine": "madlad",
+      "code": "dwr",
+      "pivot": false
+    },
+    {
+      "id": 282,
+      "iso": "ell-latn",
+      "name": "Greek (Latin)",
+      "native": "Greek (Latin)",
+      "engine": "madlad",
+      "code": "el_Latn",
+      "pivot": false
+    },
+    {
+      "id": 283,
+      "iso": "emp",
+      "name": "Northern Emberá",
+      "native": "Northern Emberá",
+      "engine": "madlad",
+      "code": "emp",
+      "pivot": false
+    },
+    {
+      "id": 284,
+      "iso": "enq",
+      "name": "Enga",
+      "native": "Enga",
+      "engine": "madlad",
+      "code": "enq",
+      "pivot": false
+    },
+    {
+      "id": 285,
+      "iso": "ful",
+      "name": "Fula",
+      "native": "Pulaar",
+      "engine": "madlad",
+      "code": "ff",
+      "pivot": false
+    },
+    {
+      "id": 286,
+      "iso": "ffm",
+      "name": "Maasina Fulfulde",
+      "native": "Maasina Fulfulde",
+      "engine": "madlad",
+      "code": "ffm",
+      "pivot": false
+    },
+    {
+      "id": 287,
+      "iso": "fip",
+      "name": "Fipa",
+      "native": "Fipa",
+      "engine": "madlad",
+      "code": "fip",
+      "pivot": false
+    },
+    {
+      "id": 288,
+      "iso": "frp",
+      "name": "Arpitan",
+      "native": "Arpitan",
+      "engine": "madlad",
+      "code": "frp",
+      "pivot": false
+    },
+    {
+      "id": 289,
+      "iso": "fry",
+      "name": "Western Frisian",
+      "native": "Frysk",
+      "engine": "madlad",
+      "code": "fy",
+      "pivot": false
+    },
+    {
+      "id": 290,
+      "iso": "gag",
+      "name": "Gagauz",
+      "native": "Gagauz",
+      "engine": "madlad",
+      "code": "gag",
+      "pivot": false
+    },
+    {
+      "id": 291,
+      "iso": "gbm",
+      "name": "Garhwali",
+      "native": "Garhwali",
+      "engine": "madlad",
+      "code": "gbm",
+      "pivot": false
+    },
+    {
+      "id": 292,
+      "iso": "gof",
+      "name": "Gofa",
+      "native": "Gofa",
+      "engine": "madlad",
+      "code": "gof",
+      "pivot": false
+    },
+    {
+      "id": 293,
+      "iso": "gom",
+      "name": "Goan Konkani",
+      "native": "Goan Konkani",
+      "engine": "madlad",
+      "code": "gom",
+      "pivot": false
+    },
+    {
+      "id": 294,
+      "iso": "gom-latn",
+      "name": "Goan Konkani (Latin)",
+      "native": "Goan Konkani (Latin)",
+      "engine": "madlad",
+      "code": "gom_Latn",
+      "pivot": false
+    },
+    {
+      "id": 295,
+      "iso": "gor",
+      "name": "Gorontalo",
+      "native": "Gorontalo",
+      "engine": "madlad",
+      "code": "gor",
+      "pivot": false
+    },
+    {
+      "id": 296,
+      "iso": "grc",
+      "name": "Ancient Greek",
+      "native": "Ancient Greek",
+      "engine": "madlad",
+      "code": "grc",
+      "pivot": false
+    },
+    {
+      "id": 297,
+      "iso": "gsw",
+      "name": "Swiss German",
+      "native": "Schwiizertüütsch",
+      "engine": "madlad",
+      "code": "gsw",
+      "pivot": false
+    },
+    {
+      "id": 298,
+      "iso": "guj-latn",
+      "name": "Gujarati (Latin)",
+      "native": "Gujarati (Latin)",
+      "engine": "madlad",
+      "code": "gu_Latn",
+      "pivot": false
+    },
+    {
+      "id": 299,
+      "iso": "gub",
+      "name": "Guajajára",
+      "native": "Guajajára",
+      "engine": "madlad",
+      "code": "gub",
+      "pivot": false
+    },
+    {
+      "id": 300,
+      "iso": "guc",
+      "name": "Wayuu",
+      "native": "Wayuu",
+      "engine": "madlad",
+      "code": "guc",
+      "pivot": false
+    },
+    {
+      "id": 301,
+      "iso": "guh",
+      "name": "Guahibo",
+      "native": "Guahibo",
+      "engine": "madlad",
+      "code": "guh",
+      "pivot": false
+    },
+    {
+      "id": 302,
+      "iso": "gui",
+      "name": "Eastern Bolivian Guaraní",
+      "native": "Eastern Bolivian Guaraní",
+      "engine": "madlad",
+      "code": "gui",
+      "pivot": false
+    },
+    {
+      "id": 303,
+      "iso": "glv",
+      "name": "Manx",
+      "native": "Gaelg",
+      "engine": "madlad",
+      "code": "gv",
+      "pivot": false
+    },
+    {
+      "id": 304,
+      "iso": "gvl",
+      "name": "Gulay",
+      "native": "Gulay",
+      "engine": "madlad",
+      "code": "gvl",
+      "pivot": false
+    },
+    {
+      "id": 305,
+      "iso": "gym",
+      "name": "Ngäbere",
+      "native": "Ngäbere",
+      "engine": "madlad",
+      "code": "gym",
+      "pivot": false
+    },
+    {
+      "id": 306,
+      "iso": "haw",
+      "name": "Hawaiian",
+      "native": "ʻŌlelo Hawaiʻi",
+      "engine": "madlad",
+      "code": "haw",
+      "pivot": false
+    },
+    {
+      "id": 307,
+      "iso": "hin-latn",
+      "name": "Hindi (Latin)",
+      "native": "Hindi (Latin)",
+      "engine": "madlad",
+      "code": "hi_Latn",
+      "pivot": false
+    },
+    {
+      "id": 308,
+      "iso": "hif",
+      "name": "Fiji Hindi",
+      "native": "Fiji Hindi",
+      "engine": "madlad",
+      "code": "hif",
+      "pivot": false
+    },
+    {
+      "id": 309,
+      "iso": "hil",
+      "name": "Hiligaynon",
+      "native": "Ilonggo",
+      "engine": "madlad",
+      "code": "hil",
+      "pivot": false
+    },
+    {
+      "id": 310,
+      "iso": "hmn",
+      "name": "Hmong",
+      "native": "Hmong",
+      "engine": "madlad",
+      "code": "hmn",
+      "pivot": false
+    },
+    {
+      "id": 311,
+      "iso": "hmo",
+      "name": "Hiri Motu",
+      "native": "Hiri Motu",
+      "engine": "madlad",
+      "code": "ho",
+      "pivot": false
+    },
+    {
+      "id": 312,
+      "iso": "hui",
+      "name": "Huli",
+      "native": "Huli",
+      "engine": "madlad",
+      "code": "hui",
+      "pivot": false
+    },
+    {
+      "id": 313,
+      "iso": "hus",
+      "name": "Huastec",
+      "native": "Huastec",
+      "engine": "madlad",
+      "code": "hus",
+      "pivot": false
+    },
+    {
+      "id": 314,
+      "iso": "hvn",
+      "name": "Sabu",
+      "native": "Sabu",
+      "engine": "madlad",
+      "code": "hvn",
+      "pivot": false
+    },
+    {
+      "id": 315,
+      "iso": "iba",
+      "name": "Iban",
+      "native": "Iban",
+      "engine": "madlad",
+      "code": "iba",
+      "pivot": false
+    },
+    {
+      "id": 316,
+      "iso": "ibb",
+      "name": "Ibibio",
+      "native": "Ibibio",
+      "engine": "madlad",
+      "code": "ibb",
+      "pivot": false
+    },
+    {
+      "id": 317,
+      "iso": "ify",
+      "name": "Keley-I Kallahan",
+      "native": "Keley-I Kallahan",
+      "engine": "madlad",
+      "code": "ify",
+      "pivot": false
+    },
+    {
+      "id": 318,
+      "iso": "inb",
+      "name": "Inga",
+      "native": "Inga",
+      "engine": "madlad",
+      "code": "inb",
+      "pivot": false
+    },
+    {
+      "id": 319,
+      "iso": "iso",
+      "name": "Isoko",
+      "native": "Isoko",
+      "engine": "madlad",
+      "code": "iso",
+      "pivot": false
+    },
+    {
+      "id": 320,
+      "iso": "iku",
+      "name": "Inuktitut",
+      "native": "Inuktitut",
+      "engine": "madlad",
+      "code": "iu",
+      "pivot": false
+    },
+    {
+      "id": 321,
+      "iso": "ium",
+      "name": "Iu Mien",
+      "native": "Iu Mien",
+      "engine": "madlad",
+      "code": "ium",
+      "pivot": false
+    },
+    {
+      "id": 322,
+      "iso": "izz",
+      "name": "Izii",
+      "native": "Izii",
+      "engine": "madlad",
+      "code": "izz",
+      "pivot": false
+    },
+    {
+      "id": 323,
+      "iso": "jac",
+      "name": "Popti'",
+      "native": "Popti'",
+      "engine": "madlad",
+      "code": "jac",
+      "pivot": false
+    },
+    {
+      "id": 324,
+      "iso": "jam",
+      "name": "Jamaican Creole English",
+      "native": "Jamaican Creole English",
+      "engine": "madlad",
+      "code": "jam",
+      "pivot": false
+    },
+    {
+      "id": 325,
+      "iso": "jiv",
+      "name": "Shuar",
+      "native": "Shuar",
+      "engine": "madlad",
+      "code": "jiv",
+      "pivot": false
+    },
+    {
+      "id": 326,
+      "iso": "jvn",
+      "name": "Caribbean Javanese",
+      "native": "Caribbean Javanese",
+      "engine": "madlad",
+      "code": "jvn",
+      "pivot": false
+    },
+    {
+      "id": 327,
+      "iso": "kaa",
+      "name": "Kara-Kalpak",
+      "native": "қарақалпақша",
+      "engine": "madlad",
+      "code": "kaa",
+      "pivot": false
+    },
+    {
+      "id": 328,
+      "iso": "kaa-latn",
+      "name": "Kara-Kalpak (Latin)",
+      "native": "Kara-Kalpak (Latin)",
+      "engine": "madlad",
+      "code": "kaa_Latn",
+      "pivot": false
+    },
+    {
+      "id": 329,
+      "iso": "kbd",
+      "name": "Kabardian",
+      "native": "Kabardian",
+      "engine": "madlad",
+      "code": "kbd",
+      "pivot": false
+    },
+    {
+      "id": 330,
+      "iso": "kek",
+      "name": "Kekchí",
+      "native": "Kekchí",
+      "engine": "madlad",
+      "code": "kek",
+      "pivot": false
+    },
+    {
+      "id": 331,
+      "iso": "kha",
+      "name": "Khasi",
+      "native": "Khasi",
+      "engine": "madlad",
+      "code": "kha",
+      "pivot": false
+    },
+    {
+      "id": 332,
+      "iso": "kua",
+      "name": "Kuanyama",
+      "native": "Kuanyama",
+      "engine": "madlad",
+      "code": "kj",
+      "pivot": false
+    },
+    {
+      "id": 333,
+      "iso": "kjg",
+      "name": "Khmu",
+      "native": "Khmu",
+      "engine": "madlad",
+      "code": "kjg",
+      "pivot": false
+    },
+    {
+      "id": 334,
+      "iso": "kjh",
+      "name": "Khakas",
+      "native": "Khakas",
+      "engine": "madlad",
+      "code": "kjh",
+      "pivot": false
+    },
+    {
+      "id": 335,
+      "iso": "kmz",
+      "name": "Khorasani Turkish (Latin)",
+      "native": "Khorasani Turkish (Latin)",
+      "engine": "madlad",
+      "code": "kmz_Latn",
+      "pivot": false
+    },
+    {
+      "id": 336,
+      "iso": "kan-latn",
+      "name": "Kannada (Latin)",
+      "native": "Kannada (Latin)",
+      "engine": "madlad",
+      "code": "kn_Latn",
+      "pivot": false
+    },
+    {
+      "id": 337,
+      "iso": "knj",
+      "name": "Western Kanjobal",
+      "native": "Western Kanjobal",
+      "engine": "madlad",
+      "code": "knj",
+      "pivot": false
+    },
+    {
+      "id": 338,
+      "iso": "kor-kore",
+      "name": "Korean",
+      "native": "한국어",
+      "engine": "madlad",
+      "code": "ko",
+      "pivot": false
+    },
+    {
+      "id": 339,
+      "iso": "koi",
+      "name": "Komi-Permyak",
+      "native": "Komi-Permyak",
+      "engine": "madlad",
+      "code": "koi",
+      "pivot": false
+    },
+    {
+      "id": 340,
+      "iso": "kos",
+      "name": "Kosraean",
+      "native": "Kosraean",
+      "engine": "madlad",
+      "code": "kos",
+      "pivot": false
+    },
+    {
+      "id": 341,
+      "iso": "krc",
+      "name": "Karachay-Balkar",
+      "native": "Karachay-Balkar",
+      "engine": "madlad",
+      "code": "krc",
+      "pivot": false
+    },
+    {
+      "id": 342,
+      "iso": "kri",
+      "name": "Krio",
+      "native": "Krio",
+      "engine": "madlad",
+      "code": "kri",
+      "pivot": false
+    },
+    {
+      "id": 343,
+      "iso": "ksd",
+      "name": "Kuanua",
+      "native": "Kuanua",
+      "engine": "madlad",
+      "code": "ksd",
+      "pivot": false
+    },
+    {
+      "id": 344,
+      "iso": "ksw",
+      "name": "S'gaw Karen",
+      "native": "S'gaw Karen",
+      "engine": "madlad",
+      "code": "ksw",
+      "pivot": false
+    },
+    {
+      "id": 345,
+      "iso": "ktu",
+      "name": "Kituba (Democratic Republic of Congo)",
+      "native": "Kituba (Democratic Republic of Congo)",
+      "engine": "madlad",
+      "code": "ktu",
+      "pivot": false
+    },
+    {
+      "id": 346,
+      "iso": "kur",
+      "name": "Kurdish",
+      "native": "kurdî (kurmancî)",
+      "engine": "madlad",
+      "code": "ku",
+      "pivot": false
+    },
+    {
+      "id": 347,
+      "iso": "kum",
+      "name": "Kumyk",
+      "native": "Kumyk",
+      "engine": "madlad",
+      "code": "kum",
+      "pivot": false
+    },
+    {
+      "id": 348,
+      "iso": "kom",
+      "name": "Komi",
+      "native": "Komi",
+      "engine": "madlad",
+      "code": "kv",
+      "pivot": false
+    },
+    {
+      "id": 349,
+      "iso": "cor",
+      "name": "Cornish",
+      "native": "kernewek",
+      "engine": "madlad",
+      "code": "kw",
+      "pivot": false
+    },
+    {
+      "id": 350,
+      "iso": "kwi",
+      "name": "Awa-Cuaiquer",
+      "native": "Awa-Cuaiquer",
+      "engine": "madlad",
+      "code": "kwi",
+      "pivot": false
+    },
+    {
+      "id": 351,
+      "iso": "lat",
+      "name": "Latin",
+      "native": "Lingua latina",
+      "engine": "madlad",
+      "code": "la",
+      "pivot": false
+    },
+    {
+      "id": 352,
+      "iso": "laj",
+      "name": "Lango (Uganda)",
+      "native": "Lango (Uganda)",
+      "engine": "madlad",
+      "code": "laj",
+      "pivot": false
+    },
+    {
+      "id": 353,
+      "iso": "lhu",
+      "name": "Lahu",
+      "native": "Lahu",
+      "engine": "madlad",
+      "code": "lhu",
+      "pivot": false
+    },
+    {
+      "id": 354,
+      "iso": "lrc",
+      "name": "Northern Luri",
+      "native": "لۊری شومالی",
+      "engine": "madlad",
+      "code": "lrc",
+      "pivot": false
+    },
+    {
+      "id": 355,
+      "iso": "lub",
+      "name": "Luba-Katanga",
+      "native": "Tshiluba",
+      "engine": "madlad",
+      "code": "lu",
+      "pivot": false
+    },
+    {
+      "id": 356,
+      "iso": "lav",
+      "name": "Latvian",
+      "native": "latviešu",
+      "engine": "madlad",
+      "code": "lv",
+      "pivot": false
+    },
+    {
+      "id": 357,
+      "iso": "mad",
+      "name": "Madurese",
+      "native": "Madurese",
+      "engine": "madlad",
+      "code": "mad",
+      "pivot": false
+    },
+    {
+      "id": 358,
+      "iso": "mak",
+      "name": "Makasar",
+      "native": "Makasar",
+      "engine": "madlad",
+      "code": "mak",
+      "pivot": false
+    },
+    {
+      "id": 359,
+      "iso": "mam",
+      "name": "Mam",
+      "native": "Mam",
+      "engine": "madlad",
+      "code": "mam",
+      "pivot": false
+    },
+    {
+      "id": 360,
+      "iso": "mas",
+      "name": "Masai",
+      "native": "Maa",
+      "engine": "madlad",
+      "code": "mas",
+      "pivot": false
+    },
+    {
+      "id": 361,
+      "iso": "maz",
+      "name": "Central Mazahua",
+      "native": "Central Mazahua",
+      "engine": "madlad",
+      "code": "maz",
+      "pivot": false
+    },
+    {
+      "id": 362,
+      "iso": "mbt",
+      "name": "Matigsalug Manobo",
+      "native": "Matigsalug Manobo",
+      "engine": "madlad",
+      "code": "mbt",
+      "pivot": false
+    },
+    {
+      "id": 363,
+      "iso": "mdf",
+      "name": "Moksha",
+      "native": "мокшень кяль",
+      "engine": "madlad",
+      "code": "mdf",
+      "pivot": false
+    },
+    {
+      "id": 364,
+      "iso": "meo",
+      "name": "Kedah Malay",
+      "native": "Kedah Malay",
+      "engine": "madlad",
+      "code": "meo",
+      "pivot": false
+    },
+    {
+      "id": 365,
+      "iso": "meu",
+      "name": "Motu",
+      "native": "Motu",
+      "engine": "madlad",
+      "code": "meu",
+      "pivot": false
+    },
+    {
+      "id": 366,
+      "iso": "mfe",
+      "name": "Morisyen",
+      "native": "kreol morisien",
+      "engine": "madlad",
+      "code": "mfe",
+      "pivot": false
+    },
+    {
+      "id": 367,
+      "iso": "mlg",
+      "name": "Malagasy",
+      "native": "Malagasy",
+      "engine": "madlad",
+      "code": "mg",
+      "pivot": false
+    },
+    {
+      "id": 368,
+      "iso": "mgh",
+      "name": "Makhuwa-Meetto",
+      "native": "Makua",
+      "engine": "madlad",
+      "code": "mgh",
+      "pivot": false
+    },
+    {
+      "id": 369,
+      "iso": "mah",
+      "name": "Marshallese",
+      "native": "Marshallese",
+      "engine": "madlad",
+      "code": "mh",
+      "pivot": false
+    },
+    {
+      "id": 370,
+      "iso": "miq",
+      "name": "Mískito",
+      "native": "Mískito",
+      "engine": "madlad",
+      "code": "miq",
+      "pivot": false
+    },
+    {
+      "id": 371,
+      "iso": "mkn",
+      "name": "Kupang Malay",
+      "native": "Kupang Malay",
+      "engine": "madlad",
+      "code": "mkn",
+      "pivot": false
+    },
+    {
+      "id": 372,
+      "iso": "mal-latn",
+      "name": "Malayalam (Latin)",
+      "native": "Malayalam (Latin)",
+      "engine": "madlad",
+      "code": "ml_Latn",
+      "pivot": false
+    },
+    {
+      "id": 373,
+      "iso": "mon",
+      "name": "Mongolian",
+      "native": "монгол",
+      "engine": "madlad",
+      "code": "mn",
+      "pivot": false
+    },
+    {
+      "id": 374,
+      "iso": "mps",
+      "name": "Dadibi",
+      "native": "Dadibi",
+      "engine": "madlad",
+      "code": "mps",
+      "pivot": false
+    },
+    {
+      "id": 375,
+      "iso": "mqy",
+      "name": "Manggarai",
+      "native": "Manggarai",
+      "engine": "madlad",
+      "code": "mqy",
+      "pivot": false
+    },
+    {
+      "id": 376,
+      "iso": "mrj",
+      "name": "Western Mari",
+      "native": "Western Mari",
+      "engine": "madlad",
+      "code": "mrj",
+      "pivot": false
+    },
+    {
+      "id": 377,
+      "iso": "mrw",
+      "name": "Maranao",
+      "native": "Maranao",
+      "engine": "madlad",
+      "code": "mrw",
+      "pivot": false
+    },
+    {
+      "id": 378,
+      "iso": "msa",
+      "name": "Malay",
+      "native": "bahasa Malaysia",
+      "engine": "madlad",
+      "code": "ms",
+      "pivot": false
+    },
+    {
+      "id": 379,
+      "iso": "msa-arab",
+      "name": "Malay (Arabic)",
+      "native": "Malay (Arabic)",
+      "engine": "madlad",
+      "code": "ms_Arab",
+      "pivot": false
+    },
+    {
+      "id": 380,
+      "iso": "msa-arab-bn",
+      "name": "Malay (Arabic)",
+      "native": "Malay (Arabic)",
+      "engine": "madlad",
+      "code": "ms_Arab_BN",
+      "pivot": false
+    },
+    {
+      "id": 381,
+      "iso": "msb",
+      "name": "Masbatenyo",
+      "native": "Masbatenyo",
+      "engine": "madlad",
+      "code": "msb",
+      "pivot": false
+    },
+    {
+      "id": 382,
+      "iso": "msi",
+      "name": "Sabah Malay",
+      "native": "Sabah Malay",
+      "engine": "madlad",
+      "code": "msi",
+      "pivot": false
+    },
+    {
+      "id": 383,
+      "iso": "msm",
+      "name": "Agusan Manobo",
+      "native": "Agusan Manobo",
+      "engine": "madlad",
+      "code": "msm",
+      "pivot": false
+    },
+    {
+      "id": 384,
+      "iso": "myv",
+      "name": "Erzya",
+      "native": "эрзянь кель",
+      "engine": "madlad",
+      "code": "myv",
+      "pivot": false
+    },
+    {
+      "id": 385,
+      "iso": "nan",
+      "name": "Min Nan Chinese (Latin)",
+      "native": "Bân-lâm-gú (Latin)",
+      "engine": "madlad",
+      "code": "nan_Latn_TW",
+      "pivot": false
+    },
+    {
+      "id": 386,
+      "iso": "ndc",
+      "name": "Ndau",
+      "native": "Ndau",
+      "engine": "madlad",
+      "code": "ndc_ZW",
+      "pivot": false
+    },
+    {
+      "id": 387,
+      "iso": "new",
+      "name": "Newari",
+      "native": "Newari",
+      "engine": "madlad",
+      "code": "new",
+      "pivot": false
+    },
+    {
+      "id": 388,
+      "iso": "ngu",
+      "name": "Guerrero Nahuatl",
+      "native": "Guerrero Nahuatl",
+      "engine": "madlad",
+      "code": "ngu",
+      "pivot": false
+    },
+    {
+      "id": 389,
+      "iso": "nhe",
+      "name": "Eastern Huasteca Nahuatl",
+      "native": "Eastern Huasteca Nahuatl",
+      "engine": "madlad",
+      "code": "nhe",
+      "pivot": false
+    },
+    {
+      "id": 390,
+      "iso": "nia",
+      "name": "Nias",
+      "native": "Nias",
+      "engine": "madlad",
+      "code": "nia",
+      "pivot": false
+    },
+    {
+      "id": 391,
+      "iso": "nij",
+      "name": "Ngaju",
+      "native": "Ngaju",
+      "engine": "madlad",
+      "code": "nij",
+      "pivot": false
+    },
+    {
+      "id": 392,
+      "iso": "niq",
+      "name": "Nandi",
+      "native": "Nandi",
+      "engine": "madlad",
+      "code": "niq",
+      "pivot": false
+    },
+    {
+      "id": 393,
+      "iso": "nnb",
+      "name": "Nande",
+      "native": "Nande",
+      "engine": "madlad",
+      "code": "nnb",
+      "pivot": false
+    },
+    {
+      "id": 394,
+      "iso": "nor",
+      "name": "Norwegian",
+      "native": "norsk",
+      "engine": "madlad",
+      "code": "no",
+      "pivot": false
+    },
+    {
+      "id": 395,
+      "iso": "noa",
+      "name": "Woun Meu",
+      "native": "Woun Meu",
+      "engine": "madlad",
+      "code": "noa",
+      "pivot": false
+    },
+    {
+      "id": 396,
+      "iso": "nog",
+      "name": "Nogai",
+      "native": "Nogai",
+      "engine": "madlad",
+      "code": "nog",
+      "pivot": false
+    },
+    {
+      "id": 397,
+      "iso": "nbl",
+      "name": "South Ndebele",
+      "native": "South Ndebele",
+      "engine": "madlad",
+      "code": "nr",
+      "pivot": false
+    },
+    {
+      "id": 398,
+      "iso": "nut",
+      "name": "Nung (Viet Nam)",
+      "native": "Nung (Viet Nam)",
+      "engine": "madlad",
+      "code": "nut",
+      "pivot": false
+    },
+    {
+      "id": 399,
+      "iso": "nav",
+      "name": "Navajo",
+      "native": "Diné Bizaad",
+      "engine": "madlad",
+      "code": "nv",
+      "pivot": false
+    },
+    {
+      "id": 400,
+      "iso": "nyu",
+      "name": "Nyungwe",
+      "native": "Nyungwe",
+      "engine": "madlad",
+      "code": "nyu",
+      "pivot": false
+    },
+    {
+      "id": 401,
+      "iso": "nzi",
+      "name": "Nzima",
+      "native": "Nzima",
+      "engine": "madlad",
+      "code": "nzi",
+      "pivot": false
+    },
+    {
+      "id": 402,
+      "iso": "oji",
+      "name": "Ojibwa",
+      "native": "Ojibwa",
+      "engine": "madlad",
+      "code": "oj",
+      "pivot": false
+    },
+    {
+      "id": 403,
+      "iso": "orm",
+      "name": "Oromo",
+      "native": "Oromoo",
+      "engine": "madlad",
+      "code": "om",
+      "pivot": false
+    },
+    {
+      "id": 404,
+      "iso": "oss",
+      "name": "Ossetic",
+      "native": "ирон",
+      "engine": "madlad",
+      "code": "os",
+      "pivot": false
+    },
+    {
+      "id": 405,
+      "iso": "otq",
+      "name": "Querétaro Otomi",
+      "native": "Querétaro Otomi",
+      "engine": "madlad",
+      "code": "otq",
+      "pivot": false
+    },
+    {
+      "id": 406,
+      "iso": "pau",
+      "name": "Palauan",
+      "native": "Palauan",
+      "engine": "madlad",
+      "code": "pau",
+      "pivot": false
+    },
+    {
+      "id": 407,
+      "iso": "pck",
+      "name": "Paite Chin",
+      "native": "Paite Chin",
+      "engine": "madlad",
+      "code": "pck",
+      "pivot": false
+    },
+    {
+      "id": 408,
+      "iso": "pis",
+      "name": "Pijin",
+      "native": "Pijin",
+      "engine": "madlad",
+      "code": "pis",
+      "pivot": false
+    },
+    {
+      "id": 409,
+      "iso": "pon",
+      "name": "Pohnpeian",
+      "native": "Pohnpeian",
+      "engine": "madlad",
+      "code": "pon",
+      "pivot": false
+    },
+    {
+      "id": 410,
+      "iso": "ppk",
+      "name": "Uma",
+      "native": "Uma",
+      "engine": "madlad",
+      "code": "ppk",
+      "pivot": false
+    },
+    {
+      "id": 411,
+      "iso": "pus",
+      "name": "Pashto",
+      "native": "پښتو",
+      "engine": "madlad",
+      "code": "ps",
+      "pivot": false
+    },
+    {
+      "id": 412,
+      "iso": "que",
+      "name": "Quechua",
+      "native": "Runasimi",
+      "engine": "madlad",
+      "code": "qu",
+      "pivot": false
+    },
+    {
+      "id": 413,
+      "iso": "qub",
+      "name": "Huallaga Huánuco Quechua",
+      "native": "Huallaga Huánuco Quechua",
+      "engine": "madlad",
+      "code": "qub",
+      "pivot": false
+    },
+    {
+      "id": 414,
+      "iso": "quc",
+      "name": "Kʼicheʼ",
+      "native": "Kʼicheʼ",
+      "engine": "madlad",
+      "code": "quc",
+      "pivot": false
+    },
+    {
+      "id": 415,
+      "iso": "quf",
+      "name": "Lambayeque Quechua",
+      "native": "Lambayeque Quechua",
+      "engine": "madlad",
+      "code": "quf",
+      "pivot": false
+    },
+    {
+      "id": 416,
+      "iso": "quh",
+      "name": "South Bolivian Quechua",
+      "native": "South Bolivian Quechua",
+      "engine": "madlad",
+      "code": "quh",
+      "pivot": false
+    },
+    {
+      "id": 417,
+      "iso": "qup",
+      "name": "Southern Pastaza Quechua",
+      "native": "Southern Pastaza Quechua",
+      "engine": "madlad",
+      "code": "qup",
+      "pivot": false
+    },
+    {
+      "id": 418,
+      "iso": "qvc",
+      "name": "Cajamarca Quechua",
+      "native": "Cajamarca Quechua",
+      "engine": "madlad",
+      "code": "qvc",
+      "pivot": false
+    },
+    {
+      "id": 419,
+      "iso": "qvi",
+      "name": "Imbabura Highland Quichua",
+      "native": "Imbabura Highland Quichua",
+      "engine": "madlad",
+      "code": "qvi",
+      "pivot": false
+    },
+    {
+      "id": 420,
+      "iso": "qvz",
+      "name": "Northern Pastaza Quichua",
+      "native": "Northern Pastaza Quichua",
+      "engine": "madlad",
+      "code": "qvz",
+      "pivot": false
+    },
+    {
+      "id": 421,
+      "iso": "qxr",
+      "name": "Cañar Highland Quichua",
+      "native": "Cañar Highland Quichua",
+      "engine": "madlad",
+      "code": "qxr",
+      "pivot": false
+    },
+    {
+      "id": 422,
+      "iso": "raj",
+      "name": "Rajasthani",
+      "native": "राजस्थानी",
+      "engine": "madlad",
+      "code": "raj",
+      "pivot": false
+    },
+    {
+      "id": 423,
+      "iso": "rcf",
+      "name": "Réunion Creole French",
+      "native": "Réunion Creole French",
+      "engine": "madlad",
+      "code": "rcf",
+      "pivot": false
+    },
+    {
+      "id": 424,
+      "iso": "rki",
+      "name": "Rakhine",
+      "native": "Rakhine",
+      "engine": "madlad",
+      "code": "rki",
+      "pivot": false
+    },
+    {
+      "id": 425,
+      "iso": "roh",
+      "name": "Romansh",
+      "native": "rumantsch",
+      "engine": "madlad",
+      "code": "rm",
+      "pivot": false
+    },
+    {
+      "id": 426,
+      "iso": "rmc",
+      "name": "Carpathian Romani",
+      "native": "Carpathian Romani",
+      "engine": "madlad",
+      "code": "rmc",
+      "pivot": false
+    },
+    {
+      "id": 427,
+      "iso": "rom",
+      "name": "Romany",
+      "native": "Romany",
+      "engine": "madlad",
+      "code": "rom",
+      "pivot": false
+    },
+    {
+      "id": 428,
+      "iso": "rus-latn",
+      "name": "Russian (Latin)",
+      "native": "Russian (Latin)",
+      "engine": "madlad",
+      "code": "ru_Latn",
+      "pivot": false
+    },
+    {
+      "id": 429,
+      "iso": "rwo",
+      "name": "Rawa",
+      "native": "Rawa",
+      "engine": "madlad",
+      "code": "rwo",
+      "pivot": false
+    },
+    {
+      "id": 430,
+      "iso": "sah",
+      "name": "Yakut",
+      "native": "саха тыла",
+      "engine": "madlad",
+      "code": "sah",
+      "pivot": false
+    },
+    {
+      "id": 431,
+      "iso": "sat-latn",
+      "name": "Santali (Latin)",
+      "native": "Santali (Latin)",
+      "engine": "madlad",
+      "code": "sat_Latn",
+      "pivot": false
+    },
+    {
+      "id": 432,
+      "iso": "sda",
+      "name": "Toraja-Sa'dan",
+      "native": "Toraja-Sa'dan",
+      "engine": "madlad",
+      "code": "sda",
+      "pivot": false
+    },
+    {
+      "id": 433,
+      "iso": "seh",
+      "name": "Sena",
+      "native": "sena",
+      "engine": "madlad",
+      "code": "seh",
+      "pivot": false
+    },
+    {
+      "id": 434,
+      "iso": "shp",
+      "name": "Shipibo-Conibo",
+      "native": "Shipibo-Conibo",
+      "engine": "madlad",
+      "code": "shp",
+      "pivot": false
+    },
+    {
+      "id": 435,
+      "iso": "sja",
+      "name": "Epena",
+      "native": "Epena",
+      "engine": "madlad",
+      "code": "sja",
+      "pivot": false
+    },
+    {
+      "id": 436,
+      "iso": "skr",
+      "name": "Saraiki",
+      "native": "سرائیکی",
+      "engine": "madlad",
+      "code": "skr",
+      "pivot": false
+    },
+    {
+      "id": 437,
+      "iso": "smt",
+      "name": "Simte",
+      "native": "Simte",
+      "engine": "madlad",
+      "code": "smt",
+      "pivot": false
+    },
+    {
+      "id": 438,
+      "iso": "spp",
+      "name": "Supyire Senoufo",
+      "native": "Supyire Senoufo",
+      "engine": "madlad",
+      "code": "spp",
+      "pivot": false
+    },
+    {
+      "id": 439,
+      "iso": "sqi",
+      "name": "Albanian",
+      "native": "shqip",
+      "engine": "madlad",
+      "code": "sq",
+      "pivot": false
+    },
+    {
+      "id": 440,
+      "iso": "srm",
+      "name": "Saramaccan",
+      "native": "Saramaccan",
+      "engine": "madlad",
+      "code": "srm",
+      "pivot": false
+    },
+    {
+      "id": 441,
+      "iso": "srn",
+      "name": "Sranan Tongo",
+      "native": "Sranan Tongo",
+      "engine": "madlad",
+      "code": "srn",
+      "pivot": false
+    },
+    {
+      "id": 442,
+      "iso": "stq",
+      "name": "Saterland Frisian",
+      "native": "Saterland Frisian",
+      "engine": "madlad",
+      "code": "stq",
+      "pivot": false
+    },
+    {
+      "id": 443,
+      "iso": "sus",
+      "name": "Susu",
+      "native": "Susu",
+      "engine": "madlad",
+      "code": "sus",
+      "pivot": false
+    },
+    {
+      "id": 444,
+      "iso": "suz",
+      "name": "Sunwar",
+      "native": "Sunwar",
+      "engine": "madlad",
+      "code": "suz",
+      "pivot": false
+    },
+    {
+      "id": 445,
+      "iso": "swa",
+      "name": "Swahili",
+      "native": "Kiswahili",
+      "engine": "madlad",
+      "code": "sw",
+      "pivot": false
+    },
+    {
+      "id": 446,
+      "iso": "sxn",
+      "name": "Sangir",
+      "native": "Sangir",
+      "engine": "madlad",
+      "code": "sxn",
+      "pivot": false
+    },
+    {
+      "id": 447,
+      "iso": "syr",
+      "name": "Syriac",
+      "native": "ܣܘܪܝܝܐ",
+      "engine": "madlad",
+      "code": "syr",
+      "pivot": false
+    },
+    {
+      "id": 448,
+      "iso": "tam-latn",
+      "name": "Tamil (Latin)",
+      "native": "Tamil (Latin)",
+      "engine": "madlad",
+      "code": "ta_Latn",
+      "pivot": false
+    },
+    {
+      "id": 449,
+      "iso": "tab",
+      "name": "Tabassaran",
+      "native": "Tabassaran",
+      "engine": "madlad",
+      "code": "tab",
+      "pivot": false
+    },
+    {
+      "id": 450,
+      "iso": "taj",
+      "name": "Eastern Tamang",
+      "native": "Eastern Tamang",
+      "engine": "madlad",
+      "code": "taj",
+      "pivot": false
+    },
+    {
+      "id": 451,
+      "iso": "tbz",
+      "name": "Ditammari",
+      "native": "Ditammari",
+      "engine": "madlad",
+      "code": "tbz",
+      "pivot": false
+    },
+    {
+      "id": 452,
+      "iso": "tca",
+      "name": "Ticuna",
+      "native": "Ticuna",
+      "engine": "madlad",
+      "code": "tca",
+      "pivot": false
+    },
+    {
+      "id": 453,
+      "iso": "tcy",
+      "name": "Tulu",
+      "native": "Tulu",
+      "engine": "madlad",
+      "code": "tcy",
+      "pivot": false
+    },
+    {
+      "id": 454,
+      "iso": "tdx",
+      "name": "Tandroy-Mahafaly Malagasy",
+      "native": "Tandroy-Mahafaly Malagasy",
+      "engine": "madlad",
+      "code": "tdx",
+      "pivot": false
+    },
+    {
+      "id": 455,
+      "iso": "tel-latn",
+      "name": "Telugu (Latin)",
+      "native": "Telugu (Latin)",
+      "engine": "madlad",
+      "code": "te_Latn",
+      "pivot": false
+    },
+    {
+      "id": 456,
+      "iso": "teo",
+      "name": "Teso",
+      "native": "Kiteso",
+      "engine": "madlad",
+      "code": "teo",
+      "pivot": false
+    },
+    {
+      "id": 457,
+      "iso": "tet",
+      "name": "Tetum",
+      "native": "Tetum",
+      "engine": "madlad",
+      "code": "tet",
+      "pivot": false
+    },
+    {
+      "id": 458,
+      "iso": "tiv",
+      "name": "Tiv",
+      "native": "Tiv",
+      "engine": "madlad",
+      "code": "tiv",
+      "pivot": false
+    },
+    {
+      "id": 459,
+      "iso": "tks",
+      "name": "Takestani",
+      "native": "Takestani",
+      "engine": "madlad",
+      "code": "tks",
+      "pivot": false
+    },
+    {
+      "id": 460,
+      "iso": "tlh",
+      "name": "Klingon",
+      "native": "Klingon",
+      "engine": "madlad",
+      "code": "tlh",
+      "pivot": false
+    },
+    {
+      "id": 461,
+      "iso": "tll",
+      "name": "Tetela",
+      "native": "Tetela",
+      "engine": "madlad",
+      "code": "tll",
+      "pivot": false
+    },
+    {
+      "id": 462,
+      "iso": "tly",
+      "name": "Talysh",
+      "native": "Talysh",
+      "engine": "madlad",
+      "code": "tly_IR",
+      "pivot": false
+    },
+    {
+      "id": 463,
+      "iso": "ton",
+      "name": "Tongan",
+      "native": "lea fakatonga",
+      "engine": "madlad",
+      "code": "to",
+      "pivot": false
+    },
+    {
+      "id": 464,
+      "iso": "toj",
+      "name": "Tojolabal",
+      "native": "Tojolabal",
+      "engine": "madlad",
+      "code": "toj",
+      "pivot": false
+    },
+    {
+      "id": 465,
+      "iso": "trp",
+      "name": "Kok Borok",
+      "native": "Kok Borok",
+      "engine": "madlad",
+      "code": "trp",
+      "pivot": false
+    },
+    {
+      "id": 466,
+      "iso": "tsc",
+      "name": "Tswa",
+      "native": "Tswa",
+      "engine": "madlad",
+      "code": "tsc",
+      "pivot": false
+    },
+    {
+      "id": 467,
+      "iso": "tsg",
+      "name": "Tausug",
+      "native": "Tausug",
+      "engine": "madlad",
+      "code": "tsg",
+      "pivot": false
+    },
+    {
+      "id": 468,
+      "iso": "tuc",
+      "name": "Mutu",
+      "native": "Mutu",
+      "engine": "madlad",
+      "code": "tuc",
+      "pivot": false
+    },
+    {
+      "id": 469,
+      "iso": "tvl",
+      "name": "Tuvalu",
+      "native": "Tuvalu",
+      "engine": "madlad",
+      "code": "tvl",
+      "pivot": false
+    },
+    {
+      "id": 470,
+      "iso": "twu",
+      "name": "Termanu",
+      "native": "Termanu",
+      "engine": "madlad",
+      "code": "twu",
+      "pivot": false
+    },
+    {
+      "id": 471,
+      "iso": "tyv",
+      "name": "Tuvinian",
+      "native": "Tuvinian",
+      "engine": "madlad",
+      "code": "tyv",
+      "pivot": false
+    },
+    {
+      "id": 472,
+      "iso": "tyz",
+      "name": "Tày",
+      "native": "Tày",
+      "engine": "madlad",
+      "code": "tyz",
+      "pivot": false
+    },
+    {
+      "id": 473,
+      "iso": "tzh",
+      "name": "Tzeltal",
+      "native": "Tzeltal",
+      "engine": "madlad",
+      "code": "tzh",
+      "pivot": false
+    },
+    {
+      "id": 474,
+      "iso": "tzj",
+      "name": "Tz'utujil",
+      "native": "Tz'utujil",
+      "engine": "madlad",
+      "code": "tzj",
+      "pivot": false
+    },
+    {
+      "id": 475,
+      "iso": "tzo",
+      "name": "Tzotzil",
+      "native": "Tzotzil",
+      "engine": "madlad",
+      "code": "tzo",
+      "pivot": false
+    },
+    {
+      "id": 476,
+      "iso": "ubu",
+      "name": "Umbu-Ungu",
+      "native": "Umbu-Ungu",
+      "engine": "madlad",
+      "code": "ubu",
+      "pivot": false
+    },
+    {
+      "id": 477,
+      "iso": "udm",
+      "name": "Udmurt",
+      "native": "Udmurt",
+      "engine": "madlad",
+      "code": "udm",
+      "pivot": false
+    },
+    {
+      "id": 478,
+      "iso": "uzb",
+      "name": "Uzbek",
+      "native": "o‘zbek",
+      "engine": "madlad",
+      "code": "uz",
+      "pivot": false
+    },
+    {
+      "id": 479,
+      "iso": "ven",
+      "name": "Venda",
+      "native": "tshiVenḓa",
+      "engine": "madlad",
+      "code": "ve",
+      "pivot": false
+    },
+    {
+      "id": 480,
+      "iso": "wln",
+      "name": "Walloon",
+      "native": "walon",
+      "engine": "madlad",
+      "code": "wa",
+      "pivot": false
+    },
+    {
+      "id": 481,
+      "iso": "wal",
+      "name": "Wolaytta",
+      "native": "Wolaytta",
+      "engine": "madlad",
+      "code": "wal",
+      "pivot": false
+    },
+    {
+      "id": 482,
+      "iso": "xal",
+      "name": "Kalmyk",
+      "native": "Kalmyk",
+      "engine": "madlad",
+      "code": "xal",
+      "pivot": false
+    },
+    {
+      "id": 483,
+      "iso": "yap",
+      "name": "Yapese",
+      "native": "Yapese",
+      "engine": "madlad",
+      "code": "yap",
+      "pivot": false
+    },
+    {
+      "id": 484,
+      "iso": "yid",
+      "name": "Yiddish",
+      "native": "ייִדיש",
+      "engine": "madlad",
+      "code": "yi",
+      "pivot": false
+    },
+    {
+      "id": 485,
+      "iso": "yua",
+      "name": "Yucateco",
+      "native": "Yucateco",
+      "engine": "madlad",
+      "code": "yua",
+      "pivot": false
+    },
+    {
+      "id": 486,
+      "iso": "zap",
+      "name": "Zapotec",
+      "native": "Zapotec",
+      "engine": "madlad",
+      "code": "zap",
+      "pivot": false
+    },
+    {
+      "id": 487,
+      "iso": "zho-latn",
+      "name": "Chinese (Latin)",
+      "native": "Chinese（Latin）",
+      "engine": "madlad",
+      "code": "zh_Latn",
+      "pivot": false
+    },
+    {
+      "id": 488,
+      "iso": "zne",
+      "name": "Zande (individual language)",
+      "native": "Zande (individual language)",
+      "engine": "madlad",
+      "code": "zne",
+      "pivot": false
+    },
+    {
+      "id": 489,
+      "iso": "zza",
+      "name": "Zaza",
+      "native": "Zaza",
+      "engine": "madlad",
+      "code": "zza",
+      "pivot": false
+    },
+    {
+      "id": 490,
+      "iso": "bcl",
+      "name": "Central Bikol",
+      "native": "Bikol",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-bcl",
+      "pivot": true
+    },
+    {
+      "id": 491,
+      "iso": "bzs",
+      "name": "Brazilian Sign Language",
+      "native": "Brazilian Sign Language",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-bzs",
+      "pivot": true
+    },
+    {
+      "id": 492,
+      "iso": "cpf",
+      "name": "French-based creoles and pidgins",
+      "native": "French-based creoles and pidgins",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-cpf",
+      "pivot": true
+    },
+    {
+      "id": 493,
+      "iso": "cpp",
+      "name": "Portuguese-based creoles and pidgins",
+      "native": "Portuguese-based creoles and pidgins",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-cpp",
+      "pivot": true
+    },
+    {
+      "id": 494,
+      "iso": "efi",
+      "name": "Efik",
+      "native": "Efik",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-efi",
+      "pivot": true
+    },
+    {
+      "id": 495,
+      "iso": "euq",
+      "name": "Basque (family)",
+      "native": "Basque (family)",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-euq",
+      "pivot": true
+    },
+    {
+      "id": 496,
+      "iso": "gaa",
+      "name": "Ga",
+      "native": "Gã",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-gaa",
+      "pivot": true
+    },
+    {
+      "id": 497,
+      "iso": "gil",
+      "name": "Gilbertese",
+      "native": "Gilbertese",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-gil",
+      "pivot": true
+    },
+    {
+      "id": 498,
+      "iso": "guw",
+      "name": "Gun",
+      "native": "Gun",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-guw",
+      "pivot": true
+    },
+    {
+      "id": 499,
+      "iso": "kqn",
+      "name": "Kaonde",
+      "native": "Kaonde",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-kqn",
+      "pivot": true
+    },
+    {
+      "id": 500,
+      "iso": "kwn",
+      "name": "Kwangali",
+      "native": "Kwangali",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-kwn",
+      "pivot": true
+    },
+    {
+      "id": 501,
+      "iso": "kwy",
+      "name": "San Salvador Kongo",
+      "native": "San Salvador Kongo",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-kwy",
+      "pivot": true
+    },
+    {
+      "id": 502,
+      "iso": "loz",
+      "name": "Lozi",
+      "native": "Lozi",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-loz",
+      "pivot": true
+    },
+    {
+      "id": 503,
+      "iso": "lue",
+      "name": "Luvale",
+      "native": "Luvale",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-lue",
+      "pivot": true
+    },
+    {
+      "id": 504,
+      "iso": "lun",
+      "name": "Lunda",
+      "native": "Lunda",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-lun",
+      "pivot": true
+    },
+    {
+      "id": 505,
+      "iso": "ndo",
+      "name": "Ndonga",
+      "native": "Ndonga",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-ng",
+      "pivot": true
+    },
+    {
+      "id": 506,
+      "iso": "niu",
+      "name": "Niuean",
+      "native": "Niuean",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-niu",
+      "pivot": true
+    },
+    {
+      "id": 507,
+      "iso": "nyk",
+      "name": "Nyaneka",
+      "native": "Nyaneka",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-nyk",
+      "pivot": true
+    },
+    {
+      "id": 508,
+      "iso": "rnd",
+      "name": "Ruund",
+      "native": "Ruund",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-rnd",
+      "pivot": true
+    },
+    {
+      "id": 509,
+      "iso": "tdt",
+      "name": "Tetun Dili",
+      "native": "Tetun Dili",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-tdt",
+      "pivot": true
+    },
+    {
+      "id": 510,
+      "iso": "toi",
+      "name": "Tonga (Zambia)",
+      "native": "Tonga (Zambia)",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-toi",
+      "pivot": true
+    },
+    {
+      "id": 511,
+      "iso": "tah",
+      "name": "Tahitian",
+      "native": "Tahitian",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-en-ty",
+      "pivot": true
+    },
+    {
+      "id": 512,
+      "iso": "ase",
+      "name": "American Sign Language",
+      "native": "American Sign Language",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-ase-en",
+      "pivot": true
+    },
+    {
+      "id": 513,
+      "iso": "wls",
+      "name": "Wallisian",
+      "native": "Wallisian",
+      "engine": "opus",
+      "code": "Helsinki-NLP/opus-mt-wls-en",
+      "pivot": true
+    }
+  ]
+}
