@@ -1,12 +1,22 @@
 {
   "name": "frontend",
   "version": "0.0.0",
+  "author": "Aftab",
+  "contributors": [
+    "Devin"
+  ],
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
+    "dev": "ng serve",
     "build": "ng build",
+    "build:dev": "ng build --configuration development",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
+    "test:ci": "ng test --watch=false",
+    "typecheck": "tsc --project tsconfig.app.json --noEmit && tsc --project tsconfig.spec.json --noEmit",
+    "format": "prettier --write \"src/**/*.{ts,html,css}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,html,css}\"",
     "serve:ssr:frontend": "node dist/frontend/server/server.mjs"
   },
   "private": true,
@@ -31,6 +41,7 @@
     "@angular/compiler-cli": "^22.3.0",
     "@types/express": "^5.0.1",
     "@types/node": "^22.12.0",
+    "autoprefixer": "^10.4.20",
     "jsdom": "^31.0.0",
     "prettier": "^3.8.1",
     "typescript": "~6.0.2",

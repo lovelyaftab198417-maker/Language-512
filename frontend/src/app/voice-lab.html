@@ -1,0 +1,64 @@
+<section class="voice-lab" aria-labelledby="voice-heading">
+  <p class="eyebrow">VOICE LAB</p>
+  <h2 id="voice-heading">Speak and listen</h2>
+  <p class="intro">Dictate text or listen to it using your browser's speech features.</p>
+
+  @if (error()) {
+    <p class="error" role="alert">{{ error() }}</p>
+  }
+
+  <div class="voice-grid">
+    <div class="voice-card">
+      <h3>Speech to text</h3>
+      <label for="voice-language">Recognition language</label>
+      <select id="voice-language" [value]="language()" (change)="updateLanguage($event)" [disabled]="listening()">
+        <option value="en-US">English (US)</option>
+        <option value="hi-IN">Hindi</option>
+        <option value="ur-PK">Urdu</option>
+        <option value="ar-SD">Arabic (Sudan)</option>
+      </select>
+      <label for="voice-transcript">Transcript</label>
+      <textarea id="voice-transcript" rows="4" [value]="transcript()" (input)="updateText($event, 'transcript')" placeholder="Speak or type here"></textarea>
+      <div class="actions">
+        <button type="button" (click)="toggleListening()" [disabled]="!recognitionSupported()">
+          {{ listening() ? 'Stop microphone' : 'Start microphone' }}
+        </button>
+        <button type="button" class="secondary" (click)="transcriptReady.emit(transcript())" [disabled]="!transcript().trim()">Use for translation</button>
+      </div>
+      @if (!recognitionSupported()) {
+        <p class="note">Speech recognition is unavailable in this browser. You can still type a transcript.</p>
+      }
+    </div>
+
+    <div class="voice-card">
+      <h3>Text to speech</h3>
+      <label for="voice-text">Text to read aloud</label>
+      <textarea id="voice-text" rows="4" [value]="speechText()" (input)="updateText($event, 'speechText')" placeholder="Enter text to listen"></textarea>
+      <label for="voice-select">Browser voice</label>
+      <select id="voice-select" [value]="selectedVoice()" (change)="updateVoice($event)" [disabled]="!synthesisSupported()">
+        <option value="">Browser default</option>
+        @for (voice of voices(); track voice.voiceURI) {
+          <option [value]="voice.voiceURI">{{ voice.name }} ({{ voice.lang }})</option>
+        }
+      </select>
+      <div class="sliders">
+        <div>
+          <label for="voice-rate">Speed: {{ rate() }}x</label>
+          <input id="voice-rate" type="range" min="0.5" max="2" step="0.1" [value]="rate()" (input)="updateSlider($event, 'rate')" />
+        </div>
+        <div>
+          <label for="voice-pitch">Pitch: {{ pitch() }}</label>
+          <input id="voice-pitch" type="range" min="0.5" max="1.5" step="0.1" [value]="pitch()" (input)="updateSlider($event, 'pitch')" />
+        </div>
+      </div>
+      <div class="actions">
+        <button type="button" (click)="toggleSpeech()" [disabled]="!synthesisSupported() || (!speaking() && !speechText().trim())">
+          {{ speaking() ? 'Stop playback' : 'Play audio' }}
+        </button>
+      </div>
+      @if (!synthesisSupported()) {
+        <p class="note">Speech playback is unavailable in this browser.</p>
+      }
+    </div>
+  </div>
+</section>

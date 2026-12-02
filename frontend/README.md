@@ -12,6 +12,24 @@ ng serve
 
 Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
 
+## npm scripts
+
+Run these commands from the `frontend` directory:
+
+- `npm start` or `npm run dev`: start the development server.
+- `npm run build` or `npm run build:dev`: build for production or development.
+- `npm run watch`: rebuild development output when files change.
+- `npm test` or `npm run test:ci`: run unit tests interactively or once.
+- `npm run typecheck`: check application and test TypeScript.
+- `npm run format` or `npm run format:check`: format source files or check their formatting with Prettier.
+- `npm run serve:ssr:frontend`: serve an existing production build.
+
+Autoprefixer runs automatically on CSS during Angular builds, using Browserslist targets.
+
+## Voice Lab
+
+Voice Lab provides browser speech recognition and text-to-speech, without voice cloning. Microphone recognition requires browser support and permission; availability and processing depend on the browser. The transcript can be sent to the translation form. Voice selection, speed, and pitch depend on the browser's speech synthesis support.
+
 ## Code scaffolding
 
 Angular CLI includes powerful code scaffolding tools. To generate a new component, run:

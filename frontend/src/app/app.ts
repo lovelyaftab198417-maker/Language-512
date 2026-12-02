@@ -1,6 +1,7 @@
 import { isPlatformBrowser } from '@angular/common';
 import { HttpClient } from '@angular/common/http';
 import { Component, OnInit, PLATFORM_ID, inject, signal } from '@angular/core';
+import { VoiceLab } from './voice-lab';
 
 interface LanguageItem {
   id: number;
@@ -30,6 +31,7 @@ const API_BASE = 'http://127.0.0.1:8000';
 
 @Component({
   selector: 'app-root',
+  imports: [VoiceLab],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
