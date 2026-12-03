@@ -1,0 +1,17 @@
+{
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "npm: install-scripts ls",
+            "cwd": "${workspaceFolder}/frontend",
+            "runtimeExecutable": "npm.cmd",
+            "runtimeArgs": [
+                "install-scripts",
+                "ls"
+            ],
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "neverOpen"
+        }
+    ]
+}

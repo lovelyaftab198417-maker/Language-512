@@ -278,6 +278,10 @@ def _opus_direction(entry: dict, want: str):
 def _choose_engine(entry: dict):
     """Pick the best available engine for this registry entry."""
     declared = entry["engine"]
+    # The installed MADLAD model has produced unrelated text for Hindi input.
+    # Prefer the locally installed NLLB model for Hindi in both directions.
+    if entry["iso"] == "hin" and NLLB_MODEL_PATH is not None and _nllb_code_for(entry):
+        return "nllb"
     if declared == "madlad" and _madlad_ready() and _madlad_tag_for(entry):
         return "madlad"
     if declared == "opus" and (_opus_direction(entry, "to_en") or _opus_direction(entry, "from_en")):
