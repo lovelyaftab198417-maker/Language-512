@@ -1,5 +1,6 @@
 <main class="shell" [class.large-text]="largeText()" [class.high-contrast]="highContrast()" [attr.lang]="i18n.lang()" [attr.dir]="i18n.dir()">
   <header class="hero">
+    <div class="hero-copy">
     <p class="eyebrow">{{ i18n.t('hero.eyebrow') }}</p>
     <h1>{{ i18n.t('hero.title') }}</h1>
     <p class="intro">{{ i18n.t('hero.intro', { count: registry()?.actual_count ?? '…' }) }}</p>
@@ -10,6 +11,11 @@
       } @else {
         <span>{{ i18n.t('hero.loadingCount') }}</span>
       }
+    </div>
+    <div class="hero-credits">
+      <p class="hero-credit">{{ i18n.t('credit.by', { name: 'Aftab Inayat khan' }) }}</p>
+      <p class="hero-credit">{{ i18n.t('credit.contributed') }}</p>
+      <p class="hero-credit">{{ i18n.t('credit.copilot') }}</p>
     </div>
     @if (uiLanguages.length > 1) {
       <label for="ui-lang">{{ i18n.t('ui.language') }}</label>
@@ -26,6 +32,8 @@
       <label class="check"><input type="checkbox" [checked]="largeText()" (change)="toggleLargeText($event)" /> {{ i18n.t('a11y.largeText') }}</label>
       <label class="check"><input type="checkbox" [checked]="highContrast()" (change)="toggleHighContrast($event)" /> {{ i18n.t('a11y.highContrast') }}</label>
     </fieldset>
+    </div>
+    <img class="hero-art" src="/hero-learning.svg" alt="" aria-hidden="true" />
   </header>
 
   <section class="panel" aria-labelledby="translate-heading">
@@ -133,7 +141,4 @@
     }
   </section>
 
-  <footer class="creator-credit">
-    <p>{{ i18n.t('credit.by', { name: 'Aftab Inayat khan' }) }}</p>
-  </footer>
 </main>

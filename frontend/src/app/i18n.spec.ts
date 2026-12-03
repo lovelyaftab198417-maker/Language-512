@@ -41,6 +41,8 @@ describe('I18n', () => {
     i18n.setLang('hi');
 
     expect(i18n.t('credit.by', { name: 'Aftab Inayat khan' })).toBe('Aftab Inayat khan द्वारा बनाया गया');
+    expect(i18n.t('credit.contributed')).toBe('Devin AI का योगदान');
+    expect(i18n.t('credit.copilot')).toBe('GitHub Copilot का योगदान');
   });
 
   it('switches to Spanish, French, and Arabic, including RTL for Arabic', () => {
