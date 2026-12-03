@@ -1,7 +1,7 @@
 <section class="voice-lab" aria-labelledby="voice-heading">
-  <p class="eyebrow">VOICE LAB</p>
-  <h2 id="voice-heading">Speak and listen</h2>
-  <p class="intro">Dictate text or listen to it using your browser's speech features.</p>
+  <p class="eyebrow">{{ i18n.t('voice.eyebrow') }}</p>
+  <h2 id="voice-heading">{{ i18n.t('voice.heading') }}</h2>
+  <p class="intro">{{ i18n.t('voice.intro') }}</p>
 
   @if (error()) {
     <p class="error" role="alert">{{ error() }}</p>
@@ -9,55 +9,55 @@
 
   <div class="voice-grid">
     <div class="voice-card">
-      <h3>Speech to text</h3>
-      <label for="voice-language">Recognition language</label>
+      <h3>{{ i18n.t('voice.stt') }}</h3>
+      <label for="voice-language">{{ i18n.t('voice.recLang') }}</label>
       <select id="voice-language" [value]="language()" (change)="updateLanguage($event)" [disabled]="listening()">
         <option value="en-US">English (US)</option>
         <option value="hi-IN">Hindi</option>
         <option value="ur-PK">Urdu</option>
         <option value="ar-SD">Arabic (Sudan)</option>
       </select>
-      <label for="voice-transcript">Transcript</label>
-      <textarea id="voice-transcript" rows="4" [value]="transcript()" (input)="updateText($event, 'transcript')" placeholder="Speak or type here"></textarea>
+      <label for="voice-transcript">{{ i18n.t('voice.transcript') }}</label>
+      <textarea id="voice-transcript" rows="4" [value]="transcript()" (input)="updateText($event, 'transcript')" [attr.placeholder]="i18n.t('voice.transcriptPlaceholder')"></textarea>
       <div class="actions">
         <button type="button" (click)="toggleListening()" [disabled]="!recognitionSupported()">
-          {{ listening() ? 'Stop microphone' : 'Start microphone' }}
+          {{ listening() ? i18n.t('voice.micStop') : i18n.t('voice.micStart') }}
         </button>
-        <button type="button" class="secondary" (click)="transcriptReady.emit(transcript())" [disabled]="!transcript().trim()">Use for translation</button>
+        <button type="button" class="secondary" (click)="transcriptReady.emit(transcript())" [disabled]="!transcript().trim()">{{ i18n.t('voice.use') }}</button>
       </div>
       @if (!recognitionSupported()) {
-        <p class="note">Speech recognition is unavailable in this browser. You can still type a transcript.</p>
+        <p class="note">{{ i18n.t('voice.noStt') }}</p>
       }
     </div>
 
     <div class="voice-card">
-      <h3>Text to speech</h3>
-      <label for="voice-text">Text to read aloud</label>
-      <textarea id="voice-text" rows="4" [value]="speechText()" (input)="updateText($event, 'speechText')" placeholder="Enter text to listen"></textarea>
-      <label for="voice-select">Browser voice</label>
+      <h3>{{ i18n.t('voice.tts') }}</h3>
+      <label for="voice-text">{{ i18n.t('voice.readLabel') }}</label>
+      <textarea id="voice-text" rows="4" [value]="speechText()" (input)="updateText($event, 'speechText')" [attr.placeholder]="i18n.t('voice.readPlaceholder')"></textarea>
+      <label for="voice-select">{{ i18n.t('voice.voice') }}</label>
       <select id="voice-select" [value]="selectedVoice()" (change)="updateVoice($event)" [disabled]="!synthesisSupported()">
-        <option value="">Browser default</option>
+        <option value="">{{ i18n.t('voice.voiceDefault') }}</option>
         @for (voice of voices(); track voice.voiceURI) {
           <option [value]="voice.voiceURI">{{ voice.name }} ({{ voice.lang }})</option>
         }
       </select>
       <div class="sliders">
         <div>
-          <label for="voice-rate">Speed: {{ rate() }}x</label>
+          <label for="voice-rate">{{ i18n.t('voice.speed', { value: rate() }) }}</label>
           <input id="voice-rate" type="range" min="0.5" max="2" step="0.1" [value]="rate()" (input)="updateSlider($event, 'rate')" />
         </div>
         <div>
-          <label for="voice-pitch">Pitch: {{ pitch() }}</label>
+          <label for="voice-pitch">{{ i18n.t('voice.pitch', { value: pitch() }) }}</label>
           <input id="voice-pitch" type="range" min="0.5" max="1.5" step="0.1" [value]="pitch()" (input)="updateSlider($event, 'pitch')" />
         </div>
       </div>
       <div class="actions">
         <button type="button" (click)="toggleSpeech()" [disabled]="!synthesisSupported() || (!speaking() && !speechText().trim())">
-          {{ speaking() ? 'Stop playback' : 'Play audio' }}
+          {{ speaking() ? i18n.t('voice.stop') : i18n.t('voice.play') }}
         </button>
       </div>
       @if (!synthesisSupported()) {
-        <p class="note">Speech playback is unavailable in this browser.</p>
+        <p class="note">{{ i18n.t('voice.noTts') }}</p>
       }
     </div>
   </div>

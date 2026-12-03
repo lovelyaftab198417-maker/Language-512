@@ -47,6 +47,9 @@ OPUS_EXTRA = [
 # Used to fill the registry with real, model-backed languages.
 OPUS_X2EN_ONLY = ['ase', 'srn', 'tum', 've', 'wal', 'war', 'wls', 'yap', 'wa', 'kab']
 
+# Valid MADLAD-400 target tags that have no data folder, so the folder loop skips them.
+MADLAD_TAG_ONLY = ['an', 'bar', 'mwl', 'nds', 'wuu']
+
 MAX_ENTRIES = 1024
 
 HERE = Path(__file__).parent
@@ -86,6 +89,19 @@ def _names(code):
         return code, code
 
 
+def _region(iso):
+    # Approximate: continent of the language's most likely country; 'Other' if unknown.
+    try:
+        import langcodes
+        import pycountry_convert as pc
+        territory = langcodes.Language.get(iso.split('-')[0]).maximize().territory
+        code = pc.country_alpha2_to_continent_code(territory)
+        return {'AS': 'Asia', 'EU': 'Europe', 'AF': 'Africa', 'NA': 'Americas',
+                'SA': 'Americas', 'OC': 'Oceania'}.get(code, 'Other')
+    except Exception:
+        return 'Other'
+
+
 def build_512_registry():
     try:
         from transformers.models.nllb.tokenization_nllb import FAIRSEQ_LANGUAGE_CODES
@@ -121,7 +137,7 @@ def build_512_registry():
             name, native = _names(keycode or code)
         entries.append({
             'id': len(entries), 'iso': iso, 'name': name, 'native': native or name,
-            'engine': engine, 'code': code, 'pivot': pivot,
+            'engine': engine, 'code': code, 'pivot': pivot, 'region': _region(iso),
         })
 
     for iso, name, native, engine, code, pivot in curated:
@@ -133,6 +149,10 @@ def build_512_registry():
     for folder in madlad_folders:
         if folder != 'zxx_xx_dtynoise' and folder in madlad_tags:
             add('madlad', folder)
+
+    for tag in MADLAD_TAG_ONLY:
+        if tag in madlad_tags:
+            add('madlad', tag)
 
     for key, value in opus_map.items():
         _, suffix, name, native = value
