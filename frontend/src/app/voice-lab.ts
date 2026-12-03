@@ -1,5 +1,6 @@
 import { isPlatformBrowser } from '@angular/common';
 import { Component, EventEmitter, OnDestroy, OnInit, Output, PLATFORM_ID, inject, signal } from '@angular/core';
+import { I18n } from './i18n';
 
 interface RecognitionResultEvent {
   results: ArrayLike<ArrayLike<{ transcript: string }>>;
@@ -52,6 +53,7 @@ export class VoiceLab implements OnInit, OnDestroy {
   readonly pitch = signal(1);
   readonly voices = signal<SpeechSynthesisVoice[]>([]);
   readonly selectedVoice = signal('');
+  readonly i18n = inject(I18n);
   readonly error = signal('');
 
   ngOnInit(): void {
@@ -122,7 +124,7 @@ export class VoiceLab implements OnInit, OnDestroy {
       this.recognition.start();
       this.listening.set(true);
     } catch {
-      this.error.set('Could not start speech recognition. Check your microphone and try again.');
+      this.error.set(this.i18n.t('voice.errMic'));
     }
   }
 
@@ -151,7 +153,7 @@ export class VoiceLab implements OnInit, OnDestroy {
       if (this.utterance === utterance) {
         this.utterance = null;
         this.speaking.set(false);
-        this.error.set('Speech playback failed. Check your browser audio settings.');
+        this.error.set(this.i18n.t('voice.errPlay'));
       }
     };
     this.utterance = utterance;
@@ -161,7 +163,7 @@ export class VoiceLab implements OnInit, OnDestroy {
     } catch {
       this.utterance = null;
       this.speaking.set(false);
-      this.error.set('Speech playback failed. Check your browser audio settings.');
+      this.error.set(this.i18n.t('voice.errPlay'));
     }
   }
 }

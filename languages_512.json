@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "target_count": 1024,
-  "actual_count": 514,
+  "actual_count": 519,
   "languages": [
     {
       "id": 0,
@@ -10,7 +10,8 @@
       "native": "English",
       "engine": "madlad",
       "code": "en",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 1,
@@ -19,7 +20,8 @@
       "native": "हिन्दी",
       "engine": "madlad",
       "code": "hi",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 2,
@@ -28,7 +30,8 @@
       "native": "বাংলা",
       "engine": "madlad",
       "code": "bn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 3,
@@ -37,7 +40,8 @@
       "native": "मराठी",
       "engine": "madlad",
       "code": "mr",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 4,
@@ -46,7 +50,8 @@
       "native": "తెలుగు",
       "engine": "madlad",
       "code": "te",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 5,
@@ -55,7 +60,8 @@
       "native": "தமிழ்",
       "engine": "madlad",
       "code": "ta",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 6,
@@ -64,7 +70,8 @@
       "native": "ગુજરાતી",
       "engine": "madlad",
       "code": "gu",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 7,
@@ -73,7 +80,8 @@
       "native": "اردو",
       "engine": "madlad",
       "code": "ur",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 8,
@@ -82,7 +90,8 @@
       "native": "ಕನ್ನಡ",
       "engine": "madlad",
       "code": "kn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 9,
@@ -91,7 +100,8 @@
       "native": "ଓଡ଼ିଆ",
       "engine": "madlad",
       "code": "or",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 10,
@@ -100,7 +110,8 @@
       "native": "മലയാളം",
       "engine": "madlad",
       "code": "ml",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 11,
@@ -109,7 +120,8 @@
       "native": "ਪੰਜਾਬੀ",
       "engine": "madlad",
       "code": "pa",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 12,
@@ -118,7 +130,8 @@
       "native": "অসমীয়া",
       "engine": "madlad",
       "code": "as",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 13,
@@ -127,7 +140,8 @@
       "native": "मैथिली",
       "engine": "madlad",
       "code": "mai",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 14,
@@ -136,7 +150,8 @@
       "native": "ᱥᱟᱱᱛᱟᱲᱤ",
       "engine": "madlad",
       "code": "sat",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 15,
@@ -145,7 +160,8 @@
       "native": "कॉशुर",
       "engine": "madlad",
       "code": "ks",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 16,
@@ -154,7 +170,8 @@
       "native": "नेपाली",
       "engine": "madlad",
       "code": "ne",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 17,
@@ -163,7 +180,8 @@
       "native": "سنڌي",
       "engine": "madlad",
       "code": "sd",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 18,
@@ -172,7 +190,8 @@
       "native": "कोंकणी",
       "engine": "madlad",
       "code": "gom",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 19,
@@ -181,7 +200,8 @@
       "native": "डोगरी",
       "engine": "madlad",
       "code": "doi",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 20,
@@ -190,7 +210,8 @@
       "native": "ꯃꯩꯇꯩꯂꯣꯟ",
       "engine": "madlad",
       "code": "mni",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 21,
@@ -199,7 +220,8 @@
       "native": "बड़ो",
       "engine": "madlad",
       "code": "brx",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 22,
@@ -208,7 +230,8 @@
       "native": "संस्कृतम्",
       "engine": "madlad",
       "code": "sa",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 23,
@@ -217,7 +240,8 @@
       "native": "Tamasheq",
       "engine": "nllb",
       "code": "taq_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 24,
@@ -226,7 +250,8 @@
       "native": "Tamaziɣt",
       "engine": "nllb",
       "code": "tzm_Tfng",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 25,
@@ -235,7 +260,8 @@
       "native": "Kanuri",
       "engine": "nllb",
       "code": "knc_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 26,
@@ -244,7 +270,8 @@
       "native": "Fulfulde",
       "engine": "nllb",
       "code": "fuv_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 27,
@@ -253,7 +280,8 @@
       "native": "Thuɔŋjäŋ",
       "engine": "nllb",
       "code": "dik_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 28,
@@ -262,7 +290,8 @@
       "native": "Kalaallisut",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-kl-en",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
       "id": 29,
@@ -271,7 +300,8 @@
       "native": "Davvisámegiella",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-se-en",
-      "pivot": true
+      "pivot": true,
+      "region": "Europe"
     },
     {
       "id": 30,
@@ -280,7 +310,8 @@
       "native": "Ido",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-io-en",
-      "pivot": true
+      "pivot": true,
+      "region": "Other"
     },
     {
       "id": 31,
@@ -289,7 +320,8 @@
       "native": "Interlingua",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-ia-en",
-      "pivot": true
+      "pivot": true,
+      "region": "Other"
     },
     {
       "id": 32,
@@ -298,7 +330,8 @@
       "native": "Volapük",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-vo-en",
-      "pivot": true
+      "pivot": true,
+      "region": "Other"
     },
     {
       "id": 33,
@@ -307,7 +340,8 @@
       "native": "Acehnese (Arabic)",
       "engine": "nllb",
       "code": "ace_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 34,
@@ -316,7 +350,8 @@
       "native": "Acehnese (Latin)",
       "engine": "nllb",
       "code": "ace_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 35,
@@ -325,7 +360,8 @@
       "native": "Mesopotamian Arabic (Arabic)",
       "engine": "nllb",
       "code": "acm_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 36,
@@ -334,7 +370,8 @@
       "native": "Ta'izzi-Adeni Arabic (Arabic)",
       "engine": "nllb",
       "code": "acq_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 37,
@@ -343,7 +380,8 @@
       "native": "Tunisian Arabic (Arabic)",
       "engine": "nllb",
       "code": "aeb_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 38,
@@ -352,7 +390,8 @@
       "native": "Afrikaans",
       "engine": "nllb",
       "code": "afr_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 39,
@@ -361,7 +400,8 @@
       "native": "South Levantine Arabic (Arabic)",
       "engine": "nllb",
       "code": "ajp_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 40,
@@ -370,7 +410,8 @@
       "native": "Akan (Laatin)",
       "engine": "nllb",
       "code": "aka_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 41,
@@ -379,7 +420,8 @@
       "native": "አማርኛ",
       "engine": "nllb",
       "code": "amh_Ethi",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 42,
@@ -388,7 +430,8 @@
       "native": "العامية (Arabic)",
       "engine": "nllb",
       "code": "apc_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 43,
@@ -397,7 +440,8 @@
       "native": "العربية",
       "engine": "nllb",
       "code": "arb_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 44,
@@ -406,7 +450,8 @@
       "native": "Najdi Arabic (Arabic)",
       "engine": "nllb",
       "code": "ars_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 45,
@@ -415,7 +460,8 @@
       "native": "Moroccan Arabic (Arabic)",
       "engine": "nllb",
       "code": "ary_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 46,
@@ -424,7 +470,8 @@
       "native": "Egyptian Arabic (Arabic)",
       "engine": "nllb",
       "code": "arz_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 47,
@@ -433,7 +480,8 @@
       "native": "asturianu (llatín)",
       "engine": "nllb",
       "code": "ast_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 48,
@@ -442,7 +490,8 @@
       "native": "Awadhi (Devanagari)",
       "engine": "nllb",
       "code": "awa_Deva",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 49,
@@ -451,7 +500,8 @@
       "native": "Aymara",
       "engine": "nllb",
       "code": "ayr_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 50,
@@ -460,7 +510,8 @@
       "native": "South Azerbaijani (Arabic)",
       "engine": "nllb",
       "code": "azb_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 51,
@@ -469,7 +520,8 @@
       "native": "azərbaycan (latın)",
       "engine": "nllb",
       "code": "azj_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 52,
@@ -478,7 +530,8 @@
       "native": "башҡорт теле (Cyrillic)",
       "engine": "nllb",
       "code": "bak_Cyrl",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 53,
@@ -487,7 +540,8 @@
       "native": "bamanakan (Latin)",
       "engine": "nllb",
       "code": "bam_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 54,
@@ -496,7 +550,8 @@
       "native": "Balinese (Latin)",
       "engine": "nllb",
       "code": "ban_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 55,
@@ -505,7 +560,8 @@
       "native": "беларуская",
       "engine": "nllb",
       "code": "bel_Cyrl",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 56,
@@ -514,7 +570,8 @@
       "native": "Ichibemba (Latin)",
       "engine": "nllb",
       "code": "bem_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 57,
@@ -523,7 +580,8 @@
       "native": "भोजपुरी (देवानागारी)",
       "engine": "nllb",
       "code": "bho_Deva",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 58,
@@ -532,7 +590,8 @@
       "native": "Banjar (Arabic)",
       "engine": "nllb",
       "code": "bjn_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 59,
@@ -541,7 +600,8 @@
       "native": "Banjar (Latin)",
       "engine": "nllb",
       "code": "bjn_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 60,
@@ -550,7 +610,8 @@
       "native": "བོད་སྐད་ (བོད་ཡིག་)",
       "engine": "nllb",
       "code": "bod_Tibt",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 61,
@@ -559,7 +620,8 @@
       "native": "bosanski",
       "engine": "nllb",
       "code": "bos_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 62,
@@ -568,7 +630,8 @@
       "native": "Buginese (Latin)",
       "engine": "nllb",
       "code": "bug_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 63,
@@ -577,7 +640,8 @@
       "native": "български",
       "engine": "nllb",
       "code": "bul_Cyrl",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 64,
@@ -586,7 +650,8 @@
       "native": "català",
       "engine": "nllb",
       "code": "cat_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 65,
@@ -595,7 +660,8 @@
       "native": "Cebuano (Latin)",
       "engine": "nllb",
       "code": "ceb_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 66,
@@ -604,7 +670,8 @@
       "native": "čeština",
       "engine": "nllb",
       "code": "ces_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 67,
@@ -613,7 +680,8 @@
       "native": "Chokwe (Latin)",
       "engine": "nllb",
       "code": "cjk_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 68,
@@ -622,7 +690,8 @@
       "native": "کوردیی ناوەندی (عەرەبی)",
       "engine": "nllb",
       "code": "ckb_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 69,
@@ -631,7 +700,8 @@
       "native": "Crimean Tatar (Latin)",
       "engine": "nllb",
       "code": "crh_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 70,
@@ -640,7 +710,8 @@
       "native": "Cymraeg",
       "engine": "nllb",
       "code": "cym_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 71,
@@ -649,7 +720,8 @@
       "native": "dansk",
       "engine": "nllb",
       "code": "dan_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 72,
@@ -658,7 +730,8 @@
       "native": "Deutsch",
       "engine": "nllb",
       "code": "deu_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 73,
@@ -667,7 +740,8 @@
       "native": "Dyula (Latin)",
       "engine": "nllb",
       "code": "dyu_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 74,
@@ -676,7 +750,8 @@
       "native": "རྫོང་ཁ",
       "engine": "nllb",
       "code": "dzo_Tibt",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 75,
@@ -685,7 +760,8 @@
       "native": "Ελληνικά",
       "engine": "nllb",
       "code": "ell_Grek",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 76,
@@ -694,7 +770,8 @@
       "native": "Esperanto",
       "engine": "nllb",
       "code": "epo_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 77,
@@ -703,7 +780,8 @@
       "native": "eesti",
       "engine": "nllb",
       "code": "est_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 78,
@@ -712,7 +790,8 @@
       "native": "euskara",
       "engine": "nllb",
       "code": "eus_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 79,
@@ -721,7 +800,8 @@
       "native": "eʋegbe (latingbeŋɔŋlɔ)",
       "engine": "nllb",
       "code": "ewe_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 80,
@@ -730,7 +810,8 @@
       "native": "føroyskt",
       "engine": "nllb",
       "code": "fao_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 81,
@@ -739,7 +820,8 @@
       "native": "فارسی",
       "engine": "nllb",
       "code": "pes_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 82,
@@ -748,7 +830,8 @@
       "native": "Fijian",
       "engine": "nllb",
       "code": "fij_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 83,
@@ -757,7 +840,8 @@
       "native": "suomi",
       "engine": "nllb",
       "code": "fin_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 84,
@@ -766,7 +850,8 @@
       "native": "Fon (Latin)",
       "engine": "nllb",
       "code": "fon_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 85,
@@ -775,7 +860,8 @@
       "native": "français",
       "engine": "nllb",
       "code": "fra_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 86,
@@ -784,7 +870,8 @@
       "native": "furlan (latin)",
       "engine": "nllb",
       "code": "fur_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 87,
@@ -793,7 +880,8 @@
       "native": "Gàidhlig (Laideann)",
       "engine": "nllb",
       "code": "gla_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 88,
@@ -802,7 +890,8 @@
       "native": "Gaeilge",
       "engine": "nllb",
       "code": "gle_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 89,
@@ -811,7 +900,8 @@
       "native": "galego",
       "engine": "nllb",
       "code": "glg_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 90,
@@ -820,7 +910,8 @@
       "native": "avañe’ẽ",
       "engine": "nllb",
       "code": "grn_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 91,
@@ -829,7 +920,8 @@
       "native": "Kreyòl Ayisyen",
       "engine": "nllb",
       "code": "hat_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 92,
@@ -838,7 +930,8 @@
       "native": "Hausa (Latin)",
       "engine": "nllb",
       "code": "hau_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 93,
@@ -847,7 +940,8 @@
       "native": "עברית",
       "engine": "nllb",
       "code": "heb_Hebr",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 94,
@@ -856,7 +950,8 @@
       "native": "Chhattisgarhi (Devanagari)",
       "engine": "nllb",
       "code": "hne_Deva",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 95,
@@ -865,7 +960,8 @@
       "native": "hrvatski",
       "engine": "nllb",
       "code": "hrv_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 96,
@@ -874,7 +970,8 @@
       "native": "magyar",
       "engine": "nllb",
       "code": "hun_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 97,
@@ -883,7 +980,8 @@
       "native": "հայերեն",
       "engine": "nllb",
       "code": "hye_Armn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 98,
@@ -892,7 +990,8 @@
       "native": "Igbo (Latin)",
       "engine": "nllb",
       "code": "ibo_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 99,
@@ -901,7 +1000,8 @@
       "native": "Ilokano (Latin)",
       "engine": "nllb",
       "code": "ilo_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 100,
@@ -910,7 +1010,8 @@
       "native": "bahasa Indonesia",
       "engine": "nllb",
       "code": "ind_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 101,
@@ -919,7 +1020,8 @@
       "native": "íslenska",
       "engine": "nllb",
       "code": "isl_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 102,
@@ -928,7 +1030,8 @@
       "native": "italiano",
       "engine": "nllb",
       "code": "ita_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 103,
@@ -937,7 +1040,8 @@
       "native": "Jawa (Latin)",
       "engine": "nllb",
       "code": "jav_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 104,
@@ -946,7 +1050,8 @@
       "native": "日本語",
       "engine": "nllb",
       "code": "jpn_Jpan",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 105,
@@ -955,7 +1060,8 @@
       "native": "Taqbaylit (Latin)",
       "engine": "nllb",
       "code": "kab_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 106,
@@ -964,7 +1070,8 @@
       "native": "Kachin (Latin)",
       "engine": "nllb",
       "code": "kac_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 107,
@@ -973,7 +1080,8 @@
       "native": "Kikamba (Latin)",
       "engine": "nllb",
       "code": "kam_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 108,
@@ -982,7 +1090,8 @@
       "native": "कॉशुर (देवनागरी)",
       "engine": "nllb",
       "code": "kas_Deva",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 109,
@@ -991,7 +1100,8 @@
       "native": "ქართული",
       "engine": "nllb",
       "code": "kat_Geor",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 110,
@@ -1000,7 +1110,8 @@
       "native": "Kanuri (Arabic)",
       "engine": "nllb",
       "code": "knc_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 111,
@@ -1009,7 +1120,8 @@
       "native": "қазақ тілі",
       "engine": "nllb",
       "code": "kaz_Cyrl",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 112,
@@ -1018,7 +1130,8 @@
       "native": "Kabiyè (Latin)",
       "engine": "nllb",
       "code": "kbp_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 113,
@@ -1027,7 +1140,8 @@
       "native": "kabuverdianu (latinu)",
       "engine": "nllb",
       "code": "kea_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 114,
@@ -1036,7 +1150,8 @@
       "native": "ខ្មែរ",
       "engine": "nllb",
       "code": "khm_Khmr",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 115,
@@ -1045,7 +1160,8 @@
       "native": "Gikuyu (Latin)",
       "engine": "nllb",
       "code": "kik_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 116,
@@ -1054,7 +1170,8 @@
       "native": "Ikinyarwanda",
       "engine": "nllb",
       "code": "kin_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 117,
@@ -1063,7 +1180,8 @@
       "native": "кыргызча (Кирилл)",
       "engine": "nllb",
       "code": "kir_Cyrl",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 118,
@@ -1072,7 +1190,8 @@
       "native": "Kimbundu (Latin)",
       "engine": "nllb",
       "code": "kmb_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 119,
@@ -1081,7 +1200,8 @@
       "native": "Kongo (Latin)",
       "engine": "nllb",
       "code": "kon_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 120,
@@ -1090,7 +1210,8 @@
       "native": "한국어 (한글)",
       "engine": "nllb",
       "code": "kor_Hang",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 121,
@@ -1099,7 +1220,8 @@
       "native": "kurdî (kurmancî) (latînî)",
       "engine": "nllb",
       "code": "kmr_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 122,
@@ -1108,7 +1230,8 @@
       "native": "ລາວ",
       "engine": "nllb",
       "code": "lao_Laoo",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 123,
@@ -1117,7 +1240,8 @@
       "native": "latviešu",
       "engine": "nllb",
       "code": "lvs_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 124,
@@ -1126,7 +1250,8 @@
       "native": "ligure (latin)",
       "engine": "nllb",
       "code": "lij_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 125,
@@ -1135,7 +1260,8 @@
       "native": "Limburgish (Latin)",
       "engine": "nllb",
       "code": "lim_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 126,
@@ -1144,7 +1270,8 @@
       "native": "lingála",
       "engine": "nllb",
       "code": "lin_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 127,
@@ -1153,7 +1280,8 @@
       "native": "lietuvių",
       "engine": "nllb",
       "code": "lit_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 128,
@@ -1162,7 +1290,8 @@
       "native": "Lombard (Latin)",
       "engine": "nllb",
       "code": "lmo_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 129,
@@ -1171,7 +1300,8 @@
       "native": "Latgalian (Latin)",
       "engine": "nllb",
       "code": "ltg_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 130,
@@ -1180,7 +1310,8 @@
       "native": "Lëtzebuergesch",
       "engine": "nllb",
       "code": "ltz_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 131,
@@ -1189,7 +1320,8 @@
       "native": "Luba-Lulua (Latin)",
       "engine": "nllb",
       "code": "lua_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 132,
@@ -1198,7 +1330,8 @@
       "native": "Luganda (Latin)",
       "engine": "nllb",
       "code": "lug_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 133,
@@ -1207,7 +1340,8 @@
       "native": "Dholuo (Latin)",
       "engine": "nllb",
       "code": "luo_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 134,
@@ -1216,7 +1350,8 @@
       "native": "Mizo (Latin)",
       "engine": "nllb",
       "code": "lus_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 135,
@@ -1225,7 +1360,8 @@
       "native": "Magahi (Devanagari)",
       "engine": "nllb",
       "code": "mag_Deva",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 136,
@@ -1234,7 +1370,8 @@
       "native": "Minangkabau (Latin)",
       "engine": "nllb",
       "code": "min_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 137,
@@ -1243,7 +1380,8 @@
       "native": "македонски",
       "engine": "nllb",
       "code": "mkd_Cyrl",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 138,
@@ -1252,7 +1390,8 @@
       "native": "Malagasy",
       "engine": "nllb",
       "code": "plt_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 139,
@@ -1261,7 +1400,8 @@
       "native": "Malti",
       "engine": "nllb",
       "code": "mlt_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 140,
@@ -1270,7 +1410,8 @@
       "native": "монгол (кирилл)",
       "engine": "nllb",
       "code": "khk_Cyrl",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 141,
@@ -1279,7 +1420,8 @@
       "native": "Mossi (Latin)",
       "engine": "nllb",
       "code": "mos_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 142,
@@ -1288,7 +1430,8 @@
       "native": "Māori (Rātini)",
       "engine": "nllb",
       "code": "mri_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 143,
@@ -1297,7 +1440,8 @@
       "native": "bahasa Malaysia",
       "engine": "nllb",
       "code": "zsm_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 144,
@@ -1306,7 +1450,8 @@
       "native": "မြန်မာ",
       "engine": "nllb",
       "code": "mya_Mymr",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 145,
@@ -1315,7 +1460,8 @@
       "native": "Nederlands",
       "engine": "nllb",
       "code": "nld_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 146,
@@ -1324,7 +1470,8 @@
       "native": "norsk nynorsk",
       "engine": "nllb",
       "code": "nno_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 147,
@@ -1333,7 +1480,8 @@
       "native": "norsk bokmål",
       "engine": "nllb",
       "code": "nob_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 148,
@@ -1342,7 +1490,8 @@
       "native": "नेपाली",
       "engine": "nllb",
       "code": "npi_Deva",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 149,
@@ -1351,7 +1500,8 @@
       "native": "Sesotho sa Leboa",
       "engine": "nllb",
       "code": "nso_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 150,
@@ -1360,7 +1510,8 @@
       "native": "Thok Nath (Latin)",
       "engine": "nllb",
       "code": "nus_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 151,
@@ -1369,7 +1520,8 @@
       "native": "Nyanja",
       "engine": "nllb",
       "code": "nya_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 152,
@@ -1378,7 +1530,8 @@
       "native": "occitan (latin)",
       "engine": "nllb",
       "code": "oci_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 153,
@@ -1387,7 +1540,8 @@
       "native": "Oromoo",
       "engine": "nllb",
       "code": "gaz_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 154,
@@ -1396,7 +1550,8 @@
       "native": "ଓଡ଼ିଆ",
       "engine": "nllb",
       "code": "ory_Orya",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 155,
@@ -1405,7 +1560,8 @@
       "native": "Pangasinan (Latin)",
       "engine": "nllb",
       "code": "pag_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 156,
@@ -1414,7 +1570,8 @@
       "native": "Papiamentu (Latin)",
       "engine": "nllb",
       "code": "pap_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 157,
@@ -1423,7 +1580,8 @@
       "native": "polski",
       "engine": "nllb",
       "code": "pol_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 158,
@@ -1432,7 +1590,8 @@
       "native": "português",
       "engine": "nllb",
       "code": "por_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 159,
@@ -1441,7 +1600,8 @@
       "native": "فارسی (افغانستان)",
       "engine": "nllb",
       "code": "prs_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 160,
@@ -1450,7 +1610,8 @@
       "native": "Southern Pashto (Arabic)",
       "engine": "nllb",
       "code": "pbt_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 161,
@@ -1459,7 +1620,8 @@
       "native": "Ayacucho Quechua (Latin)",
       "engine": "nllb",
       "code": "quy_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 162,
@@ -1468,7 +1630,8 @@
       "native": "română",
       "engine": "nllb",
       "code": "ron_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 163,
@@ -1477,7 +1640,8 @@
       "native": "Ikirundi",
       "engine": "nllb",
       "code": "run_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 164,
@@ -1486,7 +1650,8 @@
       "native": "русский",
       "engine": "nllb",
       "code": "rus_Cyrl",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 165,
@@ -1495,7 +1660,8 @@
       "native": "Sängö",
       "engine": "nllb",
       "code": "sag_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 166,
@@ -1504,7 +1670,8 @@
       "native": "Santali (Bangla)",
       "engine": "nllb",
       "code": "sat_Beng",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 167,
@@ -1513,7 +1680,8 @@
       "native": "sicilianu (Latin)",
       "engine": "nllb",
       "code": "scn_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 168,
@@ -1522,7 +1690,8 @@
       "native": "တႆး (မျၢၼ်ႇမႃႇ)",
       "engine": "nllb",
       "code": "shn_Mymr",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 169,
@@ -1531,7 +1700,8 @@
       "native": "සිංහල",
       "engine": "nllb",
       "code": "sin_Sinh",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 170,
@@ -1540,7 +1710,8 @@
       "native": "slovenčina",
       "engine": "nllb",
       "code": "slk_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 171,
@@ -1549,7 +1720,8 @@
       "native": "slovenščina",
       "engine": "nllb",
       "code": "slv_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 172,
@@ -1558,7 +1730,8 @@
       "native": "Samoan",
       "engine": "nllb",
       "code": "smo_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 173,
@@ -1567,7 +1740,8 @@
       "native": "chiShona (Latin)",
       "engine": "nllb",
       "code": "sna_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 174,
@@ -1576,7 +1750,8 @@
       "native": "Soomaali",
       "engine": "nllb",
       "code": "som_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 175,
@@ -1585,7 +1760,8 @@
       "native": "Sesotho",
       "engine": "nllb",
       "code": "sot_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 176,
@@ -1594,7 +1770,8 @@
       "native": "español",
       "engine": "nllb",
       "code": "spa_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 177,
@@ -1603,7 +1780,8 @@
       "native": "shqip",
       "engine": "nllb",
       "code": "als_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 178,
@@ -1612,7 +1790,8 @@
       "native": "sardu (latinu)",
       "engine": "nllb",
       "code": "srd_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 179,
@@ -1621,7 +1800,8 @@
       "native": "српски (ћирилица)",
       "engine": "nllb",
       "code": "srp_Cyrl",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 180,
@@ -1630,7 +1810,8 @@
       "native": "siSwati",
       "engine": "nllb",
       "code": "ssw_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 181,
@@ -1639,7 +1820,8 @@
       "native": "Basa Sunda (Latin)",
       "engine": "nllb",
       "code": "sun_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 182,
@@ -1648,7 +1830,8 @@
       "native": "svenska",
       "engine": "nllb",
       "code": "swe_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 183,
@@ -1657,7 +1840,8 @@
       "native": "Kiswahili",
       "engine": "nllb",
       "code": "swh_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 184,
@@ -1666,7 +1850,8 @@
       "native": "ślōnski (łacińske)",
       "engine": "nllb",
       "code": "szl_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 185,
@@ -1675,7 +1860,8 @@
       "native": "татар (кирилл)",
       "engine": "nllb",
       "code": "tat_Cyrl",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 186,
@@ -1684,7 +1870,8 @@
       "native": "тоҷикӣ (Кириллӣ)",
       "engine": "nllb",
       "code": "tgk_Cyrl",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 187,
@@ -1693,7 +1880,8 @@
       "native": "Filipino (Latin)",
       "engine": "nllb",
       "code": "tgl_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 188,
@@ -1702,7 +1890,8 @@
       "native": "ไทย",
       "engine": "nllb",
       "code": "tha_Thai",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 189,
@@ -1711,7 +1900,8 @@
       "native": "ትግርኛ",
       "engine": "nllb",
       "code": "tir_Ethi",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 190,
@@ -1720,7 +1910,8 @@
       "native": "Tamasheq (Tifinagh)",
       "engine": "nllb",
       "code": "taq_Tfng",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 191,
@@ -1729,7 +1920,8 @@
       "native": "Tok Pisin",
       "engine": "nllb",
       "code": "tpi_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 192,
@@ -1738,7 +1930,8 @@
       "native": "Setswana",
       "engine": "nllb",
       "code": "tsn_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 193,
@@ -1747,7 +1940,8 @@
       "native": "Tsonga",
       "engine": "nllb",
       "code": "tso_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 194,
@@ -1756,7 +1950,8 @@
       "native": "türkmen dili (Latyn elipbiýi)",
       "engine": "nllb",
       "code": "tuk_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 195,
@@ -1765,7 +1960,8 @@
       "native": "Tumbuka (Latin)",
       "engine": "nllb",
       "code": "tum_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 196,
@@ -1774,7 +1970,8 @@
       "native": "Türkçe",
       "engine": "nllb",
       "code": "tur_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 197,
@@ -1783,7 +1980,8 @@
       "native": "Akan (Laatin)",
       "engine": "nllb",
       "code": "twi_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 198,
@@ -1792,7 +1990,8 @@
       "native": "Central Atlas Tamazight (Tifinagh)",
       "engine": "nllb",
       "code": "tzm_Tfng",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 199,
@@ -1801,7 +2000,8 @@
       "native": "ئۇيغۇرچە (ئەرەب)",
       "engine": "nllb",
       "code": "uig_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 200,
@@ -1810,7 +2010,8 @@
       "native": "українська",
       "engine": "nllb",
       "code": "ukr_Cyrl",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 201,
@@ -1819,7 +2020,8 @@
       "native": "Umbundu (Latin)",
       "engine": "nllb",
       "code": "umb_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 202,
@@ -1828,7 +2030,8 @@
       "native": "o‘zbek (lotin)",
       "engine": "nllb",
       "code": "uzn_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 203,
@@ -1837,7 +2040,8 @@
       "native": "veneto (latin)",
       "engine": "nllb",
       "code": "vec_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 204,
@@ -1846,7 +2050,8 @@
       "native": "Tiếng Việt",
       "engine": "nllb",
       "code": "vie_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 205,
@@ -1855,7 +2060,8 @@
       "native": "Waray (Latin)",
       "engine": "nllb",
       "code": "war_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 206,
@@ -1864,7 +2070,8 @@
       "native": "Wolof (Latin)",
       "engine": "nllb",
       "code": "wol_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 207,
@@ -1873,7 +2080,8 @@
       "native": "IsiXhosa",
       "engine": "nllb",
       "code": "xho_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 208,
@@ -1882,7 +2090,8 @@
       "native": "ייִדיש",
       "engine": "nllb",
       "code": "ydd_Hebr",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 209,
@@ -1891,7 +2100,8 @@
       "native": "Èdè Yorùbá (Èdè Látìn)",
       "engine": "nllb",
       "code": "yor_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 210,
@@ -1900,7 +2110,8 @@
       "native": "粵語（繁體）",
       "engine": "nllb",
       "code": "yue_Hant",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 211,
@@ -1909,7 +2120,8 @@
       "native": "中文（简体）",
       "engine": "nllb",
       "code": "zho_Hans",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 212,
@@ -1918,7 +2130,8 @@
       "native": "中文（繁體）",
       "engine": "nllb",
       "code": "zho_Hant",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 213,
@@ -1927,7 +2140,8 @@
       "native": "isiZulu",
       "engine": "nllb",
       "code": "zul_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 214,
@@ -1936,7 +2150,8 @@
       "native": "Ambulas",
       "engine": "madlad",
       "code": "abt",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 215,
@@ -1945,7 +2160,8 @@
       "native": "Saint Lucian Creole French",
       "engine": "madlad",
       "code": "acf",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 216,
@@ -1954,7 +2170,8 @@
       "native": "Adangme",
       "engine": "madlad",
       "code": "ada",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 217,
@@ -1963,7 +2180,8 @@
       "native": "Adhola",
       "engine": "madlad",
       "code": "adh",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 218,
@@ -1972,7 +2190,8 @@
       "native": "Adyghe",
       "engine": "madlad",
       "code": "ady",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 219,
@@ -1981,7 +2200,8 @@
       "native": "Aguaruna",
       "engine": "madlad",
       "code": "agr",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 220,
@@ -1990,7 +2210,8 @@
       "native": "Akha",
       "engine": "madlad",
       "code": "ahk",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 221,
@@ -1999,7 +2220,8 @@
       "native": "Batak Angkola",
       "engine": "madlad",
       "code": "akb",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 222,
@@ -2008,7 +2230,8 @@
       "native": "Southern Altai",
       "engine": "madlad",
       "code": "alt",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 223,
@@ -2017,7 +2240,8 @@
       "native": "Alur",
       "engine": "madlad",
       "code": "alz",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 224,
@@ -2026,7 +2250,8 @@
       "native": "Guerrero Amuzgo",
       "engine": "madlad",
       "code": "amu",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 225,
@@ -2035,7 +2260,8 @@
       "native": "Ænglisc",
       "engine": "madlad",
       "code": "ang",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 226,
@@ -2044,7 +2270,8 @@
       "native": "Obolo",
       "engine": "madlad",
       "code": "ann",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 227,
@@ -2053,7 +2280,8 @@
       "native": "Bukiyip",
       "engine": "madlad",
       "code": "ape",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 228,
@@ -2062,7 +2290,8 @@
       "native": "العربية",
       "engine": "madlad",
       "code": "ar",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 229,
@@ -2071,7 +2300,8 @@
       "native": "Mapudungun",
       "engine": "madlad",
       "code": "arn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 230,
@@ -2080,7 +2310,8 @@
       "native": "Avaric",
       "engine": "madlad",
       "code": "av",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 231,
@@ -2089,7 +2320,8 @@
       "native": "Aymara",
       "engine": "madlad",
       "code": "ay",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 232,
@@ -2098,7 +2330,8 @@
       "native": "azərbaycan",
       "engine": "madlad",
       "code": "az",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 233,
@@ -2107,7 +2340,8 @@
       "native": "azərbaycan",
       "engine": "madlad",
       "code": "az_RU",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 234,
@@ -2116,7 +2350,8 @@
       "native": "Ɓàsàa",
       "engine": "madlad",
       "code": "bas",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 235,
@@ -2125,7 +2360,8 @@
       "native": "Batak Toba",
       "engine": "madlad",
       "code": "bbc",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 236,
@@ -2134,7 +2370,8 @@
       "native": "Baoulé",
       "engine": "madlad",
       "code": "bci",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 237,
@@ -2143,7 +2380,8 @@
       "native": "Berber languages",
       "engine": "madlad",
       "code": "ber",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 238,
@@ -2152,7 +2390,8 @@
       "native": "Betawi",
       "engine": "madlad",
       "code": "bew",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 239,
@@ -2161,7 +2400,8 @@
       "native": "Bulgarian (Latin)",
       "engine": "madlad",
       "code": "bg_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 240,
@@ -2170,7 +2410,8 @@
       "native": "Eastern Balochi",
       "engine": "madlad",
       "code": "bgp",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 241,
@@ -2179,7 +2420,8 @@
       "native": "Bislama",
       "engine": "madlad",
       "code": "bi",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 242,
@@ -2188,7 +2430,8 @@
       "native": "Bikol",
       "engine": "madlad",
       "code": "bik",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 243,
@@ -2197,7 +2440,8 @@
       "native": "Bimoba",
       "engine": "madlad",
       "code": "bim",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 244,
@@ -2206,7 +2450,8 @@
       "native": "Bangla (Latin)",
       "engine": "madlad",
       "code": "bn_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 245,
@@ -2215,7 +2460,8 @@
       "native": "Boko (Benin)",
       "engine": "madlad",
       "code": "bqc",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 246,
@@ -2224,7 +2470,8 @@
       "native": "brezhoneg",
       "engine": "madlad",
       "code": "br",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 247,
@@ -2233,7 +2480,8 @@
       "native": "Eastern Bru",
       "engine": "madlad",
       "code": "bru",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 248,
@@ -2242,7 +2490,8 @@
       "native": "Batak Simalungun",
       "engine": "madlad",
       "code": "bts",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 249,
@@ -2251,7 +2500,8 @@
       "native": "Batak Karo",
       "engine": "madlad",
       "code": "btx",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 250,
@@ -2260,7 +2510,8 @@
       "native": "Buriat",
       "engine": "madlad",
       "code": "bua",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 251,
@@ -2269,7 +2520,8 @@
       "native": "Bulu",
       "engine": "madlad",
       "code": "bum",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 252,
@@ -2278,7 +2530,8 @@
       "native": "Bokobaru",
       "engine": "madlad",
       "code": "bus",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 253,
@@ -2287,7 +2540,8 @@
       "native": "Belize Kriol English",
       "engine": "madlad",
       "code": "bzj",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 254,
@@ -2296,7 +2550,8 @@
       "native": "Garifuna",
       "engine": "madlad",
       "code": "cab",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 255,
@@ -2305,7 +2560,8 @@
       "native": "Chuj",
       "engine": "madlad",
       "code": "cac",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 256,
@@ -2314,7 +2570,8 @@
       "native": "Kaqchikel",
       "engine": "madlad",
       "code": "cak",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 257,
@@ -2323,7 +2580,8 @@
       "native": "Chavacano",
       "engine": "madlad",
       "code": "cbk",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 258,
@@ -2332,7 +2590,8 @@
       "native": "Chopi",
       "engine": "madlad",
       "code": "cce",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 259,
@@ -2341,7 +2600,8 @@
       "native": "нохчийн",
       "engine": "madlad",
       "code": "ce",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 260,
@@ -2350,7 +2610,8 @@
       "native": "Falam Chin",
       "engine": "madlad",
       "code": "cfm",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 261,
@@ -2359,7 +2620,8 @@
       "native": "Chamorro",
       "engine": "madlad",
       "code": "ch",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 262,
@@ -2368,7 +2630,8 @@
       "native": "Chuukese",
       "engine": "madlad",
       "code": "chk",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 263,
@@ -2377,7 +2640,8 @@
       "native": "Mari",
       "engine": "madlad",
       "code": "chm",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 264,
@@ -2386,7 +2650,8 @@
       "native": "ᏣᎳᎩ",
       "engine": "madlad",
       "code": "chr",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 265,
@@ -2395,7 +2660,8 @@
       "native": "Hakha Chin",
       "engine": "madlad",
       "code": "cnh",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 266,
@@ -2404,7 +2670,8 @@
       "native": "corsu",
       "engine": "madlad",
       "code": "co",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 267,
@@ -2413,7 +2680,8 @@
       "native": "Cree (Latin)",
       "engine": "madlad",
       "code": "cr_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 268,
@@ -2422,7 +2690,8 @@
       "native": "Crimean Tatar",
       "engine": "madlad",
       "code": "crh",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 269,
@@ -2431,7 +2700,8 @@
       "native": "Seselwa Creole French",
       "engine": "madlad",
       "code": "crs",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 270,
@@ -2440,7 +2710,8 @@
       "native": "Tedim Chin (Latin)",
       "engine": "madlad",
       "code": "ctd_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 271,
@@ -2449,7 +2720,8 @@
       "native": "Chol",
       "engine": "madlad",
       "code": "ctu",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 272,
@@ -2458,7 +2730,8 @@
       "native": "San Blas Kuna",
       "engine": "madlad",
       "code": "cuk",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 273,
@@ -2467,7 +2740,8 @@
       "native": "чӑваш",
       "engine": "madlad",
       "code": "cv",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 274,
@@ -2476,7 +2750,8 @@
       "native": "Dinka",
       "engine": "madlad",
       "code": "din",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 275,
@@ -2485,7 +2760,8 @@
       "native": "Zarmaciine",
       "engine": "madlad",
       "code": "dje",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 276,
@@ -2494,7 +2770,8 @@
       "native": "Eastern Maroon Creole",
       "engine": "madlad",
       "code": "djk",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 277,
@@ -2503,7 +2780,8 @@
       "native": "Darlong",
       "engine": "madlad",
       "code": "dln",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 278,
@@ -2512,7 +2790,8 @@
       "native": "Dombe",
       "engine": "madlad",
       "code": "dov",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 279,
@@ -2521,7 +2800,8 @@
       "native": "Central Dusun",
       "engine": "madlad",
       "code": "dtp",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 280,
@@ -2530,7 +2810,8 @@
       "native": "Divehi",
       "engine": "madlad",
       "code": "dv",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 281,
@@ -2539,7 +2820,8 @@
       "native": "Dawro",
       "engine": "madlad",
       "code": "dwr",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 282,
@@ -2548,7 +2830,8 @@
       "native": "Greek (Latin)",
       "engine": "madlad",
       "code": "el_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 283,
@@ -2557,7 +2840,8 @@
       "native": "Northern Emberá",
       "engine": "madlad",
       "code": "emp",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 284,
@@ -2566,7 +2850,8 @@
       "native": "Enga",
       "engine": "madlad",
       "code": "enq",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 285,
@@ -2575,7 +2860,8 @@
       "native": "Pulaar",
       "engine": "madlad",
       "code": "ff",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 286,
@@ -2584,7 +2870,8 @@
       "native": "Maasina Fulfulde",
       "engine": "madlad",
       "code": "ffm",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 287,
@@ -2593,7 +2880,8 @@
       "native": "Fipa",
       "engine": "madlad",
       "code": "fip",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 288,
@@ -2602,7 +2890,8 @@
       "native": "Arpitan",
       "engine": "madlad",
       "code": "frp",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 289,
@@ -2611,7 +2900,8 @@
       "native": "Frysk",
       "engine": "madlad",
       "code": "fy",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 290,
@@ -2620,7 +2910,8 @@
       "native": "Gagauz",
       "engine": "madlad",
       "code": "gag",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 291,
@@ -2629,7 +2920,8 @@
       "native": "Garhwali",
       "engine": "madlad",
       "code": "gbm",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 292,
@@ -2638,7 +2930,8 @@
       "native": "Gofa",
       "engine": "madlad",
       "code": "gof",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 293,
@@ -2647,7 +2940,8 @@
       "native": "Goan Konkani",
       "engine": "madlad",
       "code": "gom",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 294,
@@ -2656,7 +2950,8 @@
       "native": "Goan Konkani (Latin)",
       "engine": "madlad",
       "code": "gom_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 295,
@@ -2665,7 +2960,8 @@
       "native": "Gorontalo",
       "engine": "madlad",
       "code": "gor",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 296,
@@ -2674,7 +2970,8 @@
       "native": "Ancient Greek",
       "engine": "madlad",
       "code": "grc",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 297,
@@ -2683,7 +2980,8 @@
       "native": "Schwiizertüütsch",
       "engine": "madlad",
       "code": "gsw",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 298,
@@ -2692,7 +2990,8 @@
       "native": "Gujarati (Latin)",
       "engine": "madlad",
       "code": "gu_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 299,
@@ -2701,7 +3000,8 @@
       "native": "Guajajára",
       "engine": "madlad",
       "code": "gub",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 300,
@@ -2710,7 +3010,8 @@
       "native": "Wayuu",
       "engine": "madlad",
       "code": "guc",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 301,
@@ -2719,7 +3020,8 @@
       "native": "Guahibo",
       "engine": "madlad",
       "code": "guh",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 302,
@@ -2728,7 +3030,8 @@
       "native": "Eastern Bolivian Guaraní",
       "engine": "madlad",
       "code": "gui",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 303,
@@ -2737,7 +3040,8 @@
       "native": "Gaelg",
       "engine": "madlad",
       "code": "gv",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 304,
@@ -2746,7 +3050,8 @@
       "native": "Gulay",
       "engine": "madlad",
       "code": "gvl",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 305,
@@ -2755,7 +3060,8 @@
       "native": "Ngäbere",
       "engine": "madlad",
       "code": "gym",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 306,
@@ -2764,7 +3070,8 @@
       "native": "ʻŌlelo Hawaiʻi",
       "engine": "madlad",
       "code": "haw",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 307,
@@ -2773,7 +3080,8 @@
       "native": "Hindi (Latin)",
       "engine": "madlad",
       "code": "hi_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 308,
@@ -2782,7 +3090,8 @@
       "native": "Fiji Hindi",
       "engine": "madlad",
       "code": "hif",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 309,
@@ -2791,7 +3100,8 @@
       "native": "Ilonggo",
       "engine": "madlad",
       "code": "hil",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 310,
@@ -2800,7 +3110,8 @@
       "native": "Hmong",
       "engine": "madlad",
       "code": "hmn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 311,
@@ -2809,7 +3120,8 @@
       "native": "Hiri Motu",
       "engine": "madlad",
       "code": "ho",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 312,
@@ -2818,7 +3130,8 @@
       "native": "Huli",
       "engine": "madlad",
       "code": "hui",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 313,
@@ -2827,7 +3140,8 @@
       "native": "Huastec",
       "engine": "madlad",
       "code": "hus",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 314,
@@ -2836,7 +3150,8 @@
       "native": "Sabu",
       "engine": "madlad",
       "code": "hvn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 315,
@@ -2845,7 +3160,8 @@
       "native": "Iban",
       "engine": "madlad",
       "code": "iba",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 316,
@@ -2854,7 +3170,8 @@
       "native": "Ibibio",
       "engine": "madlad",
       "code": "ibb",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 317,
@@ -2863,7 +3180,8 @@
       "native": "Keley-I Kallahan",
       "engine": "madlad",
       "code": "ify",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 318,
@@ -2872,7 +3190,8 @@
       "native": "Inga",
       "engine": "madlad",
       "code": "inb",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 319,
@@ -2881,7 +3200,8 @@
       "native": "Isoko",
       "engine": "madlad",
       "code": "iso",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 320,
@@ -2890,7 +3210,8 @@
       "native": "Inuktitut",
       "engine": "madlad",
       "code": "iu",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 321,
@@ -2899,7 +3220,8 @@
       "native": "Iu Mien",
       "engine": "madlad",
       "code": "ium",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 322,
@@ -2908,7 +3230,8 @@
       "native": "Izii",
       "engine": "madlad",
       "code": "izz",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 323,
@@ -2917,7 +3240,8 @@
       "native": "Popti'",
       "engine": "madlad",
       "code": "jac",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 324,
@@ -2926,7 +3250,8 @@
       "native": "Jamaican Creole English",
       "engine": "madlad",
       "code": "jam",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 325,
@@ -2935,7 +3260,8 @@
       "native": "Shuar",
       "engine": "madlad",
       "code": "jiv",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 326,
@@ -2944,7 +3270,8 @@
       "native": "Caribbean Javanese",
       "engine": "madlad",
       "code": "jvn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 327,
@@ -2953,7 +3280,8 @@
       "native": "қарақалпақша",
       "engine": "madlad",
       "code": "kaa",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 328,
@@ -2962,7 +3290,8 @@
       "native": "Kara-Kalpak (Latin)",
       "engine": "madlad",
       "code": "kaa_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 329,
@@ -2971,7 +3300,8 @@
       "native": "Kabardian",
       "engine": "madlad",
       "code": "kbd",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 330,
@@ -2980,7 +3310,8 @@
       "native": "Kekchí",
       "engine": "madlad",
       "code": "kek",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 331,
@@ -2989,7 +3320,8 @@
       "native": "Khasi",
       "engine": "madlad",
       "code": "kha",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 332,
@@ -2998,7 +3330,8 @@
       "native": "Kuanyama",
       "engine": "madlad",
       "code": "kj",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 333,
@@ -3007,7 +3340,8 @@
       "native": "Khmu",
       "engine": "madlad",
       "code": "kjg",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 334,
@@ -3016,7 +3350,8 @@
       "native": "Khakas",
       "engine": "madlad",
       "code": "kjh",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 335,
@@ -3025,7 +3360,8 @@
       "native": "Khorasani Turkish (Latin)",
       "engine": "madlad",
       "code": "kmz_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 336,
@@ -3034,7 +3370,8 @@
       "native": "Kannada (Latin)",
       "engine": "madlad",
       "code": "kn_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 337,
@@ -3043,7 +3380,8 @@
       "native": "Western Kanjobal",
       "engine": "madlad",
       "code": "knj",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 338,
@@ -3052,7 +3390,8 @@
       "native": "한국어",
       "engine": "madlad",
       "code": "ko",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 339,
@@ -3061,7 +3400,8 @@
       "native": "Komi-Permyak",
       "engine": "madlad",
       "code": "koi",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 340,
@@ -3070,7 +3410,8 @@
       "native": "Kosraean",
       "engine": "madlad",
       "code": "kos",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 341,
@@ -3079,7 +3420,8 @@
       "native": "Karachay-Balkar",
       "engine": "madlad",
       "code": "krc",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 342,
@@ -3088,7 +3430,8 @@
       "native": "Krio",
       "engine": "madlad",
       "code": "kri",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 343,
@@ -3097,7 +3440,8 @@
       "native": "Kuanua",
       "engine": "madlad",
       "code": "ksd",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 344,
@@ -3106,7 +3450,8 @@
       "native": "S'gaw Karen",
       "engine": "madlad",
       "code": "ksw",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 345,
@@ -3115,7 +3460,8 @@
       "native": "Kituba (Democratic Republic of Congo)",
       "engine": "madlad",
       "code": "ktu",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 346,
@@ -3124,7 +3470,8 @@
       "native": "kurdî (kurmancî)",
       "engine": "madlad",
       "code": "ku",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 347,
@@ -3133,7 +3480,8 @@
       "native": "Kumyk",
       "engine": "madlad",
       "code": "kum",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 348,
@@ -3142,7 +3490,8 @@
       "native": "Komi",
       "engine": "madlad",
       "code": "kv",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 349,
@@ -3151,7 +3500,8 @@
       "native": "kernewek",
       "engine": "madlad",
       "code": "kw",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 350,
@@ -3160,7 +3510,8 @@
       "native": "Awa-Cuaiquer",
       "engine": "madlad",
       "code": "kwi",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 351,
@@ -3169,7 +3520,8 @@
       "native": "Lingua latina",
       "engine": "madlad",
       "code": "la",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 352,
@@ -3178,7 +3530,8 @@
       "native": "Lango (Uganda)",
       "engine": "madlad",
       "code": "laj",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 353,
@@ -3187,7 +3540,8 @@
       "native": "Lahu",
       "engine": "madlad",
       "code": "lhu",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 354,
@@ -3196,7 +3550,8 @@
       "native": "لۊری شومالی",
       "engine": "madlad",
       "code": "lrc",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 355,
@@ -3205,7 +3560,8 @@
       "native": "Tshiluba",
       "engine": "madlad",
       "code": "lu",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 356,
@@ -3214,7 +3570,8 @@
       "native": "latviešu",
       "engine": "madlad",
       "code": "lv",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 357,
@@ -3223,7 +3580,8 @@
       "native": "Madurese",
       "engine": "madlad",
       "code": "mad",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 358,
@@ -3232,7 +3590,8 @@
       "native": "Makasar",
       "engine": "madlad",
       "code": "mak",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 359,
@@ -3241,7 +3600,8 @@
       "native": "Mam",
       "engine": "madlad",
       "code": "mam",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 360,
@@ -3250,7 +3610,8 @@
       "native": "Maa",
       "engine": "madlad",
       "code": "mas",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 361,
@@ -3259,7 +3620,8 @@
       "native": "Central Mazahua",
       "engine": "madlad",
       "code": "maz",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 362,
@@ -3268,7 +3630,8 @@
       "native": "Matigsalug Manobo",
       "engine": "madlad",
       "code": "mbt",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 363,
@@ -3277,7 +3640,8 @@
       "native": "мокшень кяль",
       "engine": "madlad",
       "code": "mdf",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 364,
@@ -3286,7 +3650,8 @@
       "native": "Kedah Malay",
       "engine": "madlad",
       "code": "meo",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 365,
@@ -3295,7 +3660,8 @@
       "native": "Motu",
       "engine": "madlad",
       "code": "meu",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 366,
@@ -3304,7 +3670,8 @@
       "native": "kreol morisien",
       "engine": "madlad",
       "code": "mfe",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 367,
@@ -3313,7 +3680,8 @@
       "native": "Malagasy",
       "engine": "madlad",
       "code": "mg",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 368,
@@ -3322,7 +3690,8 @@
       "native": "Makua",
       "engine": "madlad",
       "code": "mgh",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 369,
@@ -3331,7 +3700,8 @@
       "native": "Marshallese",
       "engine": "madlad",
       "code": "mh",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 370,
@@ -3340,7 +3710,8 @@
       "native": "Mískito",
       "engine": "madlad",
       "code": "miq",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 371,
@@ -3349,7 +3720,8 @@
       "native": "Kupang Malay",
       "engine": "madlad",
       "code": "mkn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 372,
@@ -3358,7 +3730,8 @@
       "native": "Malayalam (Latin)",
       "engine": "madlad",
       "code": "ml_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 373,
@@ -3367,7 +3740,8 @@
       "native": "монгол",
       "engine": "madlad",
       "code": "mn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 374,
@@ -3376,7 +3750,8 @@
       "native": "Dadibi",
       "engine": "madlad",
       "code": "mps",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 375,
@@ -3385,7 +3760,8 @@
       "native": "Manggarai",
       "engine": "madlad",
       "code": "mqy",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 376,
@@ -3394,7 +3770,8 @@
       "native": "Western Mari",
       "engine": "madlad",
       "code": "mrj",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 377,
@@ -3403,7 +3780,8 @@
       "native": "Maranao",
       "engine": "madlad",
       "code": "mrw",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 378,
@@ -3412,7 +3790,8 @@
       "native": "bahasa Malaysia",
       "engine": "madlad",
       "code": "ms",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 379,
@@ -3421,7 +3800,8 @@
       "native": "Malay (Arabic)",
       "engine": "madlad",
       "code": "ms_Arab",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 380,
@@ -3430,7 +3810,8 @@
       "native": "Malay (Arabic)",
       "engine": "madlad",
       "code": "ms_Arab_BN",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 381,
@@ -3439,7 +3820,8 @@
       "native": "Masbatenyo",
       "engine": "madlad",
       "code": "msb",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 382,
@@ -3448,7 +3830,8 @@
       "native": "Sabah Malay",
       "engine": "madlad",
       "code": "msi",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 383,
@@ -3457,7 +3840,8 @@
       "native": "Agusan Manobo",
       "engine": "madlad",
       "code": "msm",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 384,
@@ -3466,7 +3850,8 @@
       "native": "эрзянь кель",
       "engine": "madlad",
       "code": "myv",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 385,
@@ -3475,7 +3860,8 @@
       "native": "Bân-lâm-gú (Latin)",
       "engine": "madlad",
       "code": "nan_Latn_TW",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 386,
@@ -3484,7 +3870,8 @@
       "native": "Ndau",
       "engine": "madlad",
       "code": "ndc_ZW",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 387,
@@ -3493,7 +3880,8 @@
       "native": "Newari",
       "engine": "madlad",
       "code": "new",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 388,
@@ -3502,7 +3890,8 @@
       "native": "Guerrero Nahuatl",
       "engine": "madlad",
       "code": "ngu",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 389,
@@ -3511,7 +3900,8 @@
       "native": "Eastern Huasteca Nahuatl",
       "engine": "madlad",
       "code": "nhe",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 390,
@@ -3520,7 +3910,8 @@
       "native": "Nias",
       "engine": "madlad",
       "code": "nia",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 391,
@@ -3529,7 +3920,8 @@
       "native": "Ngaju",
       "engine": "madlad",
       "code": "nij",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 392,
@@ -3538,7 +3930,8 @@
       "native": "Nandi",
       "engine": "madlad",
       "code": "niq",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 393,
@@ -3547,7 +3940,8 @@
       "native": "Nande",
       "engine": "madlad",
       "code": "nnb",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 394,
@@ -3556,7 +3950,8 @@
       "native": "norsk",
       "engine": "madlad",
       "code": "no",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 395,
@@ -3565,7 +3960,8 @@
       "native": "Woun Meu",
       "engine": "madlad",
       "code": "noa",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 396,
@@ -3574,7 +3970,8 @@
       "native": "Nogai",
       "engine": "madlad",
       "code": "nog",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 397,
@@ -3583,7 +3980,8 @@
       "native": "South Ndebele",
       "engine": "madlad",
       "code": "nr",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 398,
@@ -3592,7 +3990,8 @@
       "native": "Nung (Viet Nam)",
       "engine": "madlad",
       "code": "nut",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 399,
@@ -3601,7 +4000,8 @@
       "native": "Diné Bizaad",
       "engine": "madlad",
       "code": "nv",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 400,
@@ -3610,7 +4010,8 @@
       "native": "Nyungwe",
       "engine": "madlad",
       "code": "nyu",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 401,
@@ -3619,7 +4020,8 @@
       "native": "Nzima",
       "engine": "madlad",
       "code": "nzi",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 402,
@@ -3628,7 +4030,8 @@
       "native": "Ojibwa",
       "engine": "madlad",
       "code": "oj",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 403,
@@ -3637,7 +4040,8 @@
       "native": "Oromoo",
       "engine": "madlad",
       "code": "om",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 404,
@@ -3646,7 +4050,8 @@
       "native": "ирон",
       "engine": "madlad",
       "code": "os",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 405,
@@ -3655,7 +4060,8 @@
       "native": "Querétaro Otomi",
       "engine": "madlad",
       "code": "otq",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 406,
@@ -3664,7 +4070,8 @@
       "native": "Palauan",
       "engine": "madlad",
       "code": "pau",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 407,
@@ -3673,7 +4080,8 @@
       "native": "Paite Chin",
       "engine": "madlad",
       "code": "pck",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 408,
@@ -3682,7 +4090,8 @@
       "native": "Pijin",
       "engine": "madlad",
       "code": "pis",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 409,
@@ -3691,7 +4100,8 @@
       "native": "Pohnpeian",
       "engine": "madlad",
       "code": "pon",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 410,
@@ -3700,7 +4110,8 @@
       "native": "Uma",
       "engine": "madlad",
       "code": "ppk",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 411,
@@ -3709,7 +4120,8 @@
       "native": "پښتو",
       "engine": "madlad",
       "code": "ps",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 412,
@@ -3718,7 +4130,8 @@
       "native": "Runasimi",
       "engine": "madlad",
       "code": "qu",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 413,
@@ -3727,7 +4140,8 @@
       "native": "Huallaga Huánuco Quechua",
       "engine": "madlad",
       "code": "qub",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 414,
@@ -3736,7 +4150,8 @@
       "native": "Kʼicheʼ",
       "engine": "madlad",
       "code": "quc",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 415,
@@ -3745,7 +4160,8 @@
       "native": "Lambayeque Quechua",
       "engine": "madlad",
       "code": "quf",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 416,
@@ -3754,7 +4170,8 @@
       "native": "South Bolivian Quechua",
       "engine": "madlad",
       "code": "quh",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 417,
@@ -3763,7 +4180,8 @@
       "native": "Southern Pastaza Quechua",
       "engine": "madlad",
       "code": "qup",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 418,
@@ -3772,7 +4190,8 @@
       "native": "Cajamarca Quechua",
       "engine": "madlad",
       "code": "qvc",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 419,
@@ -3781,7 +4200,8 @@
       "native": "Imbabura Highland Quichua",
       "engine": "madlad",
       "code": "qvi",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 420,
@@ -3790,7 +4210,8 @@
       "native": "Northern Pastaza Quichua",
       "engine": "madlad",
       "code": "qvz",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 421,
@@ -3799,7 +4220,8 @@
       "native": "Cañar Highland Quichua",
       "engine": "madlad",
       "code": "qxr",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 422,
@@ -3808,7 +4230,8 @@
       "native": "राजस्थानी",
       "engine": "madlad",
       "code": "raj",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 423,
@@ -3817,7 +4240,8 @@
       "native": "Réunion Creole French",
       "engine": "madlad",
       "code": "rcf",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 424,
@@ -3826,7 +4250,8 @@
       "native": "Rakhine",
       "engine": "madlad",
       "code": "rki",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 425,
@@ -3835,7 +4260,8 @@
       "native": "rumantsch",
       "engine": "madlad",
       "code": "rm",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 426,
@@ -3844,7 +4270,8 @@
       "native": "Carpathian Romani",
       "engine": "madlad",
       "code": "rmc",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 427,
@@ -3853,7 +4280,8 @@
       "native": "Romany",
       "engine": "madlad",
       "code": "rom",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 428,
@@ -3862,7 +4290,8 @@
       "native": "Russian (Latin)",
       "engine": "madlad",
       "code": "ru_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 429,
@@ -3871,7 +4300,8 @@
       "native": "Rawa",
       "engine": "madlad",
       "code": "rwo",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 430,
@@ -3880,7 +4310,8 @@
       "native": "саха тыла",
       "engine": "madlad",
       "code": "sah",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 431,
@@ -3889,7 +4320,8 @@
       "native": "Santali (Latin)",
       "engine": "madlad",
       "code": "sat_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 432,
@@ -3898,7 +4330,8 @@
       "native": "Toraja-Sa'dan",
       "engine": "madlad",
       "code": "sda",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 433,
@@ -3907,7 +4340,8 @@
       "native": "sena",
       "engine": "madlad",
       "code": "seh",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 434,
@@ -3916,7 +4350,8 @@
       "native": "Shipibo-Conibo",
       "engine": "madlad",
       "code": "shp",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 435,
@@ -3925,7 +4360,8 @@
       "native": "Epena",
       "engine": "madlad",
       "code": "sja",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 436,
@@ -3934,7 +4370,8 @@
       "native": "سرائیکی",
       "engine": "madlad",
       "code": "skr",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 437,
@@ -3943,7 +4380,8 @@
       "native": "Simte",
       "engine": "madlad",
       "code": "smt",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 438,
@@ -3952,7 +4390,8 @@
       "native": "Supyire Senoufo",
       "engine": "madlad",
       "code": "spp",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 439,
@@ -3961,7 +4400,8 @@
       "native": "shqip",
       "engine": "madlad",
       "code": "sq",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 440,
@@ -3970,7 +4410,8 @@
       "native": "Saramaccan",
       "engine": "madlad",
       "code": "srm",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 441,
@@ -3979,7 +4420,8 @@
       "native": "Sranan Tongo",
       "engine": "madlad",
       "code": "srn",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 442,
@@ -3988,7 +4430,8 @@
       "native": "Saterland Frisian",
       "engine": "madlad",
       "code": "stq",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 443,
@@ -3997,7 +4440,8 @@
       "native": "Susu",
       "engine": "madlad",
       "code": "sus",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 444,
@@ -4006,7 +4450,8 @@
       "native": "Sunwar",
       "engine": "madlad",
       "code": "suz",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 445,
@@ -4015,7 +4460,8 @@
       "native": "Kiswahili",
       "engine": "madlad",
       "code": "sw",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 446,
@@ -4024,7 +4470,8 @@
       "native": "Sangir",
       "engine": "madlad",
       "code": "sxn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 447,
@@ -4033,7 +4480,8 @@
       "native": "ܣܘܪܝܝܐ",
       "engine": "madlad",
       "code": "syr",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 448,
@@ -4042,7 +4490,8 @@
       "native": "Tamil (Latin)",
       "engine": "madlad",
       "code": "ta_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 449,
@@ -4051,7 +4500,8 @@
       "native": "Tabassaran",
       "engine": "madlad",
       "code": "tab",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 450,
@@ -4060,7 +4510,8 @@
       "native": "Eastern Tamang",
       "engine": "madlad",
       "code": "taj",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 451,
@@ -4069,7 +4520,8 @@
       "native": "Ditammari",
       "engine": "madlad",
       "code": "tbz",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 452,
@@ -4078,7 +4530,8 @@
       "native": "Ticuna",
       "engine": "madlad",
       "code": "tca",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 453,
@@ -4087,7 +4540,8 @@
       "native": "Tulu",
       "engine": "madlad",
       "code": "tcy",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 454,
@@ -4096,7 +4550,8 @@
       "native": "Tandroy-Mahafaly Malagasy",
       "engine": "madlad",
       "code": "tdx",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 455,
@@ -4105,7 +4560,8 @@
       "native": "Telugu (Latin)",
       "engine": "madlad",
       "code": "te_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 456,
@@ -4114,7 +4570,8 @@
       "native": "Kiteso",
       "engine": "madlad",
       "code": "teo",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 457,
@@ -4123,7 +4580,8 @@
       "native": "Tetum",
       "engine": "madlad",
       "code": "tet",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 458,
@@ -4132,7 +4590,8 @@
       "native": "Tiv",
       "engine": "madlad",
       "code": "tiv",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 459,
@@ -4141,7 +4600,8 @@
       "native": "Takestani",
       "engine": "madlad",
       "code": "tks",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 460,
@@ -4150,7 +4610,8 @@
       "native": "Klingon",
       "engine": "madlad",
       "code": "tlh",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 461,
@@ -4159,7 +4620,8 @@
       "native": "Tetela",
       "engine": "madlad",
       "code": "tll",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 462,
@@ -4168,7 +4630,8 @@
       "native": "Talysh",
       "engine": "madlad",
       "code": "tly_IR",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 463,
@@ -4177,7 +4640,8 @@
       "native": "lea fakatonga",
       "engine": "madlad",
       "code": "to",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 464,
@@ -4186,7 +4650,8 @@
       "native": "Tojolabal",
       "engine": "madlad",
       "code": "toj",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 465,
@@ -4195,7 +4660,8 @@
       "native": "Kok Borok",
       "engine": "madlad",
       "code": "trp",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 466,
@@ -4204,7 +4670,8 @@
       "native": "Tswa",
       "engine": "madlad",
       "code": "tsc",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 467,
@@ -4213,7 +4680,8 @@
       "native": "Tausug",
       "engine": "madlad",
       "code": "tsg",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 468,
@@ -4222,7 +4690,8 @@
       "native": "Mutu",
       "engine": "madlad",
       "code": "tuc",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 469,
@@ -4231,7 +4700,8 @@
       "native": "Tuvalu",
       "engine": "madlad",
       "code": "tvl",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 470,
@@ -4240,7 +4710,8 @@
       "native": "Termanu",
       "engine": "madlad",
       "code": "twu",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 471,
@@ -4249,7 +4720,8 @@
       "native": "Tuvinian",
       "engine": "madlad",
       "code": "tyv",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 472,
@@ -4258,7 +4730,8 @@
       "native": "Tày",
       "engine": "madlad",
       "code": "tyz",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 473,
@@ -4267,7 +4740,8 @@
       "native": "Tzeltal",
       "engine": "madlad",
       "code": "tzh",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 474,
@@ -4276,7 +4750,8 @@
       "native": "Tz'utujil",
       "engine": "madlad",
       "code": "tzj",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 475,
@@ -4285,7 +4760,8 @@
       "native": "Tzotzil",
       "engine": "madlad",
       "code": "tzo",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 476,
@@ -4294,7 +4770,8 @@
       "native": "Umbu-Ungu",
       "engine": "madlad",
       "code": "ubu",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 477,
@@ -4303,7 +4780,8 @@
       "native": "Udmurt",
       "engine": "madlad",
       "code": "udm",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 478,
@@ -4312,7 +4790,8 @@
       "native": "o‘zbek",
       "engine": "madlad",
       "code": "uz",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 479,
@@ -4321,7 +4800,8 @@
       "native": "tshiVenḓa",
       "engine": "madlad",
       "code": "ve",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 480,
@@ -4330,7 +4810,8 @@
       "native": "walon",
       "engine": "madlad",
       "code": "wa",
-      "pivot": false
+      "pivot": false,
+      "region": "Europe"
     },
     {
       "id": 481,
@@ -4339,7 +4820,8 @@
       "native": "Wolaytta",
       "engine": "madlad",
       "code": "wal",
-      "pivot": false
+      "pivot": false,
+      "region": "Africa"
     },
     {
       "id": 482,
@@ -4348,7 +4830,8 @@
       "native": "Kalmyk",
       "engine": "madlad",
       "code": "xal",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 483,
@@ -4357,7 +4840,8 @@
       "native": "Yapese",
       "engine": "madlad",
       "code": "yap",
-      "pivot": false
+      "pivot": false,
+      "region": "Oceania"
     },
     {
       "id": 484,
@@ -4366,7 +4850,8 @@
       "native": "ייִדיש",
       "engine": "madlad",
       "code": "yi",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 485,
@@ -4375,7 +4860,8 @@
       "native": "Yucateco",
       "engine": "madlad",
       "code": "yua",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 486,
@@ -4384,7 +4870,8 @@
       "native": "Zapotec",
       "engine": "madlad",
       "code": "zap",
-      "pivot": false
+      "pivot": false,
+      "region": "Americas"
     },
     {
       "id": 487,
@@ -4393,7 +4880,8 @@
       "native": "Chinese（Latin）",
       "engine": "madlad",
       "code": "zh_Latn",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 488,
@@ -4402,7 +4890,8 @@
       "native": "Zande (individual language)",
       "engine": "madlad",
       "code": "zne",
-      "pivot": false
+      "pivot": false,
+      "region": "Other"
     },
     {
       "id": 489,
@@ -4411,223 +4900,298 @@
       "native": "Zaza",
       "engine": "madlad",
       "code": "zza",
-      "pivot": false
+      "pivot": false,
+      "region": "Asia"
     },
     {
       "id": 490,
+      "iso": "arg",
+      "name": "Aragonese",
+      "native": "aragonés",
+      "engine": "madlad",
+      "code": "an",
+      "pivot": false,
+      "region": "Europe"
+    },
+    {
+      "id": 491,
+      "iso": "bar",
+      "name": "Bavarian",
+      "native": "Bavarian",
+      "engine": "madlad",
+      "code": "bar",
+      "pivot": false,
+      "region": "Europe"
+    },
+    {
+      "id": 492,
+      "iso": "mwl",
+      "name": "Mirandese",
+      "native": "Mirandese",
+      "engine": "madlad",
+      "code": "mwl",
+      "pivot": false,
+      "region": "Americas"
+    },
+    {
+      "id": 493,
+      "iso": "nds",
+      "name": "Low German",
+      "native": "Neddersass’sch",
+      "engine": "madlad",
+      "code": "nds",
+      "pivot": false,
+      "region": "Europe"
+    },
+    {
+      "id": 494,
+      "iso": "wuu",
+      "name": "Wu Chinese",
+      "native": "Wu Chinese",
+      "engine": "madlad",
+      "code": "wuu",
+      "pivot": false,
+      "region": "Asia"
+    },
+    {
+      "id": 495,
       "iso": "bcl",
       "name": "Central Bikol",
       "native": "Bikol",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-bcl",
-      "pivot": true
+      "pivot": true,
+      "region": "Asia"
     },
     {
-      "id": 491,
+      "id": 496,
       "iso": "bzs",
       "name": "Brazilian Sign Language",
       "native": "Brazilian Sign Language",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-bzs",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 492,
+      "id": 497,
       "iso": "cpf",
       "name": "French-based creoles and pidgins",
       "native": "French-based creoles and pidgins",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-cpf",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 493,
+      "id": 498,
       "iso": "cpp",
       "name": "Portuguese-based creoles and pidgins",
       "native": "Portuguese-based creoles and pidgins",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-cpp",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 494,
+      "id": 499,
       "iso": "efi",
       "name": "Efik",
       "native": "Efik",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-efi",
-      "pivot": true
+      "pivot": true,
+      "region": "Africa"
     },
     {
-      "id": 495,
+      "id": 500,
       "iso": "euq",
       "name": "Basque (family)",
       "native": "Basque (family)",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-euq",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 496,
+      "id": 501,
       "iso": "gaa",
       "name": "Ga",
       "native": "Gã",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-gaa",
-      "pivot": true
+      "pivot": true,
+      "region": "Africa"
     },
     {
-      "id": 497,
+      "id": 502,
       "iso": "gil",
       "name": "Gilbertese",
       "native": "Gilbertese",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-gil",
-      "pivot": true
+      "pivot": true,
+      "region": "Oceania"
     },
     {
-      "id": 498,
+      "id": 503,
       "iso": "guw",
       "name": "Gun",
       "native": "Gun",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-guw",
-      "pivot": true
+      "pivot": true,
+      "region": "Other"
     },
     {
-      "id": 499,
+      "id": 504,
       "iso": "kqn",
       "name": "Kaonde",
       "native": "Kaonde",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-kqn",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 500,
+      "id": 505,
       "iso": "kwn",
       "name": "Kwangali",
       "native": "Kwangali",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-kwn",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 501,
+      "id": 506,
       "iso": "kwy",
       "name": "San Salvador Kongo",
       "native": "San Salvador Kongo",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-kwy",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 502,
+      "id": 507,
       "iso": "loz",
       "name": "Lozi",
       "native": "Lozi",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-loz",
-      "pivot": true
+      "pivot": true,
+      "region": "Africa"
     },
     {
-      "id": 503,
+      "id": 508,
       "iso": "lue",
       "name": "Luvale",
       "native": "Luvale",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-lue",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 504,
+      "id": 509,
       "iso": "lun",
       "name": "Lunda",
       "native": "Lunda",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-lun",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 505,
+      "id": 510,
       "iso": "ndo",
       "name": "Ndonga",
       "native": "Ndonga",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-ng",
-      "pivot": true
+      "pivot": true,
+      "region": "Africa"
     },
     {
-      "id": 506,
+      "id": 511,
       "iso": "niu",
       "name": "Niuean",
       "native": "Niuean",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-niu",
-      "pivot": true
+      "pivot": true,
+      "region": "Oceania"
     },
     {
-      "id": 507,
+      "id": 512,
       "iso": "nyk",
       "name": "Nyaneka",
       "native": "Nyaneka",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-nyk",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 508,
+      "id": 513,
       "iso": "rnd",
       "name": "Ruund",
       "native": "Ruund",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-rnd",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 509,
+      "id": 514,
       "iso": "tdt",
       "name": "Tetun Dili",
       "native": "Tetun Dili",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-tdt",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 510,
+      "id": 515,
       "iso": "toi",
       "name": "Tonga (Zambia)",
       "native": "Tonga (Zambia)",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-toi",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 511,
+      "id": 516,
       "iso": "tah",
       "name": "Tahitian",
       "native": "Tahitian",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-en-ty",
-      "pivot": true
+      "pivot": true,
+      "region": "Oceania"
     },
     {
-      "id": 512,
+      "id": 517,
       "iso": "ase",
       "name": "American Sign Language",
       "native": "American Sign Language",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-ase-en",
-      "pivot": true
+      "pivot": true,
+      "region": "Americas"
     },
     {
-      "id": 513,
+      "id": 518,
       "iso": "wls",
       "name": "Wallisian",
       "native": "Wallisian",
       "engine": "opus",
       "code": "Helsinki-NLP/opus-mt-wls-en",
-      "pivot": true
+      "pivot": true,
+      "region": "Oceania"
     }
   ]
 }

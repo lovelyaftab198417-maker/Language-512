@@ -1,59 +1,82 @@
-<main class="shell">
+<main class="shell" [class.large-text]="largeText()" [class.high-contrast]="highContrast()" [attr.lang]="i18n.lang()" [attr.dir]="i18n.dir()">
   <header class="hero">
-    <p class="eyebrow">LANGUAGE-512 · V1 PILOT</p>
-    <h1>Languages, one step at a time.</h1>
-    <p class="intro">Translate between {{ registry()?.actual_count ?? '…' }} registered languages using the offline NLLB engine.</p>
+    <p class="eyebrow">{{ i18n.t('hero.eyebrow') }}</p>
+    <h1>{{ i18n.t('hero.title') }}</h1>
+    <p class="intro">{{ i18n.t('hero.intro', { count: registry()?.actual_count ?? '…' }) }}</p>
     <div class="summary" aria-live="polite">
       @if (registry(); as data) {
-        <strong>{{ data.actual_count }}</strong><span>languages in the current pilot</span>
-        <span class="target">V1 goal: {{ data.target_count }}</span>
+        <strong>{{ data.actual_count }}</strong><span>{{ i18n.t('hero.summary') }}</span>
+        <span class="target">{{ i18n.t('hero.goal', { count: data.target_count }) }}</span>
       } @else {
-        <span>Loading pilot count…</span>
+        <span>{{ i18n.t('hero.loadingCount') }}</span>
       }
     </div>
+    @if (uiLanguages.length > 1) {
+      <label for="ui-lang">{{ i18n.t('ui.language') }}</label>
+      <select id="ui-lang" [value]="i18n.lang()" (change)="updateUiLang($event)">
+        @for (item of uiLanguages; track item.code) {
+          <option [value]="item.code" [attr.lang]="item.code">
+            {{ item.label }}@if (item.reviewPending) { · {{ i18n.t('ui.reviewPending') }} }
+          </option>
+        }
+      </select>
+    }
+    <fieldset class="a11y">
+      <legend>{{ i18n.t('a11y.heading') }}</legend>
+      <label class="check"><input type="checkbox" [checked]="largeText()" (change)="toggleLargeText($event)" /> {{ i18n.t('a11y.largeText') }}</label>
+      <label class="check"><input type="checkbox" [checked]="highContrast()" (change)="toggleHighContrast($event)" /> {{ i18n.t('a11y.highContrast') }}</label>
+    </fieldset>
   </header>
 
   <section class="panel" aria-labelledby="translate-heading">
     <div class="panel-head">
       <div>
-        <p class="eyebrow">TRANSLATE</p>
-        <h2 id="translate-heading">Try a translation</h2>
+        <p class="eyebrow">{{ i18n.t('tr.eyebrow') }}</p>
+        <h2 id="translate-heading">{{ i18n.t('tr.heading') }}</h2>
       </div>
     </div>
 
     @if (registry()) {
       <div class="translate-grid">
         <div class="field">
-          <label for="source-lang">From</label>
+          <label for="source-lang">{{ i18n.t('tr.from') }}</label>
           <select id="source-lang" [value]="sourceLang()" (change)="updateSource($event)">
-            @for (language of languageOptions(); track language.id) {
-              <option [value]="language.iso">{{ language.name }} ({{ language.native }})</option>
+            @for (group of languageGroups(); track group.key) {
+              <optgroup [label]="i18n.t(group.key)">
+                @for (language of group.items; track language.id) {
+                  <option [value]="language.iso" [selected]="language.iso === sourceLang()">{{ languageOptionName(language) }}</option>
+                }
+              </optgroup>
             }
           </select>
         </div>
-        <button type="button" class="swap" (click)="swapLanguages()" aria-label="Swap languages">⇄</button>
+        <button type="button" class="swap" (click)="swapLanguages()" [attr.aria-label]="i18n.t('tr.swap')">⇄</button>
         <div class="field">
-          <label for="target-lang">To</label>
+          <label for="target-lang">{{ i18n.t('tr.to') }}</label>
           <select id="target-lang" [value]="targetLang()" (change)="updateTarget($event)">
-            @for (language of languageOptions(); track language.id) {
-              <option [value]="language.iso">{{ language.name }} ({{ language.native }})</option>
+            @for (group of languageGroups(); track group.key) {
+              <optgroup [label]="i18n.t(group.key)">
+                @for (language of group.items; track language.id) {
+                  <option [value]="language.iso" [selected]="language.iso === targetLang()">{{ languageOptionName(language) }}</option>
+                }
+              </optgroup>
             }
           </select>
         </div>
       </div>
 
-      <label for="translate-input">Text</label>
+      <label for="translate-input">{{ i18n.t('tr.text') }}</label>
       <textarea
         id="translate-input"
         rows="4"
         [value]="inputText()"
         (input)="updateInput($event)"
-        placeholder="Type something to translate…"
+        [attr.placeholder]="i18n.t('tr.placeholder')"
       ></textarea>
 
       <div class="translate-actions">
         <button type="button" (click)="translate()" [disabled]="translating() || !inputText().trim()">
-          {{ translating() ? 'Translating…' : 'Translate' }}
+          {{ translating() ? i18n.t('tr.busy') : i18n.t('tr.button') }}
         </button>
       </div>
 
@@ -62,12 +85,17 @@
       }
       @if (outputText()) {
         <div class="output" aria-live="polite">
-          <p class="eyebrow">RESULT</p>
+          <p class="eyebrow">{{ i18n.t('tr.result') }}</p>
           <p class="output-text">{{ outputText() }}</p>
+          @if (speechSupported()) {
+            <button type="button" class="secondary" (click)="toggleListen()">
+              {{ speaking() ? i18n.t('tr.stopListen') : i18n.t('tr.listen') }}
+            </button>
+          }
         </div>
       }
     } @else {
-      <p class="status">Load the language registry to start translating.</p>
+      <p class="status">{{ i18n.t('tr.loadFirst') }}</p>
     }
   </section>
 
@@ -76,32 +104,36 @@
   <section class="panel" aria-labelledby="list-heading">
     <div class="panel-head">
       <div>
-        <p class="eyebrow">CURRENT REGISTRY</p>
-        <h2 id="list-heading">Available language entries</h2>
+        <p class="eyebrow">{{ i18n.t('list.eyebrow') }}</p>
+        <h2 id="list-heading">{{ i18n.t('list.heading') }}</h2>
       </div>
-      @if (registry()) { <span class="count">{{ filteredLanguages().length }} shown</span> }
+      @if (registry()) { <span class="count">{{ i18n.t('list.shown', { count: filteredLanguages().length }) }}</span> }
     </div>
 
     @if (loading()) {
-      <p class="status" role="status">Loading languages…</p>
+      <p class="status" role="status">{{ i18n.t('list.loading') }}</p>
     } @else if (error()) {
       <div class="error" role="alert">
         <p>{{ error() }}</p>
-        <button type="button" (click)="loadLanguages()">Retry</button>
+        <button type="button" (click)="loadLanguages()">{{ i18n.t('list.retry') }}</button>
       </div>
     } @else {
-      <label for="language-search">Search by name or code</label>
-      <input id="language-search" type="search" [value]="query()" (input)="updateQuery($event)" placeholder="Try Hindi, हिन्दी, or hin" />
+      <label for="language-search">{{ i18n.t('list.searchLabel') }}</label>
+      <input id="language-search" type="search" [value]="query()" (input)="updateQuery($event)" [attr.placeholder]="i18n.t('list.searchPlaceholder')" />
       <div class="language-grid">
         @for (language of filteredLanguages(); track language.id) {
           <article class="language-card">
-            <div><h3>{{ language.name }}</h3><p lang="und">{{ language.native }}</p></div>
+            <div><h3>{{ i18n.languageName(language.iso, language.name) }}</h3><p [attr.lang]="language.iso">{{ language.native }}</p></div>
             <span class="code">{{ language.iso }}</span>
           </article>
         } @empty {
-          <p class="status">No languages match this search.</p>
+          <p class="status">{{ i18n.t('list.empty') }}</p>
         }
       </div>
     }
   </section>
+
+  <footer class="creator-credit">
+    <p>{{ i18n.t('credit.by', { name: 'Aftab Inayat khan' }) }}</p>
+  </footer>
 </main>

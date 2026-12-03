@@ -42,3 +42,7 @@ google-genai===3.6.1
 numpy>=2.5.5
 requests===2.34.2
 tqdm===4.70.1
+langcodes>=3.4.0
+language-data>=1.2.0
+# Used only by build_languages.py to group languages by continent
+pycountry-convert>=0.7.2
